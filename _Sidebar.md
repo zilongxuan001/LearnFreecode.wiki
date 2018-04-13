@@ -52,7 +52,7 @@
 # Coding Interview Preparation
 
 * Whiteboard Coding Interview Training
- - Critical Thinking Interview Training
- - Mock Interview 1
- - Mock Interview 2
- - Mock Interview 3
+  - Critical Thinking Interview Training
+  - Mock Interview 1
+  - Mock Interview 2
+  - Mock Interview 3
