@@ -1,6 +1,4 @@
-[Wiki Home](https://github.com/zilongxuan001/LearnFreecode/wiki)
-
-[Code]()
+[Wiki Home](https://github.com/zilongxuan001/LearnFreecode/wiki)  [Code](https://github.com/zilongxuan001/LearnFreecode)
 
 [Issue]()
 
