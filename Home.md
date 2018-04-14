@@ -13,3 +13,13 @@
 # JSON APIs and Ajax
 # Intermediate Front End Development Projects
 # Claim Your Front End Development Certificate
+
+
+# SASS
+# React
+# React Projects
+# D3
+# Data Visualization Projects
+# Claim Your Data Visualization Certificate
+
+  
