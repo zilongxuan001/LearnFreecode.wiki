@@ -1,8 +1,8 @@
 # Getting Started
 
-1. [Welcome!](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#welcome)
-2. [Contact](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#contact-me)
-3. [Get Started with Free Code Camp](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#get-started-with-free-code-camp)
+1. [Welcome!]https://github.com/zilongxuan001/LearnFreecode/wiki#welcome)
+2. [Contact](https://github.com/zilongxuan001/LearnFreecode/wiki#contact-me)
+3. [Get Started with Free Code Camp](https://github.com/zilongxuan001/LearnFreecode/wiki#get-started-with-free-code-camp)
 
 # Front End Development Certification
 
