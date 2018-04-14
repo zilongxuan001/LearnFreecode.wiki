@@ -33,4 +33,6 @@
 # Dynamic Web Applications
 # Claim Your Back End Development Certificate
 
-  
+# [codepen操作方法20180223](https://github.com/zilongxuan001/LearnFreecode/wiki/codepen%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%9520180223)
+
+# [Issues的正确使用方法 180223](https://github.com/zilongxuan001/LearnFreecode/wiki/Issues%E7%9A%84%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95-180223) 
