@@ -22,4 +22,15 @@
 # Data Visualization Projects
 # Claim Your Data Visualization Certificate
 
+# Upper Intermediate Algorithm Scripting
+# Automated Testing and Debugging
+# Advanced Algorithm Scripting
+# AngularJS (Legacy Material)
+# Git
+# Node.js and Express.js
+# MongoDB
+# API Projects
+# Dynamic Web Applications
+# Claim Your Back End Development Certificate
+
   
