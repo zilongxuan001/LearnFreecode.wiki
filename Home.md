@@ -1,6 +1,6 @@
 # Welcome
 
-此wiki用作我的FreeCodeCamp记录。模仿是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)
+此wiki用作我的FreeCodeCamp记录。目录模仿的是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)，内容是自己的思考和理解。
 
 # Contact me
 
