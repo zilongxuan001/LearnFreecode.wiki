@@ -1,7 +1,22 @@
 # Welcome
+
+此wiki用作我的FreeCodeCamp记录。模仿是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)
+
 # Contact me
+
+E-Mail:zilongxuan001@163.com
+
 # Get Started with Free Code Camp
+
+1.  Lesson: Learn how Free Code Camp Works Incomplete
+2.  Lesson: Create a GitHub Account and Join our Chat Rooms Incomplete
+3.  Lesson: Configure your Public Profile Incomplete
+4.  Lesson: Join a Campsite in Your City Incomplete
+5.  Lesson: Learn What to Do If You Get Stuck
+
 # HTML5 and CSS
+
+
 # Responsive Design with Bootstrap
 # Gear up for Success
 # jQuery
