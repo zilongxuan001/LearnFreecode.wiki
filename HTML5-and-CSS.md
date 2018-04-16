@@ -1,4 +1,4 @@
-#  Lesson:Say Hello to HTML Elements
+# Say Hello to HTML Elements
 
 `<h1>Hello</h1>`是一个HTML元素
 
@@ -10,15 +10,15 @@ closing tag像这样`</h1>`
 
 opening tag和closing tag的区别是closing tag多了一个slash，就是 /。
 
-#  Lesson:Heading with the h2 Elements
+# Heading with the h2 Elements
 元素会告诉浏览器你网站的结构。`h1`元素常用于主标题，`h2`常用于次标题。`h3`、`h4`、`h5`、`h6`元素标明不同的新部分。
 
-#  Lesson:Inform with the Paragraph Element
+# Inform with the Paragraph Element
 p元素指网站中的正常大小的段落文本。P是“paragraph”的缩写。
 p的写法是
 `<p>文本</p>`
 
-# Lesson: Uncomment HTML
+#  Uncomment HTML
 
 注释就是让你的注释留在代码里，却不影响代码本身。
 
@@ -31,15 +31,15 @@ p的写法是
 -->
 ```
 
-# Lesson:Comment out HTML
+# Comment out HTML
 如果你要开始一个注释，开头用`<!--`
 
 如果你要结束一个注释，结尾用`-->`
 
-# Lesson: Fill in the Blank with Placeholder Text
+#  Fill in the Blank with Placeholder Text
 通常使用`lorem ipsum text`作为文字占位符，lorem ipsum，译为“乱数假文”。
 
-# Lesson: Delete HTML Elements
+#  Delete HTML Elements
 删除不必要的元素，这里删除了h1标题。
 
 # Change the Color of Text
@@ -60,7 +60,7 @@ p的写法是
   ` CatPhotoApp `    是标题文字，会显示在网页中。
 
 
-# Lesson: Use CSS Selectors to Style Elements
+#  Use CSS Selectors to Style Elements
 
 CSS，即Casading Style Sheets，即层叠样式表，通过在元素`<style></style>`里设置样式。
 
@@ -82,7 +82,7 @@ CSS，即Casading Style Sheets，即层叠样式表，通过在元素`<style></s
 
 
 
-# Lesson: Use a CSS Class to Style an Element
+#  Use a CSS Class to Style an Element
 
 
 class样式可以在HTML里重复使用。
@@ -117,7 +117,7 @@ HTML引用样式如下：
 
 `blue- text`  是样式名称
 
-# Lesson: Style Multiple Elements with a CSS Class
+#  Style Multiple Elements with a CSS Class
 
 
 可以将CSS的Class样式应用于多个元素
@@ -128,7 +128,7 @@ class="your-class-here"
 ```
 
 
-# Lesson: Change the Font Size of an Element
+#  Change the Font Size of an Element
 
 
 设置元素的文字大小
@@ -148,7 +148,7 @@ h1 {
 `30px` 说明字体大小为 30px， px 即pixels，像素
 
 
-# Lesson: Set the Font Family of an Element
+#  Set the Font Family of an Element
 
 
 为元素设置字体，字体的CSS样式如下
@@ -167,7 +167,7 @@ h2 {
 
 字体 有 Sans-serif，Monospace等
 
-# Lesson: Import a Google Font
+#  Import a Google Font
 
 
 谷歌的字体为Lobster
@@ -188,7 +188,7 @@ h2 {
 MIME，即多用途互联网邮件扩展类型。
 
 
-# Lesson: Specify How Fonts Should Degrade
+#  Specify How Fonts Should Degrade
 
 
 
@@ -204,7 +204,7 @@ p {
 
 
 
-# Lesson: Add Images to your Website
+#  Add Images to your Website
 
 
 
@@ -219,7 +219,7 @@ p {
 
 'alt="图片说明"'   说明图片的内容是什么，当图片无法显示时，会显示alt的内容。
 
-# Lesson: Size your Images
+#  Size your Images
 
 
 
@@ -244,7 +244,7 @@ p {
 ```
 
 
-# Lesson: Add Borders Around your Elements
+#  Add Borders Around your Elements
 
 
 
@@ -285,7 +285,7 @@ CSS的图片边框属性有`style`，`color`，`width`， CSS样式如下：
 <img class="class1  class2">
 ```
 
-# Lesson: Add Rounded Corners with a Border Radius
+#  Add Rounded Corners with a Border Radius
 
 
 
@@ -300,7 +300,7 @@ border-radius: 10px;
 `10px` 说明边框圆角大小为10px
 
 
-# Lesson: Make Circular Images with a Border Radius
+#  Make Circular Images with a Border Radius
 
 
 可以用百分比调节边框边角的大小，CSS的样式如下
@@ -308,7 +308,7 @@ border-radius: 10px;
 border-radius: 50%;
 ```
 
-# Lesson: Link to External Pages with Anchor Elements
+#  Link to External Pages with Anchor Elements
 
 
 使用`a`元素（全称“anchor”元素），可以链接到其他页面，在HTML中的形式如下
@@ -328,7 +328,7 @@ border-radius: 50%;
 ![image](https://user-images.githubusercontent.com/19257507/36580504-82355598-18a3-11e8-997e-fcd9b4ce2ed0.png)
 
 
-# Lesson: Nest an Anchor Element within a Paragraph
+#  Nest an Anchor Element within a Paragraph
 
 
 
@@ -339,7 +339,7 @@ border-radius: 50%;
 ```
  
 
-# Lesson: Make Dead Links using the Hash Symbol
+#  Make Dead Links using the Hash Symbol
 
 
 可以用哈希符号 `#`，制作死链接。
@@ -357,7 +357,7 @@ border-radius: 50%;
 `#` 是哈希符号，暂时占据链接地址。
 
 
-# Lesson: Turn an Image into a Link
+#  Turn an Image into a Link
 
 
 
@@ -372,12 +372,12 @@ border-radius: 50%;
 `<img>`是图片元素
 
 
-# Lesson: Add Alt Text to an Image for Accessibility
+#  Add Alt Text to an Image for Accessibility
 
 
 
 
-# Lesson: Create a Bulleted Unordered List
+#  Create a Bulleted Unordered List
 
 无序列表，unordered list，或者bullet point-style lists。
 
@@ -397,7 +397,7 @@ border-radius: 50%;
 
 ![image](https://user-images.githubusercontent.com/19257507/36623467-fc6295be-193f-11e8-94da-076980b7e454.png)
 
-# Lesson: Create an Ordered List
+#  Create an Ordered List
 
 # Create an Ordered List
 
@@ -417,7 +417,7 @@ border-radius: 50%;
 在浏览器中的形式如下
 ![image](https://user-images.githubusercontent.com/19257507/36624259-d71d7da2-1947-11e8-8883-63ad11078f03.png)
 
-# Lesson: Create a Text Field
+#  Create a Text Field
 
 
 
@@ -433,7 +433,7 @@ Text Field，文本框，在HTML中样式如下：
 
 `type="text"` 输入类型为text。
 
-# Lesson: Add Placeholder Text to a Text Field
+#  Add Placeholder Text to a Text Field
 
 
 
@@ -446,7 +446,7 @@ Text Field，文本框，在HTML中样式如下：
 `placeholder="文本"` ，`文本`即浏览器默认出现的文本。
 
 
-# Lesson: Create a Form Element
+#  Create a Form Element
 
 
 
@@ -463,7 +463,7 @@ Text Field，文本框，在HTML中样式如下：
 
 `action="/submit-cat-photo"`，`action`是属性， "/submit-cat-photo"是服务器地址。
 
-# Lesson: Add a Submit Button to a Form
+#  Add a Submit Button to a Form
 
 
 
@@ -486,44 +486,44 @@ Text Field，文本框，在HTML中样式如下：
 ![image](https://user-images.githubusercontent.com/19257507/36626665-de4a8712-1971-11e8-829f-eeb27f18e66a.png)
 
 
-# Lesson: Use HTML5 to Require a Field
-# Lesson: Create a Set of Radio Buttons
-# Lesson: Create a Set of Checkboxes
-# Lesson: Check Radio Buttons and Checkboxes by Default
-# Lesson: Nest Many Elements within a Single Div Element
-# Lesson: Give a Background Color to a Div Element
-# Lesson: Set the ID of an Element
-# Lesson: Use an ID Attribute to Style an Element
-# Lesson: Adjusting the Padding of an Element
-# Lesson: Adjust the Margin of an Element
-# Lesson: Add a Negative Margin to an Element
-# Lesson: Add Different Padding to Each Side of an Element
-# Lesson: Add Different Margins to Each Side of an Element
-# Lesson: Use Clockwise Notation to Specify the Padding of an Element
-# Lesson: Use Clockwise Notation to Specify the Margin of an Element
-# Lesson: Style the HTML Body Element
-# Lesson: Inherit Styles from the Body Element
-# Lesson: Prioritize One Style Over Another
-# Lesson: Override Styles in Subsequent CSS
-# Lesson: Override Class Declarations by Styling ID Attributes
-# Lesson: Override Class Declarations with Inline Styles
+#  Use HTML5 to Require a Field
+#  Create a Set of Radio Buttons
+#  Create a Set of Checkboxes
+#  Check Radio Buttons and Checkboxes by Default
+#  Nest Many Elements within a Single Div Element
+#  Give a Background Color to a Div Element
+#  Set the ID of an Element
+#  Use an ID Attribute to Style an Element
+#  Adjusting the Padding of an Element
+#  Adjust the Margin of an Element
+#  Add a Negative Margin to an Element
+#  Add Different Padding to Each Side of an Element
+#  Add Different Margins to Each Side of an Element
+#  Use Clockwise Notation to Specify the Padding of an Element
+#  Use Clockwise Notation to Specify the Margin of an Element
+#  Style the HTML Body Element
+#  Inherit Styles from the Body Element
+#  Prioritize One Style Over Another
+#  Override Styles in Subsequent CSS
+#  Override Class Declarations by Styling ID Attributes
+#  Override Class Declarations with Inline Styles
 
-# Lesson: Override All Other Styles by using Important
+#  Override All Other Styles by using Important
 
-# Lesson: Use Hex Code for Specific Colors
-# Lesson: Use Hex Code to Color Elements White
-# Lesson: Use Hex Code to Color Elements Red
-# Lesson: Use Hex Code to Color Elements Green
-# Lesson: Use Hex Code to Color Elements Blue
-# Lesson: Use Hex Code to Mix Colors
-# Lesson: Use Hex Code to Color Elements Gray
-# Lesson: Use Hex Code for Specific Shades of Gray
-# Lesson: Use Abbreviated Hex Code
-# Lesson: Use RGB values to Color Elements
-# Lesson: Use RGB to Color Elements White
-# Lesson: Use RGB to Color Elements Red
-# Lesson: Use RGB to Color Elements Green
-# Lesson: Use RGB to Color Elements Blue
-# Lesson: Use RGB to Mix Colors
-# Lesson: Use RGB to Color Elements Gray
+#  Use Hex Code for Specific Colors
+#  Use Hex Code to Color Elements White
+#  Use Hex Code to Color Elements Red
+#  Use Hex Code to Color Elements Green
+#  Use Hex Code to Color Elements Blue
+#  Use Hex Code to Mix Colors
+#  Use Hex Code to Color Elements Gray
+#  Use Hex Code for Specific Shades of Gray
+#  Use Abbreviated Hex Code
+#  Use RGB values to Color Elements
+#  Use RGB to Color Elements White
+#  Use RGB to Color Elements Red
+#  Use RGB to Color Elements Green
+#  Use RGB to Color Elements Blue
+#  Use RGB to Mix Colors
+#  Use RGB to Color Elements Gray
 
