@@ -62,8 +62,6 @@ p的写法是
 
 # Lesson: Use CSS Selectors to Style Elements
 
-# Use CSS Selectors to Style Elements
-
 CSS，即Casading Style Sheets，即层叠样式表，通过在元素`<style></style>`里设置样式。
 
 ```
@@ -86,17 +84,166 @@ CSS，即Casading Style Sheets，即层叠样式表，通过在元素`<style></s
 
 # Lesson: Use a CSS Class to Style an Element
 
+
+class样式可以在HTML里重复使用。
+
+class样式如下
+```
+<style>
+	.blue-text{
+          color: blue;
+        }
+<style>
+```
+
+`<style></style>`表明是样式元素
+
+`.`  表明是class样式
+
+`blue-text` 表明样式名称是 blue-text
+
+`color` 说明属性是颜色
+
+`blue`  说明颜色是蓝色。
+
+HTML引用样式如下：
+```
+<h2 class="blue-text"></h2>
+``` 
+
+`<h2></h2>`说明是元素h2引用该class样式
+
+`class=“ ”` 表明引用的是class样式
+
+`blue- text`  是样式名称
+
 # Lesson: Style Multiple Elements with a CSS Class
+
+
+可以将CSS的Class样式应用于多个元素
+
+引用样式如下
+```
+class="your-class-here"
+```
+
 
 # Lesson: Change the Font Size of an Element
 
+
+设置元素的文字大小
+
+文字大小的CSS形式如下
+
+```
+h1 {
+   font-size; 30px;
+ }
+```
+
+`h1` 表示是设置元素h1的样式
+
+`font-size` 表示设置都是字体大小属性
+
+`30px` 说明字体大小为 30px， px 即pixels，像素
+
+
 # Lesson: Set the Font Family of an Element
+
+
+为元素设置字体，字体的CSS样式如下
+
+```
+h2 {
+   font-family: Sans-serif;
+ }
+```
+
+`h2` 表明设置的是元素h2的样式
+
+`font-family` 表明设置的是字体属性
+
+` Sans-serif ` 表明字体是Sans-serif
+
+字体 有 Sans-serif，Monospace等
+
 # Lesson: Import a Google Font
+
+
+谷歌的字体为Lobster
+
+想用谷歌字体，必须先引用，在HTML的最上方，插入
+
+```
+<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">
+```
+`href` 表明被链接文档的位置
+
+`rel` 表明当前文档和被链接文档的关系，rel即relationship
+
+`stylesheet` 样式表
+
+`type` ，规定被链接文档的MIME类型
+
+MIME，即多用途互联网邮件扩展类型。
+
+
 # Lesson: Specify How Fonts Should Degrade
+
+
+
+浏览器常用字体 `Monospace`，`Serif`，`Sans-Serif`
+
+一种字体不能用时，浏览器会自动识别下一个字体，CSS形式如下
+
+```
+p {
+ font-family: Helvetica, Sans-Serif;
+}
+```
+
+
 
 # Lesson: Add Images to your Website
 
+
+
+添加图片，使用`<img>` ，样式如下
+
+```
+<img src="https://www.your-image-source.com/your-image.jpg" alt="Author standing on a beach with two thumbs up. ">
+```
+`<img>`  说明是图片元素，‘<img>‘ 是自封闭标签。
+
+‘src="图片地址" ’   表明图片的源位置。
+
+'alt="图片说明"'   说明图片的内容是什么，当图片无法显示时，会显示alt的内容。
+
 # Lesson: Size your Images
+
+
+
+设置图片大小，使用`width`，CSS的样式如下
+
+```
+<style>
+  .larger-image {
+    width: 500px;
+  }
+</style>
+```
+`.larger-image` 是class的名称，`.`表明是class，`larger-class`是class的名称。
+
+`width:`   表明是图片的宽度属性
+
+`500px`   是图片设置后的大小，px即 pixels.
+
+在HTML中，引用样式如下
+```
+<img src="#"  alt="" class="larger-image">
+```
+
+
 # Lesson: Add Borders Around your Elements
 # Lesson: Add Rounded Corners with a Border Radius
 # Lesson: Make Circular Images with a Border Radius
