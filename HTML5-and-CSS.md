@@ -31,7 +31,7 @@ p的写法是
 -->
 ```
 
-# Lesson: Comment out HTML
+# Lesson:Comment out HTML
 如果你要开始一个注释，开头用`<!--`
 
 如果你要结束一个注释，结尾用`-->`
