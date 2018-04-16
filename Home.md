@@ -8,11 +8,12 @@ E-Mail:zilongxuan001@163.com
 
 # Get Started with Free Code Camp
 
-1.  Lesson: Learn how Free Code Camp Works Incomplete
-2.  Lesson: Create a GitHub Account and Join our Chat Rooms Incomplete
-3.  Lesson: Configure your Public Profile Incomplete
-4.  Lesson: Join a Campsite in Your City Incomplete
-5.  Lesson: Learn What to Do If You Get Stuck
+1. [Lesson: Learn how Free Code Camp Works Incomplete](http://freecodecamp.com/challenges/learn-how-free-code-camp-works)
+2. [Lesson: Create a GitHub Account and Join our Chat Rooms Incomplete](http://freecodecamp.com/challenges/create-a-github-account-and-join-our-chat-rooms)
+3. [Lesson: Configure your Public Profile Incomplete](http://freecodecamp.com/challenges/configure-your-code-portfolio)
+4. [Lesson: Join a Campsite in Your City Incomplete](http://freecodecamp.com/challenges/join-a-campsite-in-your-city)
+5. [Lesson: Learn What to Do If You Get Stuck](http://freecodecamp.com/challenges/learn-what-to-do-if-you-get-stuck)
+
 
 # [HTML5 and CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS)
 
