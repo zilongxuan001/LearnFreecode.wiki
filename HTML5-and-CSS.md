@@ -487,20 +487,292 @@ Text Field，文本框，在HTML中样式如下：
 
 
 #  Use HTML5 to Require a Field
+
+
+
 #  Create a Set of Radio Buttons
+
+
+
+Radio Buttons，即单选按钮
+
+在HTML中样式如下
+
+```
+<form action="/submit-cat-photo">
+  <input type="text" placeholder="cat photo URL" required>
+  <button type="submit">Submit</button>
+  <label><input type="radio" name="indoor-outdoor">indoor</label>
+  <label><input type="radio" name="indoor-outdoor">outdoor</label>
+</form>
+```
+`<label></label>` ，单选按钮必须内嵌在`label`元素中
+
+`<input>`，radio必须放在input中。
+
+`<input type="radio" name="indoor-outdoor">`，type类型为radio，单选按钮的name必须一致。
+
+在浏览器中显示如下
+
+![image](https://user-images.githubusercontent.com/19257507/36626918-1d6d6dd4-1976-11e8-94ba-a39b93196ee9.png)
+
+
+
 #  Create a Set of Checkboxes
+
+
+
+复选框，和单选按钮差不多，在HTML中样式如下
+```
+<form action="/submit-cat-photo">
+  <label><input type="radio" name="indoor-outdoor"> Indoor</label>
+  <label><input type="radio" name="indoor-outdoor"> Outdoor</label>
+  
+  <label><input type="checkbox" name="personality">catnit</label>
+  <label><input type="checkbox" name="personality">laser</label>
+  <label><input type="checkbox" name="personality">lassgna</label>
+  
+  
+  <input type="text" placeholder="cat photo URL" required>
+ 
+  <button type="submit">Submit</button>
+</form>
+```
+在浏览器中形式如下
+
+![image](https://user-images.githubusercontent.com/19257507/36627029-c8a248fe-1977-11e8-8daa-b250805939dc.png)
+
+
 #  Check Radio Buttons and Checkboxes by Default
+
+为单选按钮和复选框设置默认选项，关键词为`checked`，在`<input>`中设置
+
+在HTML中样式如下
+```
+<form action="/submit-cat-photo">
+  <label><input type="radio" name="indoor-outdoor" checked> Indoor</label>
+  <label><input type="radio" name="indoor-outdoor"> Outdoor</label>
+  <label><input type="checkbox" name="personality" checked> Loving</label>
+  <label><input type="checkbox" name="personality"> Lazy</label>
+  <label><input type="checkbox" name="personality"> Energetic</label>
+  <input type="text" placeholder="cat photo URL" required>
+  <button type="submit">Submit</button>
+</form>
+```
+
+在浏览器中显示如下
+![image](https://user-images.githubusercontent.com/19257507/36627181-095140c4-197a-11e8-9974-5a1fc0f61526.png)
+
+
 #  Nest Many Elements within a Single Div Element
+
+`<div></div>`元素，即division元素，重要 用于盛放其他元素。
+
+在HTML样式如下
+```
+<div>
+  <p>Things cats love:</p>
+  <ul>
+    <li>cat nip</li>
+    <li>laser pointers</li>
+    <li>lasagna</li>
+  </ul>
+  <p>Top 3 things cats hate:</p>
+  <ol>
+    <li>flea treatment</li>
+    <li>thunder</li>
+    <li>other cats</li>
+  </ol>
+</div>
+```
+
+`<div></div>`之间是要盛放的其他元素。
+
+
 #  Give a Background Color to a Div Element
+
+在`<style></style>`设置class
+
+```
+<style>
+     .silver-background{
+    background-color:silver;
+  }
+</style>
+```
+在HTML里设置
+
+```
+<div class="background-color">
+</div>
+```
+浏览器显示如下
+
+![image](https://user-images.githubusercontent.com/19257507/36627452-f0096c46-197d-11e8-9dc9-972af90f498d.png)
+
+
 #  Set the ID of an Element
+
+每个HTML元素可以有唯一一个id属性。
+
+在HTML中设置如下
+
+```
+<h2 id="cat-photo-app">
+```
+
+`id`表明是属性。
+`"cat-photo-app"`是id属性的名称。
+
 #  Use an ID Attribute to Style an Element
+
+可以在CSS里设置id属性，在`<style></style>`里设置
+
+```
+<style>
+   #cat-photo-element {
+  background-color: green;
+}
+</style>
+```
+` #cat-photo-element` ，#是id在CSS里的标识。cat-photo-element是id的名称。
+
+在HTML里引用如下
+
+```
+<form id="cat-photo-element"></form>
+```
+
+
 #  Adjusting the Padding of an Element
+
+控制元素空间的三个属性 
+内边距 padding
+外边距 margin
+边框 border
+
+元素的padding控制元素和边框的距离。
+
+在CSS中设置如下
+
+```
+<style>
+    .box {
+    border-style: solid;
+    border-color: black;
+    border-width: 5px;
+    text-align: center;
+  }
+
+    .green-box {
+    background-color: green;
+    padding: 20px;
+  }
+</style>
+```
+在HTML里设置如下
+
+```
+<h5 class="box green-box">padding</h5>
+```
+
 #  Adjust the Margin of an Element
+
+元素的margin控制元素和边框和周围元素的空间距离。
+
+在CSS中设置如下
+
+```
+<style>
+  .box {
+    border-style: solid;
+    border-color: black;
+    border-width: 5px;
+    text-align: center;
+  }
+ 
+  .green-box {
+    background-color: green;
+    padding: 20px;
+    margin: 20px;
+  }
+</style>
+```
+在HTML中设置如下
+
+```
+ <h5 class="box green-box">padding</h5>
+```
+
 #  Add a Negative Margin to an Element
+
+元素的margin控制边框和周边元素距离，margin为负值，元素的空间会变大。
+
+在CSS中设置如下
+
+```
+.green-box {
+    background-color: green;
+    padding: 20px;
+    margin: -15px;
+}
+```
+
 #  Add Different Padding to Each Side of an Element
+
+
 #  Add Different Margins to Each Side of an Element
+
+可以为元素的四个方向设置不同的内边距。
+在CSS中样式如下
+
+```
+<style>
+	 .green-box {
+    background-color: green;
+    padding-top:40px;
+    padding-right:20px;
+    padding-bottom:20px;
+    padding-left:40px;
+  }
+```
+按照顺时针顺序进行设置。、
+`padding-top` 元素到顶部的内边距
+
+`padding-right` 元素到右边的内边距
+
+`padding-bottom` 元素到底部的内边距
+
+`padding-left` 元素到左边的内边距
+
+
+
 #  Use Clockwise Notation to Specify the Padding of an Element
+
+可以按照顺时针的顺序，简写元素的外边距。
+
+在CSS中的样式如下
+
+```
+<style>
+	padding: 40px 20px 20px 40px;
+</style>
+```
+`padding: 40px 20px 20px 40px;`意思是`padding: 上边 右边 下边 左边`
+
 #  Use Clockwise Notation to Specify the Margin of an Element
+
+可以顺时针顺序，简写元素的外边距
+
+```
+<style>
+	 margin: 40px 20px 20px 40px;
+</style>
+```
+
+` margin: 40px 20px 20px 40px;`意思为`margin: 上边 右边 下边 左边`
+
+
 #  Style the HTML Body Element
 #  Inherit Styles from the Body Element
 #  Prioritize One Style Over Another
