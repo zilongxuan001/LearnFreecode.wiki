@@ -25,7 +25,7 @@ E-Mail:zilongxuan001@163.com
 5. [Lesson: Comment out HTML](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#Lesson:comment-out-html)
 6. [Lesson: Fill in the Blank with Placeholder Text](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#Lesson:fill-in-the-blank-with-placeholder-text)
 7. [Lesson: Delete HTML Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#Lesson:delete-html-elements)
-8. [Lesson: Change the Color of Text](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#Lesson:change-the-color-of-text)
+8. [Lesson: Change the Color of Text](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#change-the-color-of-text)
 9. [Lesson: Use CSS Selectors to Style Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#Lesson:use-css-selectors-to-style-elements)
 10. [Lesson: Use a CSS Class to Style an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#Lesson:use-a-css-class-to-style-an-element)
 11. [Lesson: Style Multiple Elements with a CSS Class](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#Lesson:style-multiple-elements-with-a-css-class)
