@@ -42,7 +42,7 @@ p的写法是
 # Lesson: Delete HTML Elements
 删除不必要的元素，这里删除了h1标题。
 
-# Lesson: Change the Color of Text
+# Change the Color of Text
 
 使用内联样式(inline style)，修改标题样式
 
