@@ -309,31 +309,216 @@ E-Mail:zilongxuan001@163.com
 18. Bonfire: Caesar's Cipher
 
 # Basic Front End Development Projects
+
+1. [Lesson: Get Set for Ziplines](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Set-for-Ziplines)
+2. [Zipline: Build a Personal Portfolio Webpage](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Personal-Portfolio-Webpage)
+3. [Zipline: Build a Random Quote Machine](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Random-Quote-Machine)
+4. [Zipline: Show the Local Weather](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Show-the-Local-Weather)
+5. [Zipline: Build a Pomodoro Clock](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Pomodoro-Clock)
+6. [Zipline: Use the Twitch.tv JSON API](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Use-the-Twitch.tv-JSON-API)
+7. [Zipline: Build a JavaScript Calculator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-JavaScript-Calculator)
+
 # Intermediate Algorithm Scripting
+
+1. [Bonfire: Sum All Numbers in a Range](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Sum-All-Numbers-in-a-Range)
+2. [Bonfire: Diff Two Arrays](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Diff-Two-Arrays)
+3. [Bonfire: Roman Numeral Converter](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Roman-Numeral-Converter)
+4. [Bonfire: Where art thou](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Where-art-thou)
+5. [Bonfire: Search and Replace](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Search-and-Replace)
+6. [Bonfire: Pig Latin](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Pig-Latin)
+7. [Bonfire: DNA Pairing](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-DNA-Pairing)
+8. [Bonfire: Missing letters](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Missing-letters)
+9. [Bonfire: Boo who](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Boo-who)
+10. [Bonfire: Sorted Union](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Sorted-Union)
+11. [Bonfire: Convert HTML Entities](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Convert-HTML-Entities)
+12. [Bonfire: Spinal Tap Case](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Spinal-Tap-Case)
+13. [Bonfire: Sum All Odd Fibonacci Numbers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Sum-All-Odd-Fibonacci-Numbers)
+14. [Bonfire: Sum All Primes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Sum-All-Primes)
+15. [Bonfire: Smallest Common Multiple](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Smallest-Common-Multiple)
+16. [Bonfire: Finders Keepers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Finders-Keepers)
+17. [Bonfire: Drop it](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Drop-it)
+18. [Bonfire: Steamroller](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Steamroller)
+19. [Bonfire: Binary Agents](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Binary-Agents)
+20. [Bonfire: Everything Be True](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Everything-Be-True)
+21. [Bonfire: Arguments Optional](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Arguments-Optional)
+
+
 # JSON APIs and Ajax
+
+
+1. [Lesson: Trigger Click Events with jQuery Incomplete](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Trigger-Click-Events-with-jQuery)
+2. [Lesson: Change Text with Click Events](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Change-Text-with-Click-Events)
+3. [Lesson: Get JSON with the jQuery getJSON Method](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-JSON-with-the-jQuery-getJSON-Method)
+4. [Lesson: Convert JSON Data to HTM](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Convert-JSON-Data-to-HTML)
+5. [Lesson: Render Images from Data Sources](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Render-Images-from-Data-Sources)
+6. [Lesson: Prefilter JSON](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Prefilter-JSON)
+7. [Lesson: Get Geo-location Data](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Geo-location-Data)
+
 # Intermediate Front End Development Projects
+1. [Zipline: Stylize Stories on Camper News](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Stylize-Stories-on-Camper-News)
+2. [Zipline: Wikipedia Viewer](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Wikipedia-Viewer)
+3. [Zipline: Build a Tic Tac Toe Game](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Tic-Tac-Toe-Game)
+4. [Zipline: Build a Simon Game](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Simon-Game)
+
+
+
 # Claim Your Front End Development Certificate
 
+1. [My Front End Development Certificate](http://www.freecodecamp.com/rafase282/front-end-certification)
 
 # SASS
 
+1. Lesson: Learn SASS Challenges
 
 # React
-# React Projects
-# D3
-# Data Visualization Projects
-# Claim Your Data Visualization Certificate
+1. Lesson: Learn React Challenges
 
-# Upper Intermediate Algorithm Scripting
-# Automated Testing and Debugging
-# Advanced Algorithm Scripting
-# AngularJS (Legacy Material)
-# Git
-# Node.js and Express.js
-# MongoDB
-# API Projects
-# Dynamic Web Applications
-# Claim Your Back End Development Certificate
+# React Projects
+1. Zipline: Build a Markdown Previewer
+2. Zipline: Build a Camper Leaderboard
+3. Zipline: Build a Recipe Box
+4. Zipline: Build the Game of Life
+5. Zipline: Build a Roguelike Dungeon Crawler Game
+
+
+# D3
+1. Lesson: Learn D3 Challenges
+
+# Data Visualization Projects
+
+1. Zipline: Visualize Data with a Bar Chart
+2. Zipline: Visualize Data with a Scatterplot Graph
+3. Zipline: Visualize Data with a Heat Map
+4. Zipline: Show Relationships with a Force Directed Graph
+5. Zipline: Map Data Across the Globe
+
+
+# Claim Your Data Visualization Certificate
+1.Lesson: Claim Your Data Visualization Certificate
+
+  ## Upper Intermediate Algorithm Scripting
+
+   1. [Bonfire: Make a Person](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Make-a-Person)
+   2. [Bonfire: Map the Debris](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Map-the-Debris)
+   3. [Bonfire: Pairwise](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Pairwise)
+
+   ## Automated Testing and Debugging
+
+   1. [Lesson: Use the Javascript Console](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-the-Javascript-Console)
+   2. [Lesson: Using typeof](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Using-typeof)
+
+   ## Advanced Algorithm Scripting
+
+   1. [Bonfire: Validate US Telephone Numbers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Validate-US-Telephone-Numbers)
+   2. [Bonfire: Symmetric Difference](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Symmetric-Difference)
+   3. [Bonfire: Exact Change](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Exact-Change)
+   4. [Bonfire: Inventory Update](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Inventory-Update)
+   5. [Bonfire: No repeats please](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-No-repeats-please)
+   6. [Bonfire: Friendly Date Ranges](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Friendly-Date-Ranges)
+
+   ## AngularJS
+
+   - [Lesson: Get Started with Angular.js](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js)
+     - [Creating Modules](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#creating-modules)
+     - [Including the module](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#including-the-module)
+     - [Expressions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#expressions)
+     - [Controllers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#controllers)
+     - [Show and Hide Buttons](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#show-and-hide-buttons)
+   - [Lesson: Apply Angular.js Directives](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Apply-Angularjs-Directives)
+     - [Filters](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Apply-Angularjs-Directives#filters)
+   - [Lesson: Power Forms with Angular.js](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Power-Forms-with-Angularjs)
+   - [Lesson: Customize Angular.js Directives](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Customize-Angularjs-Directives)
+   - [Lesson: Create Angular.js Services](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Create-Angularjs-Services)
+
+   ## Git
+
+   1. [Lesson: Save your Code Revisions Forever with Git](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git)
+
+   - [Install and configure Git](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#install-and-configure-git)
+   - [Create a local repository](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#create-a-local-repository)
+   - [Check status, add and commit changes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#check-status-add-and-commit-changes)
+   - [Get a GitHub account](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#get-a-github-account)
+   - [Connect local repositories to remote ones on GitHub.com](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#connect-local-repositories-to-remote-ones-on-githubcom)
+   - [Fork and clone an open source repository](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#fork-and-clone-an-open-source-repository)
+   - [Create a branch for features/changes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#create-a-branch-for-featureschanges)
+   - [Add and sync with a collaborator (Hi, @reporobot!)](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#add-and-sync-with-a-collaborator)
+   - [Push and pull to sync changes to GitHub.com](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#push-and-pull-to-sync-changes-to-githubcom)
+   - [Create a pull request](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#create-a-pull-request)
+   - [Merge and delete branches](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#merge-and-delete-branches)
+
+   ## Node.js and Express.js
+
+   - [Lesson: Manage Packages with NPM](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM)
+     - [Install NPM](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#install-npm)
+     - [Setup Dev Envirioment](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#setup-development-envirioment)
+     - [Start A project](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#start-a-project)
+     - [Install a Module](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#install-a-module)
+     - [Listing Dependencies](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#listing-dependencies)
+     - [NPM Test](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#npm-test)
+     - [Package Niceties](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#package-niceties)
+     - [Publish](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#publish)
+     - [Version](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#version)
+   - [Lesson: Start a Node.js Server](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server)
+     - [Baby Steps](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#baby-steps)
+     - [My First I/O](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#my-first-io)
+     - [My First ASYNC I/O](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#my-first-async-io)
+     - [Filtered LS](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#filtered-ls)
+     - [Make it Modular](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#make-it-modular)
+     - [HTTP Client](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#http-client)
+   - [Lesson: Continue working with Node.js Servers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Continue-working-with-Node.js-Servers)
+     - [HTTP Collect](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Continue-working-with-Node.js-Servers#http-collect)
+     - [Juggling Async](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Continue-working-with-Node.js-Servers#juggling-async)
+     - [Time Server](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Continue-working-with-Node.js-Servers#time-server)
+   - [Lesson: Finish working with Node.js Servers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finish-working-with-Nodejs-Servers)
+     - [HTTP File Server](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finish-working-with-Nodejs-Servers#http-file-server)
+     - [HTTP Uppercaserer](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finish-working-with-Nodejs-Servers#http-uppercaserer)
+     - [HTTP JSON API Server](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finish-working-with-Nodejs-Servers#http-json-api-server)
+   - [Lesson: Build Web Apps with Express.js](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Build-Web-Apps-With-Express)
+     - [Hello World!](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Hello-World)
+     - [Static](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Static)
+     - [Jade](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Jade)
+     - [Good Old Form](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Good-Old-Form)
+     - [Stylish CSS](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Stylish-CSS)
+     - [Param Pam Pam](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Param-Pam-Pam)
+     - [What's In Query](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Whats-In-Query)
+     - [JSON Me](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-JSON-Me)
+
+   ## MongoDB
+
+   1. [Lesson: Store Data in MongoDB](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Store-Data-In-MongoDB)
+
+   - [Mongod](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Mongod)
+   - [Connect](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Connect)
+   - [Find](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Find)
+   - [Find Project](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Find-project)
+   - [Insert](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Insert)
+   - [Update](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Update)
+   - [Remove](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Remove)
+   - [Count](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Count)
+   - [Aggregate](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Aggregate)
+   - [Rounding](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Rounding)
+
+   ## API Projects
+
+   - [Get Set for our Back End Development Projects](https://www.freecodecamp.com/challenges/get-set-for-our-back-end-development-projects)
+     - [Ubuntu Setup](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MERN-on-Ubuntu)
+   - [Timestamp Microservice](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Timestamp-Microservice)
+   - [Request Header Parser Microservice](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Request-Header-Parser-Microservice)
+   - [URL Shortener Microservice](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/URL-Shortener-Microservice)
+   - [Image Search Abstraction Layer](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Image-Search-Abstraction-Layer)
+   - File Metadata Microservice
+
+   ## Dynamic Web Applications
+
+   1. [Build a Voting App](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Build-a-Voting-App)
+   2. Build a Nightlife Coordination App
+   3. Chart the Stock Market
+   4. Manage a Book Trading Club
+   5. Build a Pinterest Clone
+
+   ## Claim Your Full Stack Development Certificate
+
+   1. My Full Stack Development Certificate
 
 # [codepen操作方法20180223](https://github.com/zilongxuan001/LearnFreecode/wiki/codepen%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%9520180223)
 
