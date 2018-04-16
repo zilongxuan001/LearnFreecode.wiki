@@ -245,19 +245,247 @@ p {
 
 
 # Lesson: Add Borders Around your Elements
+
+
+
+CSS的图片边框属性有`style`，`color`，`width`， CSS样式如下：
+
+```
+<style>
+  .thin-red-border {
+    border-color: red;
+    border-width: 5px;
+    border-style: solid;
+  }
+</style>
+```
+`.thin-red-border`  表明这是个class，class名称为`thin-red-border`
+
+`border-color` 说明边框颜色属性
+
+`red`  说明边框颜色为红色
+
+`border-width` 说明边框宽度属性
+
+`5px`  说明边框宽度为5 pixels
+
+`border-style`  说明边框样式属性
+
+`solid` 说明边框样式为solid 
+
+
+在HTML中引用如下
+
+```
+<img class="thin-red-border">
+```
+
+另外，一个元素可以插入多个class属性，样式如下
+```
+<img class="class1  class2">
+```
+
 # Lesson: Add Rounded Corners with a Border Radius
+
+
+
+使用`border-radius`，可以设置边框的圆角大小，CSS样式如下：
+
+```
+border-radius: 10px;
+```
+
+`border-radius`说明设置的是边框圆角属性
+
+`10px` 说明边框圆角大小为10px
+
+
 # Lesson: Make Circular Images with a Border Radius
+
+
+可以用百分比调节边框边角的大小，CSS的样式如下
+```
+border-radius: 50%;
+```
+
 # Lesson: Link to External Pages with Anchor Elements
+
+
+使用`a`元素（全称“anchor”元素），可以链接到其他页面，在HTML中的形式如下
+```
+<p>Here's a <a href="http://freecodecamp.org"> link to Free Code Camp</a> for you to follow.</p>
+```
+
+`<p></p>`是段落元素
+
+`<a></a>` 是锚定元素
+
+`href="链接地址"` 是链接的外部页面地址
+
+`link to Free Code Camp` 是链接的文字，点击改文字，即可链接到其他页面。
+
+
+![image](https://user-images.githubusercontent.com/19257507/36580504-82355598-18a3-11e8-997e-fcd9b4ce2ed0.png)
+
+
 # Lesson: Nest an Anchor Element within a Paragraph
+
+
+
+元素的嵌套就是把一个元素放到另外一个元素里，如把`<a></a>`放到`<p></p>`里，形式如下。
+
+```
+<p>Here's a <a href="https://freecodecamp.org"> link to Free Code Camp</a> for you to follow.</p>
+```
+ 
+
 # Lesson: Make Dead Links using the Hash Symbol
+
+
+可以用哈希符号 `#`，制作死链接。
+
+当你不知道链接地址时，可以用`#`暂时代替链接地址，相当于占位符。HTML的形式如下
+
+```
+<a href="#"></a>
+```
+
+`<a></a>` 是锚定元素
+
+`href=""` 是链接符号，要链接地址
+
+`#` 是哈希符号，暂时占据链接地址。
+
+
 # Lesson: Turn an Image into a Link
+
+
+
+使用`<a></a>`可以将图片作为链接，只需要将`<img>`潜逃到`<a></a>`中即可，HTML中形式如下
+
+```
+<a href="#"><img src="https://bit.ly/fcc-running-cats" alt="Three kittens running towards the camera. "></a>
+```
+
+`<a></a>` 是锚定元素
+
+`<img>`是图片元素
+
+
 # Lesson: Add Alt Text to an Image for Accessibility
+
+
+
+
 # Lesson: Create a Bulleted Unordered List
+
+无序列表，unordered list，或者bullet point-style lists。
+
+在HTML中样式如下：
+
+```
+<ul>
+  <li>milk</li>
+  <li>cheese</li>
+</ul>
+```
+`<ul></ul>` 即unordered lists。
+
+`<li></li>` 即list。
+
+无序列表在浏览器显示形式为
+
+![image](https://user-images.githubusercontent.com/19257507/36623467-fc6295be-193f-11e8-94da-076980b7e454.png)
+
 # Lesson: Create an Ordered List
+
+# Create an Ordered List
+
+有序列表，即ordered lists，或numbered-style lists，按自然数字排序的列表。在HTML中形式如下
+
+```
+<ol>
+  <li>Dog</li>
+  <li>Cat</li>
+</ol>
+```
+
+`<ol></ol>` 即ordered lists。
+
+`<li></li>` 即lists。
+
+在浏览器中的形式如下
+![image](https://user-images.githubusercontent.com/19257507/36624259-d71d7da2-1947-11e8-8883-63ad11078f03.png)
+
 # Lesson: Create a Text Field
+
+
+
+创建网页表单，网页表单就是客户填写信息的内容。
+
+Text Field，文本框，在HTML中样式如下：
+
+```
+<input  type="text">
+```
+
+`<input>`  输入框元素，是自封闭元素。
+
+`type="text"` 输入类型为text。
+
 # Lesson: Add Placeholder Text to a Text Field
+
+
+
+为文本输入框加入占位符（Placeholder）。所谓占位符，就是不填入任何东西时，浏览器默认显示的文字。
+在HTML的样式如下
+
+```
+<input type="text" placeholder="文本">
+```
+`placeholder="文本"` ，`文本`即浏览器默认出现的文本。
+
+
 # Lesson: Create a Form Element
+
+
+
+建立`form`元素，用户在文本框输入的信息可以传送到服务器上。
+
+在HTML的样式如下
+
+```
+<form action="/submit-cat-photo">
+  <input type="text" placeholder="cat photo URL">
+</form>
+```
+`<form></form>` ，表明是form的表单元素。
+
+`action="/submit-cat-photo"`，`action`是属性， "/submit-cat-photo"是服务器地址。
+
 # Lesson: Add a Submit Button to a Form
+
+
+
+添加`submit`提交按钮到表单中。
+
+在HTML中样式如下
+
+```
+<form action="/submit-cat-photo">
+  <input type="text" placeholder="cat photo URL">
+  <button type="submit">Submit</button>
+</form>
+```
+
+`<button></button>`表明是按钮元素
+`type="submit"`  表明按钮元素类型是submit。
+
+在浏览器中显示如下
+
+![image](https://user-images.githubusercontent.com/19257507/36626665-de4a8712-1971-11e8-829f-eeb27f18e66a.png)
+
+
 # Lesson: Use HTML5 to Require a Field
 # Lesson: Create a Set of Radio Buttons
 # Lesson: Create a Set of Checkboxes
