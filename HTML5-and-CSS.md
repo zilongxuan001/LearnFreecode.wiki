@@ -20,16 +20,69 @@ p的写法是
 
 # Lesson: Uncomment HTML
 
+注释就是让你的注释留在代码里，却不影响代码本身。
+
+注释也常用于不删除代码，又让代码不起作用。
+
+注释的形式是
+```
+<!--
+代码
+-->
+```
 
 # Lesson: Comment out HTML
+如果你要开始一个注释，开头用`<!--`
+
+如果你要结束一个注释，结尾用`-->`
 
 # Lesson: Fill in the Blank with Placeholder Text
+通常使用`lorem ipsum text`作为文字占位符，lorem ipsum，译为“乱数假文”。
 
 # Lesson: Delete HTML Elements
+删除不必要的元素，这里删除了h1标题。
 
 # Lesson: Change the Color of Text
 
+使用内联样式(inline style)，修改标题样式
+
+`<h2 style="color: blue">CatPhotoApp</h2>`
+
+其中，
+ `<h2></h2>`  是标题元素;
+
+  ` style="  " `     是内联样式;
+
+ ` color: XXXX `    说明设置的是颜色样式;
+
+  ` blue `     说明标题的文字颜色;
+
+  ` CatPhotoApp `    是标题文字，会显示在网页中。
+
+
 # Lesson: Use CSS Selectors to Style Elements
+
+# Use CSS Selectors to Style Elements
+
+CSS，即Casading Style Sheets，即层叠样式表，通过在元素`<style></style>`里设置样式。
+
+```
+<style>
+     h2  {color: red;}
+</style>
+```
+
+这种属于元素样式，直接设置元素的样式，如颜色，字体，字体大小，图片大小，内外边距等。
+
+`<style></style>`表明是CSS，在里面设置样式
+
+`h2 { }` 表明元素名称，设置的是h2的样式，即所有的h2元素都使用该样式。
+
+`color: ` 表示设置的属性是颜色
+
+` red`  表示字体颜色是红色。
+
+
 
 # Lesson: Use a CSS Class to Style an Element
 
