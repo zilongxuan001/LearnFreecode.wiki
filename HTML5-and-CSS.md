@@ -1,5 +1,5 @@
 # Say Hello to HTML Elements
-***
+
 
 
 `<h1>Hello</h1>`是一个HTML元素
@@ -38,11 +38,14 @@ p的写法是
 
 如果你要结束一个注释，结尾用`-->`
 
+
 #  Fill in the Blank with Placeholder Text
 通常使用`lorem ipsum text`作为文字占位符，lorem ipsum，译为“乱数假文”。
 
+
 #  Delete HTML Elements
 删除不必要的元素，这里删除了h1标题。
+
 
 # Change the Color of Text
 
@@ -401,7 +404,7 @@ border-radius: 50%;
 
 #  Create an Ordered List
 
-# Create an Ordered List
+
 
 有序列表，即ordered lists，或numbered-style lists，按自然数字排序的列表。在HTML中形式如下
 
