@@ -1,6 +1,8 @@
 # Welcome
 
-此wiki用作我的FreeCodeCamp记录。目录模仿的是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)，内容是自己的思考和理解。
+此wiki用作我的FreeCodeCamp记录。
+
+因为FreeCodeCamp的版本更新，我的版本是参考是目前（20180418）的版本。
 
 # Contact me
 
@@ -575,3 +577,9 @@ E-Mail:zilongxuan001@163.com
 # [codepen操作方法20180223](https://github.com/zilongxuan001/LearnFreecode/wiki/codepen%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%9520180223)
 
 # [Issues的正确使用方法 180223](https://github.com/zilongxuan001/LearnFreecode/wiki/Issues%E7%9A%84%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95-180223) 
+
+
+文档记录：
+201804，目录参考的是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)，内容是自己的思考和理解。
+
+20180418，根据FreeCodecamp目录调整。
