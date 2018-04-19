@@ -29,9 +29,9 @@ E-Mail:zilongxuan001@163.com
 
 9. [Lesson: Change the Color of Text](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#change-the-color-of-text)
 
-10. [Join a freeCodeCamp Study Group in Your City](https://www.freecodecamp.org/challenges/join-a-freecodecamp-study-group-in-your-city)
+10. [Lesson:Join a freeCodeCamp Study Group in Your City](https://www.freecodecamp.org/challenges/join-a-freecodecamp-study-group-in-your-city)
 
-11. [Become a Supporter](https://www.freecodecamp.org/challenges/become-a-supporter)
+11. [Lesson:Become a Supporter](https://www.freecodecamp.org/challenges/become-a-supporter)
 
 12. [Lesson: Use CSS Selectors to Style Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-css-selectors-to-style-elements)
 
