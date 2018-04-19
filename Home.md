@@ -580,6 +580,7 @@ E-Mail:zilongxuan001@163.com
 
 
 文档记录：
-201804，目录参考的是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)，内容是自己的思考和理解。
+20180412，目录参考的是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)，内容是自己的思考和理解。      
+
 
 20180418，根据FreeCodecamp目录调整。
