@@ -721,7 +721,7 @@ Radio Buttons，即单选按钮
 #  Add Different Padding to Each Side of an Element
 
 
-#  Add Different Margins to Each Side of an Element
+
 
 可以为元素的四个方向设置不同的内边距。
 在CSS中样式如下
