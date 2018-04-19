@@ -2,7 +2,7 @@
 
 此wiki用作我的FreeCodeCamp记录。
 
-因为FreeCodeCamp的版本更新，我的版本是参考是目前（20180418）的版本。
+
 
 # Contact me
 
@@ -582,5 +582,4 @@ E-Mail:zilongxuan001@163.com
 文档记录：
 20180412，目录参考的是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)，内容是自己的思考和理解。      
 
-
-20180418，根据FreeCodecamp目录调整。
+20180418，根据FreeCodecamp最新版本目录调整。
