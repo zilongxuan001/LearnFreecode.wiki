@@ -779,28 +779,366 @@ Radio Buttons，即单选按钮
 
 
 #  Style the HTML Body Element
+
+每个HTML页面都有body元素。
+
+为了证明body元素的存在，可以在CSS中设置
+
+```
+<style>
+        body {
+             background-color:black;
+}
+</style>
+```
+
+这样，就将页面改成了黑色。
+
+
 #  Inherit Styles from the Body Element
+
+其他元素可以继承body元素的属性，样式如下
+
+```
+<style>
+  body {
+    background-color: black;
+    color:green;
+    font-family: Monospace;
+  }
+
+</style>
+
+<h1>Hello World</h1>
+```
+只需要在CSS的body中设置颜色和字体样式，h1的字体颜色和样式就会继承body的样式。
+
+在浏览器中显示如下
+
+![image](https://user-images.githubusercontent.com/19257507/36657168-8666cf92-1b06-11e8-9318-6f2c0c65f596.png)
+
+
 #  Prioritize One Style Over Another
+
+在CSS中，class的优先级，会高于body的优先级。
+
+样式如下：
+```
+<style>
+  body {
+    background-color: black;
+    font-family: Monospace;
+    color: green;
+  }
+  
+  .pink-text{
+    color: pink;
+  }
+</style>
+<h1 class="pink-text">Hello World!</h1>
+
+```
+class`pink-text`设置字体为粉色，body设置字体颜色为绿色，由于class的优先级比较高，h1的颜色为粉色。
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36657411-7b045434-1b07-11e8-9ba3-09c59ef9fdd4.png)
+
+
+
 #  Override Styles in Subsequent CSS
+
+class的样式可以覆盖body的样式
+
+下边的class样式可覆盖上边的class的样式。因为浏览器读取CSS的顺序是从上到下，所以最下面的class优先级最高。
+
+
+```
+<style>
+  body {
+    background-color: black;
+    font-family: Monospace;
+    color: green;
+  }
+  .pink-text {
+    color: pink;
+  }
+  
+  .blue-text {
+    color: blue;
+  }
+</style>
+<h1 class="pink-text blue-text">Hello World!</h1>
+
+```
+由于`blue-text`比`pink-text`位置靠下，所以以blue-text为准。
+
+浏览器中样式如下
+![image](https://user-images.githubusercontent.com/19257507/36657652-5b7cca82-1b08-11e8-8cd8-563734d856a0.png)
+
+
 #  Override Class Declarations by Styling ID Attributes
+
+id样式可以覆盖class样式，无论id在class上面还是下面
+
+```
+<style>
+  body {
+    background-color: black;
+    font-family: Monospace;
+    color: green;
+  }
+  .pink-text {
+    color: pink;
+  }
+  
+  #orange-text{
+    color:orange;
+  } 
+  
+  .blue-text {
+    color: blue;
+  }
+</style>
+<h1 class="pink-text blue-text" id="orange-text">Hello World!</h1>
+
+```
+在CSS中，class`blue-text`虽然在id`orange-text`下面，但是id的优先级高于class，所以h1的颜色为桔色。
+
+在浏览器中显示如下
+![image](https://user-images.githubusercontent.com/19257507/36658231-98663580-1b0a-11e8-8cf2-fe464de82e10.png)
+
+
 #  Override Class Declarations with Inline Styles
+
+行内样式（inline-styles）可以覆盖所有的CSS样式（id，class, body）
+
+举例如下
+```
+
+<style>
+  body {
+    background-color: black;
+    font-family: Monospace;
+    color: green;
+  }
+  #orange-text {
+    color: orange;
+  }
+  .pink-text {
+    color: pink;
+  }
+  .blue-text {
+    color: blue;
+  }
+</style>
+<h1 style="color:white" id="orange-text" class="pink-text blue-text">Hello World!</h1>
+```
+由于`style="color:white"`高于CSS样式，所以h1颜色为白色。
+
+浏览器中显示如下
+![image](https://user-images.githubusercontent.com/19257507/36658571-23d3ec9c-1b0c-11e8-9a8c-a57349897550.png)
+
 
 #  Override All Other Styles by using Important
 
+为什么要覆盖CSS样式？
+
+这是因为很多情况下，你会使用CSS库。CSS库会覆盖你的CSS样式。当你确定一个元素需要一个特殊的样
+时，就需要覆盖CSS库的样式。
+
+在你的CSS中加入`!important`，就能够覆盖所有样式。
+
+```
+<style>
+  body {
+    background-color: black;
+    font-family: Monospace;
+    color: green;
+  }
+  #orange-text {
+    color: orange;
+  }
+  .pink-text {
+    color: pink !important;
+  }
+  .blue-text {
+    color: blue;
+  }
+</style>
+<h1 id="orange-text" class="pink-text blue-text" style="color: white">Hello World!</h1>
+
+```
+
+在class`.pink-text`中加入了` color: pink !important;`，那么h1颜色就会变成粉色。
+
+在浏览器中显示如下
+![image](https://user-images.githubusercontent.com/19257507/36658918-980b35a6-1b0d-11e8-8f8d-0948944fcf40.png)
+
+
+
 #  Use Hex Code for Specific Colors
-#  Use Hex Code to Color Elements White
-#  Use Hex Code to Color Elements Red
-#  Use Hex Code to Color Elements Green
-#  Use Hex Code to Color Elements Blue
+Hex，即Hexadecimals，16进制，0-9表示前10位
+A 代表10
+B代表11
+C代表12
+D代表13
+E代表14
+F代表15
+
+Hex Code，即用6个十六进制数字表示颜色，
+前两个表示R（red）
+中间两个数字表示G（green）
+后两个数字表示B(blue)
+
+
+`#000000`表示黑色
+用法示例如下
+```
+<style>
+  body {
+    background-color: #000000;
+  }
+</style>
+```
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36660543-78983858-1b13-11e8-9a15-7e705d0a8df6.png)
+
 #  Use Hex Code to Mix Colors
-#  Use Hex Code to Color Elements Gray
-#  Use Hex Code for Specific Shades of Gray
+
+利用6个十六进制数字，可以表达1600万多个颜色。
+
+`0` 是十六进制中最小的数字，代表颜色的完全缺失。
+`F`是十六进制中最大的数字，代表颜色的最大亮值。
+
+示例如下
+
+```
+
+<style>
+  .red-text {
+    color: #FF0000;
+  }
+  .green-text {
+    color: #00FF00;
+  }
+  .dodger-blue-text {
+    color: #2998E4;
+  }
+  .orange-text {
+    color: #FFA500;
+  }
+</style>
+
+<h1 class="red-text">I am red!</h1>
+
+<h1 class="green-text">I am green!</h1>
+
+<h1 class="dodger-blue-text">I am dodger blue!</h1>
+
+<h1 class="orange-text">I am orange!</h1>
+
+```
+dodgor-blue，宝蓝色
+
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36661318-e589c4b6-1b15-11e8-9ab4-81d279f5753b.png)
+
 #  Use Abbreviated Hex Code
+
+可以使用简写，将6个十六进制数字缩写为3个数字，不过可选的颜色也就变成了4000种。
+
+`#0FF` 青色（Cyan）
+`#0F0` 绿色
+`#F00` 红色
+`#F0F` 紫红色(Fuchsia)
+
+示例如下
+```
+
+<style>
+  .red-text {
+    color: #F00;
+  }
+  .fuchsia-text {
+    color: #F0F;
+  }
+  .cyan-text {
+    color: #0FF;
+  }
+  .green-text {
+    color: #0F0;
+  }
+</style>
+
+<h1 class="red-text">I am red!</h1>
+
+<h1 class="fuchsia-text">I am fuchsia!</h1>
+
+<h1 class="cyan-text">I am cyan!</h1>
+
+<h1 class="green-text">I am green!</h1>
+
+```
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36661954-c6eea04c-1b17-11e8-9769-2fe3fdea0499.png)
+
 #  Use RGB values to Color Elements
-#  Use RGB to Color Elements White
-#  Use RGB to Color Elements Red
-#  Use RGB to Color Elements Green
-#  Use RGB to Color Elements Blue
+
+在CSS中，除了十六进制表示颜色，可以使用RGB值，样式如下
+
+```
+rgb(0,0,0)
+```
+意思是 `rgb(红，绿，蓝)`
+
+举例如下
+```
+
+<style>
+  body {
+    background-color: rgb(0,0,0);
+  }
+</style>
+
+```
+浏览器显示颜色为黑色。
+
 #  Use RGB to Mix Colors
-#  Use RGB to Color Elements Gray
+
+用不同的RGB值表示不同的颜色
+
+示例如下
+```
+
+<style>
+  .red-text {
+    color: rgb(255,0,0);
+  }
+  .orchid-text {
+    color: rgb(218,112,214);
+  }
+  .sienna-text {
+    color: rgb(160,82,45);
+  }
+  .blue-text {
+    color: rgb(0,0,255);
+  }
+</style>
+
+<h1 class="red-text">I am red!</h1>
+
+<h1 class="orchid-text">I am orchid!</h1>
+
+<h1 class="sienna-text">I am sienna!</h1>
+
+<h1 class="blue-text">I am blue!</h1>
+
+```
+orchid 淡紫色
+sienna 赭色，红褐色
+
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36663067-5ab65ef2-1b1b-11e8-9b2e-ae7c308b5601.png)
+
+
+
 
