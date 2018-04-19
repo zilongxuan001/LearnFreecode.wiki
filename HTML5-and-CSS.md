@@ -377,7 +377,7 @@ border-radius: 50%;
 `<img>`是图片元素
 
 
-#  Add Alt Text to an Image for Accessibility
+
 
 
 
