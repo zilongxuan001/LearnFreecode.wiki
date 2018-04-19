@@ -1,374 +1,442 @@
-Welcome
+# Welcome
 
-此wiki用作我的FreeCodeCamp记录。目录模仿的是大神Rafael J. Rodriguez，内容是自己的思考和理解。
+此wiki用作我的FreeCodeCamp记录。目录模仿的是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)，内容是自己的思考和理解。
 
-Contact me
+# Contact me
 
 E-Mail:zilongxuan001@163.com
 
-Get Started with Free Code Camp
+# Get Started with Free Code Camp
 
-1. Lesson: Learn how Free Code Camp Works Incomplete
-2. Lesson: Create a GitHub Account and Join our Chat Rooms Incomplete
-3. Lesson: Configure your Public Profile Incomplete
-4. Lesson: Join a Campsite in Your City Incomplete
-5. Lesson: Learn What to Do If You Get Stuck
+1. [Lesson: Learn how Free Code Camp Works Incomplete](http://freecodecamp.com/challenges/learn-how-free-code-camp-works)
+2. [Lesson: Create a GitHub Account and Join our Chat Rooms Incomplete](http://freecodecamp.com/challenges/create-a-github-account-and-join-our-chat-rooms)
+3. [Lesson: Configure your Public Profile Incomplete](http://freecodecamp.com/challenges/configure-your-code-portfolio)
+4. [Lesson: Join a Campsite in Your City Incomplete](http://freecodecamp.com/challenges/join-a-campsite-in-your-city)
+5. [Lesson: Learn What to Do If You Get Stuck](http://freecodecamp.com/challenges/learn-what-to-do-if-you-get-stuck)
 
-HTML5 and CSS
 
-1. Learn How freeCodeCamp Works
-2. Lesson: Say Hello to HTML Elements
-3. Lesson: Headline with the h2 Element
-4. Lesson: Inform with the Paragraph Element
-5. Lesson: Uncomment HTML
-6. Lesson: Comment out HTML
-7. Lesson: Fill in the Blank with Placeholder Text
-8. Lesson: Delete HTML Elements
-9. Lesson: Change the Color of Text
-10. Join a freeCodeCamp Study Group in Your City
-11. Become a Supporter
-12. Lesson: Use CSS Selectors to Style Elements
-13. Lesson: Use a CSS Class to Style an Element
-14. Lesson: Style Multiple Elements with a CSS Class
-15. Lesson: Change the Font Size of an Element
-16. Lesson: Set the Font Family of an Element
-17. Lesson: Import a Google Font
-18. Lesson: Specify How Fonts Should Degrade
-19. Lesson: Add Images to your Website
-20. Lesson: Size your Images
-21. Lesson: Add Borders Around your Elements
-22. Lesson: Add Rounded Corners with a Border Radius
-23. Lesson: Make Circular Images with a Border Radius
-24. Lesson: Link to External Pages with Anchor Elements
-25. Lesson: Nest an Anchor Element within a Paragraph
-26. Lesson: Make Dead Links using the Hash Symbol
-27. Lesson: Turn an Image into a Link
-28. Lesson: Create a Bulleted Unordered List
-29. Lesson: Create an Ordered List
-30. Lesson: Create a Text Field
-31. Lesson: Add Placeholder Text to a Text Field
-32. Lesson: Create a Form Element
-33. Lesson: Add a Submit Button to a Form
-34. Lesson: Use HTML5 to Require a Field
-35. Lesson: Create a Set of Radio Buttons
-36. Lesson: Create a Set of Checkboxes
-37. Lesson: Check Radio Buttons and Checkboxes by Default
-38. Lesson: Nest Many Elements within a Single Div Element
-39. Lesson: Give a Background Color to a Div Element
-40. Lesson: Set the ID of an Element
-41. Lesson: Use an ID Attribute to Style an Element
-42. Lesson: Adjusting the Padding of an Element
-43. Lesson: Adjust the Margin of an Element
-44. Lesson: Add a Negative Margin to an Element
-45. Lesson: Add Different Padding to Each Side of an Element
-46. Lesson: Add Different Margins to Each Side of an Element
-47. Lesson: Use Clockwise Notation to Specify the Padding of an Element
-48. Lesson: Use Clockwise Notation to Specify the Margin of an Element
-49. Lesson: Style the HTML Body Element
-50. Lesson: Inherit Styles from the Body Element
-51. Lesson: Prioritize One Style Over Another
-52. Lesson: Override Styles in Subsequent CSS
-53. Lesson: Override Class Declarations by Styling ID Attributes
-54. Lesson: Override Class Declarations with Inline Styles
-55. Lesson: Override All Other Styles by using Important
-56. Lesson: Use Hex Code for Specific Colors
-57. Lesson: Use Hex Code to Mix Colors
-58. Lesson: Use Abbreviated Hex Code
-59. Lesson: Use RGB values to Color Elements
-60. Lesson: Use RGB to Mix Colors
-    
+# [HTML5 and CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS)
 
-Responsive Design with Bootstrap
+1. [Learn How freeCodeCamp Works](https://www.freecodecamp.org/challenges/learn-how-freecodecamp-works)
 
-1. Lesson: Use Responsive Design with Bootstrap Fluid Containers
-2. Lesson: Make Images Mobile Responsive
-3. Lesson: Center Text with Bootstrap
-4. Lesson: Create a Bootstrap Button
-5. Lesson: Create a Block Element Bootstrap Button
-6. Lesson: Taste the Bootstrap Button Color Rainbow
-7. Lesson: Call out Optional Actions with Button Info
-8. Lesson: Warn your Users of a Dangerous Action
-9. Lesson: Use the Bootstrap Grid to Put Elements Side By Side
-10. Lesson: Ditch Custom CSS for Bootstrap
-11. Lesson: Use Spans for Inline Elements
-12. Lesson: Create a Custom Heading
-13. Lesson: Add Font Awesome Icons to our Buttons
-14. Lesson: Add Font Awesome Icons to all of our Buttons
-15. Lesson: Responsively Style Radio Buttons
-16. Lesson: Responsively Style Checkboxes
-17. Lesson: Style Text Inputs as Form Controls
-18. Lesson: Line up Form Elements Responsively with Bootstrap
-19. Lesson: Create a Bootstrap Headline
-20. Lesson: House our page within a Bootstrap Container Fluid Div
-21. Lesson: Create a Bootstrap Row
-22. Lesson: Split your Bootstrap Row
-23. Lesson: Create Bootstrap Wells
-24. Lesson: Add Elements within your Bootstrap Wells
-25. Lesson: Apply the Default Bootstrap Button Style
-26. Lesson: Create a Class to Target with jQuery Selectors
-27. Lesson: Add ID Attributes to Bootstrap Elements
-28. Lesson: Label Bootstrap Wells
-29. Lesson: Give Each Element a Unique ID
-30. Lesson: Label Bootstrap Buttons
-31. Lesson: Use Comments to Clarify Code
+2. [Lesson: Say Hello to HTML Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#say-hello-to-html-elements)
 
-Gear up for Success
+3. [Lesson: Headline with the h2 Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#headline-with-the-h2-element)
 
-1. Lesson: Browse Camper News Incomplete
-2. Lesson: Reference our Wiki Incomplete
-3. Lesson: Join our LinkedIn Alumni Network Incomplete
-4. Lesson: Commit to a Goal and a Nonprofit
+4. [Lesson: Inform with the Paragraph Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#inform-with-the-paragraph-element)
 
-jQuery
+5. [Lesson: Uncomment HTML](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#uncomment-html)
 
-1. Lesson: Learn how Script Tags and Document Ready Work
-2. Lesson: Target HTML Elements with Selectors Using jQuery
-3. Lesson: Target Elements by Class Using jQuery
-4. Lesson: Target Elements by ID Using jQuery
-5. Lesson: Delete your jQuery Functions
-6. Lesson: Target the same element with multiple jQuery Selectors
-7. Lesson: Remove Classes from an element with jQuery
-8. Lesson: Change the CSS of an Element Using jQuery
-9. Lesson: Disable an Element Using jQuery
-10. Lesson: Change Text Inside an Element Using jQuery
-11. Lesson: Remove an Element Using jQuery
-12. Lesson: Use appendTo to Move Elements with jQuery
-13. Lesson: Clone an Element Using jQuery
-14. Lesson: Target the Parent of an Element Using jQuery
-15. Lesson: Target the Children of an Element Using jQuery
-16. Lesson: Target a Specific Child of an Element Using jQuery
-17. Lesson: Target Even Numbered Elements Using jQuery
-18. Lesson: Use jQuery to Modify the Entire Page
+6. [Lesson: Comment out HTML](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#comment-out-html)
 
-Basic JavaScript
+7. [Lesson: Fill in the Blank with Placeholder Text](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#fill-in-the-blank-with-placeholder-text)
 
-1. Lesson: Comment your JavaScript Code
-2. Lesson: Understand Boolean Values
-3. Lesson: Declare JavaScript Variables
-4. Lesson: Storing Values with the Equal Operator
-5. Lesson: Initializing Variables with the Equal
-6. Lesson: Understanding Uninitialized Variables
-7. Lesson: Understanding Case Sensitivity in Variables
-8. Lesson: Add Two Numbers with JavaScript
-9. Lesson: Subtract One Number from Another with JavaScript
-10. Lesson: Multiply Two Numbers with JavaScript
-11. Lesson: Divide One Number by Another with JavaScript
-12. Lesson: Increment a Number with Javascript
-13. Lesson: Decrement a Number with Javascript
-14. Lesson: Create Decimal Numbers with JavaScript
-15. Lesson: Multiply Two Decimals with JavaScript
-16. Lesson: Divide one Decimal by Another with JavaScript
-17. Lesson: Finding a Remainder in Javascript
-18. Lesson: Assignment with Plus Equals
-19. Lesson: Assignment with Minus Equals
-20. Lesson: Assignment with Times Equals
-21. Lesson: Assignment with Divided by Equals
-22. Lesson Review: Convert Celsius to Fahrenheit
-23. Lesson: Declare String Variables
-24. Lesson: Escaping Literal Quotes in Strings
-25. Lesson: Quoting Strings with Single Quotes
-26. Lesson: Escape Sequences in Strings
-27. Lesson: Concatenating Strings with Plus Operator
-28. Lesson: Concatenating Strings with the Plus Equals Operator
-29. Lesson: Constructing Strings with Variables
-30. Lesson: Appending Variables to Strings
-31. Lesson: Find the Length of a String
-32. Lesson: Use Bracket Notation to Find the First Character in a String
-33. Lesson: Understand String Immutability
-34. Lesson: Use Bracket Notation to Find the Nth Character in a String
-35. Lesson: Use Bracket Notation to Find the Last Character in a String
-36. Lesson: Use Bracket Notation to Find the Nth-to-Last Character in a String
-37. Lesson Review: Word Blanks
-38. Lesson: Store Multiple Values in one Variable using JavaScript Arrays
-39. Lesson: Nest one Array within Another Array
-40. Lesson: Access Array Data with Indexes
-41. Lesson: Modify Array Data With Indexes
-42. Lesson: Access Multi-Dimensional Arrays With Indexes
-43. Lesson: Manipulate Arrays With push()
-44. Lesson: Manipulate Arrays With pop()
-45. Lesson: Manipulate Arrays With shift()
-46. Lesson: Manipulate Arrays With unshift()
-47. Lesson Review: Shopping List
-48. Lesson: Write Reusable JavaScript with Functions
-49. Lesson: Passing Values to Functions with Arguments
-50. Lesson: Global Scope and Functions
-51. Lesson: Local Scope and Functions
-52. Lesson: Global vs. Local Scope in Functions
-53. Lesson: Return a Value from a Function with Return
-54. Lesson: Assignment with a Returned Value
-55. Lesson Review: Stand in Line
-56. Lesson: Use Conditional Logic with If Statements
-57. Lesson: Comparison with the Equality Operator
-58. Lesson: Comparison with the Strict Equality Operator
-59. Lesson: Comparison with the Inequality Operator
-60. Lesson: Comparison with the Strict Inequality Operator
-61. Lesson: Comparison with the Greater Than Operator
-62. Lesson: Comparison with the Greater Than Equal To Operator
-63. Lesson: Comparison with the Less Than Operator
-64. Lesson: Comparison with the Less Than Equal To Operator
-65. Lesson: Comparisons with the Logical And Operator
-66. Lesson: Comparisons with the Logical Or Operator
-67. Lesson: Introducing Else Statements
-68. Lesson: Introducing Else If Statements
-69. Lesson: Chaining If Else Statements
-70. Lesson Review: Golf Code
-71. Lesson: Selecting from many options with Switch Statements
-72. Lesson: Adding a default option in Switch statements
-73. Lesson: Multiple Identical Options in Switch Statements
-74. Lesson: Replacing If Else Chains with Switch
-75. Lesson: Returning Boolean Values from Functions
-76. Lesson: Return Early Pattern for Functions
-77. Lesson Review: Counting Cards
-78. Lesson: Build JavaScript Objects
-79. Lesson: Accessing Objects Properties with the Dot Operator
-80. Lesson: Accessing Objects Properties with Bracket Notation
-81. Lesson: Accessing Objects Properties with Variables
-82. Lesson: Updating Object Properties
-83. Lesson: Add New Properties to a JavaScript Object
-84. Lesson: Delete Properties from a JavaScript Object
-85. Lesson: Using Objects for Lookups
-86. Lesson: Testing Objects for Properties
-87. Lesson: Introducing JavaScript Object Notation (JSON)
-88. Lesson: Accessing Nested Objects in JSON
-89. Lesson: Accessing Nested Arrays in JSON
-90. Lesson Review: Record Collection
-91. Lesson: Iterate with JavaScript For Loops
-92. Lesson: Iterate Odd Numbers With a For Loop
-93. Lesson: Count Backwards With a For Loop
-94. Lesson: Iterate Through an Array with a For Loop
-95. Lesson: Nesting For Loops
-96. Lesson: Iterate with JavaScript While Loops
-97. Lesson: Generate Random Fractions with JavaScript
-98. Lesson: Generate Random Whole Numbers with JavaScript
-99. Lesson: Generate Random Whole Numbers within a Range
-100. Lesson: Sift through Text with Regular Expressions
-101. Lesson: Find Numbers with Regular Expressions
-102. Lesson: Find Whitespace with Regular Expressions
-103. Lesson: Invert Regular Expression Matches with JavaScript
-104. Lesson Review: Profile Lookup
+8. [Lesson: Delete HTML Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#delete-html-elements)
 
-Deprecated:
+9. [Lesson: Change the Color of Text](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#change-the-color-of-text)
 
-1. Old One Page Basic JavaScript Lessons
-2. Lesson: Create a JavaScript Slot Machine
-3. Lesson: Add your JavaScript Slot Machine Slots
-4. Lesson: Bring your JavaScript Slot Machine to Life
-5. Lesson: Give your JavaScript Slot Machine some stylish images
-6. Old Advanced Lesson: Functional Programming in JavaScript
+10. [Join a freeCodeCamp Study Group in Your City](https://www.freecodecamp.org/challenges/join-a-freecodecamp-study-group-in-your-city)
 
-Object Oriented and Functional Programming
+11. [Become a Supporter](https://www.freecodecamp.org/challenges/become-a-supporter)
 
-1. Lesson: Declare JavaScript Objects as Variables
-2. Lesson: Construct JavaScript Objects with Functions
-3. Lesson: Make Object Properties Private
-4. Lesson: Make Unique Objects by Passing Parameters to our Constructor
-5. Lesson: Make Instances of Objects with a Constructor Function
-6. Lesson: Iterate over Arrays with .map
-7. Lesson: Condense arrays with .reduce
-8. Lesson: Filter Arrays with .filter
-9. Lesson: Sort Arrays with .sort
-10. Lesson: Reverse Arrays with .reverse
-11. Lesson: Concatenate Strings with .concat
-12. Lesson: Split Strings with .split
-13. Lesson: Join Strings with .join
+12. [Lesson: Use CSS Selectors to Style Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-css-selectors-to-style-elements)
 
-Basic Algorithm Scripting
+13. [Lesson: Use a CSS Class to Style an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-a-css-class-to-style-an-element)
 
-1. Lesson: Get Set for Bonfires
-2. Bonfire: Meet Bonfire
-3. Bonfire: Reverse a String
-4. Bonfire: Factorialize a Number
-5. Bonfire: Check for Palindromes
-6. Bonfire: Find the Longest Word in a String
-7. Bonfire: Title Case a Sentence
-8. Bonfire: Return Largest Numbers in Arrays
-9. Bonfire: Confirm the Ending
-10. Bonfire: Repeat a string repeat a string
-11. Bonfire: Truncate a string
-12. Bonfire: Chunky Monkey
-13. Bonfire: Slasher Flick
-14. Bonfire: Mutations
-15. Bonfire: Falsey Bouncer
-16. Bonfire: Seek and Destroy
-17. Bonfire: Where do I belong
+14. [Lesson: Style Multiple Elements with a CSS Class](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#style-multiple-elements-with-a-css-class)
+
+15. [Lesson: Change the Font Size of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#change-the-font-size-of-an-element)
+
+16. [Lesson: Set the Font Family of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#set-the-font-family-of-an-element)
+
+17. [Lesson: Import a Google Font](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#import-a-google-font)
+
+18. [Lesson: Specify How Fonts Should Degrade](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#specify-how-fonts-should-degrade)
+
+19. [Lesson: Add Images to your Website](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#add-images-to-your-website)
+
+20. [Lesson: Size your Images](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#size-your-images)
+
+21. [Lesson: Add Borders Around your Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#add-borders-around-your-elements)
+
+22. [Lesson: Add Rounded Corners with a Border Radius](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#add-rounded-corners-with-a-border-radius)
+
+23. [Lesson: Make Circular Images with a Border Radius](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#make-circular-images-with-a-border-radius)
+
+24. [Lesson: Link to External Pages with Anchor Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#link-to-external-pages-with-anchor-elements)
+
+25. [Lesson: Nest an Anchor Element within a Paragraph](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#nest-an-anchor-element-within-a-paragraph)
+
+26. [Lesson: Make Dead Links using the Hash Symbol](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#make-dead-links-using-the-hash-symbol)
+
+27. [Lesson: Turn an Image into a Link](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#turn-an-image-into-a-link)
+
+28. [Lesson: Create a Bulleted Unordered List](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#create-a-bulleted-unordered-list)
+
+29. [Lesson: Create an Ordered List](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#create-an-ordered-list)
+
+30. [Lesson: Create a Text Field](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#create-a-text-field)
+
+31. [Lesson: Add Placeholder Text to a Text Field](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#add-placeholder-text-to-a-text-field)
+
+32. [Lesson: Create a Form Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#create-a-form-element)
+
+33. [Lesson: Add a Submit Button to a Form](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#add-a-submit-button-to-a-form)
+
+34. [Lesson: Use HTML5 to Require a Field](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-html5-to-require-a-field)
+
+35. [Lesson: Create a Set of Radio Buttons](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#create-a-set-of-radio-buttons)
+
+36. [Lesson: Create a Set of Checkboxes](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#create-a-set-of-checkboxes)
+
+37. [Lesson: Check Radio Buttons and Checkboxes by Default](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#check-radio-buttons-and-checkboxes-by-default)
+
+38. [Lesson: Nest Many Elements within a Single Div Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#nest-many-elements-within-a-single-div-element)
+
+39. [Lesson: Give a Background Color to a Div Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#give-a-background-color-to-a-div-element)
+
+40. [Lesson: Set the ID of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#set-the-id-of-an-element)
+
+41. [Lesson: Use an ID Attribute to Style an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-an-id-attribute-to-style-an-element)
+
+42. [Lesson: Adjusting the Padding of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#adjusting-the-padding-of-an-element)
+
+43. [Lesson: Adjust the Margin of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#adjust-the-margin-of-an-element)
+
+44. [Lesson: Add a Negative Margin to an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#add-a-negative-margin-to-an-element)
+
+45. [Lesson: Add Different Padding to Each Side of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#add-different-padding-to-each-side-of-an-element)
+
+46. [Lesson: Add Different Margins to Each Side of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#add-different-margins-to-each-side-of-an-element)
+
+47. [Lesson: Use Clockwise Notation to Specify the Padding of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-clockwise-notation-to-specify-the-padding-of-an-element)
+
+48. [Lesson: Use Clockwise Notation to Specify the Margin of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-clockwise-notation-to-specify-the-margin-of-an-element)
+
+49. [Lesson: Style the HTML Body Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#style-the-html-body-element)
+
+50. [Lesson: Inherit Styles from the Body Element](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#inherit-styles-from-the-body-element)
+
+51. [Lesson: Prioritize One Style Over Another](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#prioritize-one-style-over-another)
+
+52. [Lesson: Override Styles in Subsequent CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#override-styles-in-subsequent-css)
+
+53. [Lesson: Override Class Declarations by Styling ID Attributes](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#override-class-declarations-by-styling-id-attributes)
+
+54. [Lesson: Override Class Declarations with Inline Styles](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#override-class-declarations-with-inline-styles)
+
+55. [Lesson: Override All Other Styles by using Important](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#override-all-other-styles-by-using-important)
+
+56. [Lesson: Use Hex Code for Specific Colors](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-hex-code-for-specific-colors)
+
+57. [Lesson: Use Hex Code to Mix Colors](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-hex-code-to-mix-colors)
+
+58. [Lesson: Use Abbreviated Hex Code](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-abbreviated-hex-code)
+
+59. [Lesson: Use RGB values to Color Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-rgb-values-to-color-elements)
+
+60. [Lesson: Use RGB to Mix Colors](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS#use-rgb-to-mix-colors)
+
+    ​
+
+# Responsive Design with Bootstrap
+
+1. [Lesson: Use Responsive Design with Bootstrap Fluid Containers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#use-responsive-design-with-bootstrap-fluid-containers)
+2. [Lesson: Make Images Mobile Responsive](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#make-images-mobile-responsive)
+3. [Lesson: Center Text with Bootstrap](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#center-text-with-bootstrap)
+4. [Lesson: Create a Bootstrap Button](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#create-a-bootstrap-button)
+5. [Lesson: Create a Block Element Bootstrap Button](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#create-a-block-element-bootstrap-button)
+6. [Lesson: Taste the Bootstrap Button Color Rainbow](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#taste-the-bootstrap-button-color-rainbow)
+7. [Lesson: Call out Optional Actions with Button Info](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#call-out-optional-actions-with-button-info)
+8. [Lesson: Warn your Users of a Dangerous Action](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#warn-your-users-of-a-dangerous-action)
+9. [Lesson: Use the Bootstrap Grid to Put Elements Side By Side](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#warn-your-users-of-a-dangerous-action)
+10. [Lesson: Ditch Custom CSS for Bootstrap](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#ditch-custom-css-for-bootstrap)
+11. [Lesson: Use Spans for Inline Elements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#use-spans-for-inline-elements)
+12. [Lesson: Create a Custom Heading](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#create-a-custom-heading)
+13. [Lesson: Add Font Awesome Icons to our Buttons](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#add-font-awesome-icons-to-our-buttons)
+14. [Lesson: Add Font Awesome Icons to all of our Buttons](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#add-font-awesome-icons-to-all-of-our-buttons)
+15. [Lesson: Responsively Style Radio Buttons](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#responsively-style-radio-buttons)
+16. [Lesson: Responsively Style Checkboxes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#responsively-style-checkboxes)
+17. [Lesson: Style Text Inputs as Form Controls](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#style-text-inputs-as-form-controls)
+18. [Lesson: Line up Form Elements Responsively with Bootstrap](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#line-up-form-elements-responsively-with-bootstrap)
+19. [Lesson: Create a Bootstrap Headline](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#create-a-bootstrap-headline)
+20. [Lesson: House our page within a Bootstrap Container Fluid Div](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#house-our-page-within-a-bootstrap-container-fluid-div)
+21. [Lesson: Create a Bootstrap Row](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#create-a-bootstrap-row)
+22. [Lesson: Split your Bootstrap Row](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#split-your-bootstrap-row)
+23. [Lesson: Create Bootstrap Wells](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#create-bootstrap-wells)
+24. [Lesson: Add Elements within your Bootstrap Wells](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#add-elements-within-your-bootstrap-wells)
+25. [Lesson: Apply the Default Bootstrap Button Style](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#apply-the-default-bootstrap-button-style)
+26. [Lesson: Create a Class to Target with jQuery Selectors](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#create-a-class-to-target-with-jquery-selectors)
+27. [Lesson: Add ID Attributes to Bootstrap Elements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#add-elements-within-your-bootstrap-wells)
+28. [Lesson: Label Bootstrap Wells](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#label-bootstrap-wells)
+29. [Lesson: Give Each Element a Unique ID](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#give-each-element-a-unique-id)
+30. [Lesson: Label Bootstrap Buttons](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#label-bootstrap-buttons)
+31. [Lesson: Use Comments to Clarify Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#use-comments-to-clarify-code)
+
+
+# Gear up for Success
+
+1. [Lesson: Browse Camper News Incomplete](http://freecodecamp.com/challenges/browse-camper-news)
+2. [Lesson: Reference our Wiki Incomplete](http://freecodecamp.com/challenges/reference-our-wiki)
+3. [Lesson: Join our LinkedIn Alumni Network Incomplete](http://freecodecamp.com/challenges/join-our-linkedin-alumni-network)
+4. [Lesson: Commit to a Goal and a Nonprofit](http://freecodecamp.com/challenges/commit-to-a-goal-and-a-nonprofit)
+
+
+# jQuery
+
+1. [Lesson: Learn how Script Tags and Document Ready Work](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#learn-how-script-tags-and-document-ready-work)
+2. [Lesson: Target HTML Elements with Selectors Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-html-elements-with-selectors-using-jquery)
+3. [Lesson: Target Elements by Class Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-elements-by-class-using-jquery)
+4. [Lesson: Target Elements by ID Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-elements-by-id-using-jquery)
+5. [Lesson: Delete your jQuery Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#delete-your-jquery-functions)
+6. [Lesson: Target the same element with multiple jQuery Selectors](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-the-same-element-with-multiple-jquery-selectors)
+7. [Lesson: Remove Classes from an element with jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#remove-classes-from-an-element-with-jquery)
+8. [Lesson: Change the CSS of an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#change-the-css-of-an-element-using-jquery)
+9. [Lesson: Disable an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#disable-an-element-using-jquery)
+10. [Lesson: Change Text Inside an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Change-Text-Inside-an-Element-Using-jQuery)
+11. [Lesson: Remove an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#remove-an-element-using-jquery)
+12. [Lesson: Use appendTo to Move Elements with jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#use-appendto-to-move-elements-with-jquery)
+13. [Lesson: Clone an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#clone-an-element-using-jquery)
+14. [Lesson: Target the Parent of an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-the-parent-of-an-element-using-jquery)
+15. [Lesson: Target the Children of an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-the-children-of-an-element-using-jquery)
+16. [Lesson: Target a Specific Child of an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-a-specific-child-of-an-element-using-jquery)
+17. [Lesson: Target Even Numbered Elements Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-even-numbered-elements-using-jquery)
+18. [Lesson: Use jQuery to Modify the Entire Page](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#use-jquery-to-modify-the-entire-page)
+
+# Basic JavaScript
+
+1. [Lesson: Comment your JavaScript Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comment-your-JavaScript-Code)
+2. [Lesson: Understand Boolean Values](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understand-Boolean-Values)
+3. [Lesson: Declare JavaScript Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Declare-JavaScript-Variables)
+4. [Lesson: Storing Values with the Equal Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Storing-Values-with-the-Equal-Operator)
+5. [Lesson: Initializing Variables with the Equal](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Initializing-Variables-with-the-Equal-Operator)
+6. [Lesson: Understanding Uninitialized Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Uninitialized-Variables)
+7. [Lesson: Understanding Case Sensitivity in Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Case-Sensitivity-in-Variables)
+8. [Lesson: Add Two Numbers with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Add-Two-Numbers-with-JavaScript)
+9. [Lesson: Subtract One Number from Another with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Subtract-One-Number-from-Another-with-JavaScript)
+10. [Lesson: Multiply Two Numbers with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Multiply-Two-Numbers-with-JavaScript)
+11. [Lesson: Divide One Number by Another with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Divide-One-Number-by-Another-with-JavaScript)
+12. [Lesson: Increment a Number with Javascript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Increment-a-Number-with-Javascript)
+13. [Lesson: Decrement a Number with Javascript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Decrement-a-Number-with-Javascript)
+14. [Lesson: Create Decimal Numbers with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Create-Decimal-Numbers-with-JavaScript)
+15. [Lesson: Multiply Two Decimals with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Multiply-Two-Decimals-with-JavaScript)
+16. [Lesson: Divide one Decimal by Another with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Divide-One-Decimal-by-Another-with-JavaScript)
+17. [Lesson: Finding a Remainder in Javascript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finding-a-Remainder-in-Javascript)
+18. [Lesson: Assignment with Plus Equals](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-with-Plus-Equals)
+19. [Lesson: Assignment with Minus Equals](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-with-Minus-Equals)
+20. [Lesson: Assignment with Times Equals](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-with-Times-Equals)
+21. [Lesson: Assignment with Divided by Equals](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-with-Divided-by-Equals)
+22. [Lesson Review: Convert Celsius to Fahrenheit](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Convert-Celsius-to-Fahrenheit)
+23. [Lesson: Declare String Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript#declare-string-variables)
+24. [Lesson: Escaping Literal Quotes in Strings](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Escaping-Literal-Quotes-in-Strings)
+25. [Lesson: Quoting Strings with Single Quotes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Quoting-Strings-with-Single-Quotes)
+26. [Lesson: Escape Sequences in Strings](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Escape-Sequences-in-Strings)
+27. [Lesson: Concatenating Strings with Plus Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Concatenating-Strings-with-Plus-Operator)
+28. [Lesson: Concatenating Strings with the Plus Equals Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Concatenating-Strings-with-the-Plus-Equals-Operator)
+29. [Lesson: Constructing Strings with Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Constructing-Strings-with-Variables)
+30. [Lesson: Appending Variables to Strings](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Appending-Variables-to-Strings)
+31. [Lesson: Find the Length of a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Find-the-Length-of-a-String)
+32. [Lesson: Use Bracket Notation to Find the First Character in a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-Bracket-Notation-to-Find-the-First-Character-in-a-String)
+33. [Lesson: Understand String Immutability](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understand-String-Immutability)
+34. [Lesson: Use Bracket Notation to Find the Nth Character in a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-Bracket-Notation-to-Find-the-Nth-Character-in-a-String)
+35. [Lesson: Use Bracket Notation to Find the Last Character in a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-Bracket-Notation-to-Find-the-Last-Character-in-a-String)
+36. [Lesson: Use Bracket Notation to Find the Nth-to-Last Character in a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-Bracket-Notation-to-Find-the-Nth-to-Last-Character-in-a-String)
+37. [Lesson Review: Word Blanks](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Word-Blanks)
+38. [Lesson: Store Multiple Values in one Variable using JavaScript Arrays](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Store-Multiple-Values-in-one-Variable-using-JavaScript-Arrays)
+39. [Lesson: Nest one Array within Another Array](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Nest-one-Array-within-Another-Array)
+40. [Lesson: Access Array Data with Indexes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Access-Array-Data-with-Indexes)
+41. [Lesson: Modify Array Data With Indexes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Modify-Array-Data-With-Indexes)
+42. [Lesson: Access Multi-Dimensional Arrays With Indexes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Access-Multi-Dimensional-Arrays-With-Indexes)
+43. [Lesson: Manipulate Arrays With push()](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manipulate-Arrays-With-push())
+44. [Lesson: Manipulate Arrays With pop()](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manipulate-Arrays-With-pop())
+45. [Lesson: Manipulate Arrays With shift()](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manipulate-Arrays-With-shift())
+46. [Lesson: Manipulate Arrays With unshift()](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manipulate-Arrays-With-unshift())
+47. [Lesson Review: Shopping List](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Shopping-List)
+48. [Lesson: Write Reusable JavaScript with Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Write-Reusable-JavaScript-with-Functions)
+49. [Lesson: Passing Values to Functions with Arguments](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Passing-Values-To-Functions-With-Arguments)
+50. [Lesson: Global Scope and Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Global-Scope-And-Functions)
+51. [Lesson: Local Scope and Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Local-Scope-And-Functions)
+52. [Lesson: Global vs. Local Scope in Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Global-Vs-Local-Scope-In-Functions)
+53. [Lesson: Return a Value from a Function with Return](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Return-A-Value-From-A-Function-With-Return)
+54. [Lesson: Assignment with a Returned Value](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-With-A-Returned-Value)
+55. [Lesson Review: Stand in Line](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Stand-In-Line)
+56. [Lesson: Use Conditional Logic with If Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-Conditional-Logic-with-If-Statements)
+57. [Lesson: Comparison with the Equality Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Equality-Operator)
+58. [Lesson: Comparison with the Strict Equality Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Strict-Equality-Operator)
+59. [Lesson: Comparison with the Inequality Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Inequality-Operator)
+60. [Lesson: Comparison with the Strict Inequality Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Strict-Inequality-Operator)
+61. [Lesson: Comparison with the Greater Than Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Greater-Than-Operator)
+62. [Lesson: Comparison with the Greater Than Equal To Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Greater-Than-Equal-To-Operator)
+63. [Lesson: Comparison with the Less Than Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Less-Than-Operator)
+64. [Lesson: Comparison with the Less Than Equal To Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Less-Than-Equal-To-Operator)
+65. [Lesson: Comparisons with the Logical And Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparisons-With-The-Logical-And-Operator)
+66. [Lesson: Comparisons with the Logical Or Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparisons-With-The-Logical-Or-Operator)
+67. [Lesson: Introducing Else Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Introducing-Else-Statements)
+68. [Lesson: Introducing Else If Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Introducing-Else-If-Statements)
+69. [Lesson: Chaining If Else Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Chaining-If-Else-Statements)
+70. [Lesson Review: Golf Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Golf-Code)
+71. [Lesson: Selecting from many options with Switch Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Selecting-From-Many-Options-With-Switch-Statements)
+72. [Lesson: Adding a default option in Switch statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Adding-A-Default-Option-In-Switch-Statements)
+73. [Lesson: Multiple Identical Options in Switch Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Multiple-Identical-Options-In-Switch-Statements)
+74. [Lesson: Replacing If Else Chains with Switch](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Replacing-If-Else-Chains-With-Switch)
+75. [Lesson: Returning Boolean Values from Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Returning-Boolean-Values-From-Functions)
+76. [Lesson: Return Early Pattern for Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Return-Early-Pattern-For-Functions)
+77. [Lesson Review: Counting Cards](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Counting-Cards)
+78. [Lesson: Build JavaScript Objects](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Build-JavaScript-Objects)
+79. [Lesson: Accessing Objects Properties with the Dot Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Accessing-Objects-Properties-With-The-Dot-Operator)
+80. [Lesson: Accessing Objects Properties with Bracket Notation](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Accessing-Objects-Properties-With-Bracket-Notation)
+81. [Lesson: Accessing Objects Properties with Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Accessing-Objects-Properties-With-Variables)
+82. [Lesson: Updating Object Properties](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Updating-Object-Properties)
+83. [Lesson: Add New Properties to a JavaScript Object](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Add-New-Properties-to-a-JavaScript-Object)
+84. [Lesson: Delete Properties from a JavaScript Object](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Delete-Properties-from-a-JavaScript-Object)
+85. [Lesson: Using Objects for Lookups](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Using-Objects-For-Lookups)
+86. [Lesson: Testing Objects for Properties](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Testing-Objects-For-Properties)
+87. [Lesson: Introducing JavaScript Object Notation (JSON)](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Introducing-Javascript-Object-Notation-Json)
+88. [Lesson: Accessing Nested Objects in JSON](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Accessing-Nested-Objects-In-JSON)
+89. [Lesson: Accessing Nested Arrays in JSON](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Accessing-Nested-Arrays-In-JSON)
+90. [Lesson Review: Record Collection](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Record-Collection)
+91. [Lesson: Iterate with JavaScript For Loops](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Iterate-with-JavaScript-For-Loops)
+92. [Lesson: Iterate Odd Numbers With a For Loop](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Iterate-Odd-Numbers-With-a-For-Loop)
+93. [Lesson: Count Backwards With a For Loop](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Count-Backwards-With-a-For-Loop)
+94. [Lesson: Iterate Through an Array with a For Loop](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Iterate-Through-An-Array-With-A-For-Loop)
+95. [Lesson: Nesting For Loops](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Nesting-For-Loops)
+96. [Lesson: Iterate with JavaScript While Loops](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Iterate-with-JavaScript-While-Loops)
+97. [Lesson: Generate Random Fractions with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Generate-Random-Fractions-with-JavaScript)
+98. [Lesson: Generate Random Whole Numbers with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Generate-Random-Whole-Numbers-with-JavaScript)
+99. [Lesson: Generate Random Whole Numbers within a Range](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Generate-Random-Whole-Numbers-within-a-Range)
+100. [Lesson: Sift through Text with Regular Expressions](Sift through Text with Regular Expressions)
+101. [Lesson: Find Numbers with Regular Expressions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Find-Numbers-with-Regular-Expressions)
+102. [Lesson: Find Whitespace with Regular Expressions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Find-Whitespace-with-Regular-Expressions)
+103. [Lesson: Invert Regular Expression Matches with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Invert-Regular-Expression-Matches-with-JavaScript)
+104. [Lesson Review: Profile Lookup](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Profile-Lookup)
+
+## Deprecated:
+
+
+1. [Old One Page Basic JavaScript Lessons](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript)
+2. [Lesson: Create a JavaScript Slot Machine](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript#create-a-javascript-slot-machine)
+3. [Lesson: Add your JavaScript Slot Machine Slots](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript#add-your-javascript-slot-machine-slots)
+4. [Lesson: Bring your JavaScript Slot Machine to Life](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript#bring-your-javascript-slot-machine-to-life)
+5. [Lesson: Give your JavaScript Slot Machine some stylish images](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript#give-your-javascript-slot-machine-some-stylish-images)
+6. [Old Advanced Lesson: Functional Programming in JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Functional-Programming-in-JavaScript)
+
+
+
+# Object Oriented and Functional Programming
+
+1. [Lesson: Declare JavaScript Objects as Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Declare-JavaScript-Objects-as-Variables)
+2. [Lesson: Construct JavaScript Objects with Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Construct-JavaScript-Objects-with-Functions)
+3. [Lesson: Make Object Properties Private](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Make-Object-Properties-Private)
+4. [Lesson: Make Unique Objects by Passing Parameters to our Constructor](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Make-Unique-Objects-by-Passing-Parameters-to-our-Constructor)
+5. [Lesson: Make Instances of Objects with a Constructor Function](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Make-Instances-of-Objects-with-a-Constructor-Function)
+6. [Lesson: Iterate over Arrays with .map](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Iterate-over-Arrays-with-map)
+7. [Lesson: Condense arrays with .reduce](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Condense-arrays-with-reduce)
+8. [Lesson: Filter Arrays with .filter](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Filter-Arrays-with-filter)
+9. [Lesson: Sort Arrays with .sort](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Sort-Arrays-with-sort)
+10. [Lesson: Reverse Arrays with .reverse](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Reverse-Arrays-with-reverse)
+11. [Lesson: Concatenate Strings with .concat](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Concatenate-Strings-with-concat)
+12. [Lesson: Split Strings with .split](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Split-Strings-with-split)
+13. [Lesson: Join Strings with .join](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Join-Strings-with-join)
+
+
+# Basic Algorithm Scripting
+
+1. [Lesson: Get Set for Bonfires](http://www.freecodecamp.com/challenges/get-set-for-bonfires)
+2. [Bonfire: Meet Bonfire](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Meet-Bonfire)
+3. [Bonfire: Reverse a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Reverse-a-String)
+4. [Bonfire: Factorialize a Number](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Factorialize-a-Number)
+5. [Bonfire: Check for Palindromes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Check-for-Palindromes)
+6. [Bonfire: Find the Longest Word in a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Find-the-Longest-Word-in-a-String)
+7. [Bonfire: Title Case a Sentence](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Title-Case-a-Sentence)
+8. [Bonfire: Return Largest Numbers in Arrays](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Return-Largest-Numbers-in-Arrays)
+9. [Bonfire: Confirm the Ending](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Confirm-the-Ending)
+10. [Bonfire: Repeat a string repeat a string](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Repeat-a-string-repeat-a-string)
+11. [Bonfire: Truncate a string](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Truncate-a-string)
+12. [Bonfire: Chunky Monkey](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Chunky-Monkey)
+13. [Bonfire: Slasher Flick](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Slasher-Flick)
+14. [Bonfire: Mutations](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Mutations)
+15. [Bonfire: Falsey Bouncer](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Falsey-Bouncer)
+16. [Bonfire: Seek and Destroy](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Seek-and-Destroy)
+17. [Bonfire: Where do I belong](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Where-do-I-belong)
 18. Bonfire: Caesar's Cipher
 
-Basic Front End Development Projects
+# Basic Front End Development Projects
 
-1. Lesson: Get Set for Ziplines
-2. Zipline: Build a Personal Portfolio Webpage
-3. Zipline: Build a Random Quote Machine
-4. Zipline: Show the Local Weather
-5. Zipline: Build a Pomodoro Clock
-6. Zipline: Use the Twitch.tv JSON API
-7. Zipline: Build a JavaScript Calculator
+1. [Lesson: Get Set for Ziplines](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Set-for-Ziplines)
+2. [Zipline: Build a Personal Portfolio Webpage](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Personal-Portfolio-Webpage)
+3. [Zipline: Build a Random Quote Machine](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Random-Quote-Machine)
+4. [Zipline: Show the Local Weather](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Show-the-Local-Weather)
+5. [Zipline: Build a Pomodoro Clock](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Pomodoro-Clock)
+6. [Zipline: Use the Twitch.tv JSON API](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Use-the-Twitch.tv-JSON-API)
+7. [Zipline: Build a JavaScript Calculator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-JavaScript-Calculator)
 
-Intermediate Algorithm Scripting
+# Intermediate Algorithm Scripting
 
-1. Bonfire: Sum All Numbers in a Range
-2. Bonfire: Diff Two Arrays
-3. Bonfire: Roman Numeral Converter
-4. Bonfire: Where art thou
-5. Bonfire: Search and Replace
-6. Bonfire: Pig Latin
-7. Bonfire: DNA Pairing
-8. Bonfire: Missing letters
-9. Bonfire: Boo who
-10. Bonfire: Sorted Union
-11. Bonfire: Convert HTML Entities
-12. Bonfire: Spinal Tap Case
-13. Bonfire: Sum All Odd Fibonacci Numbers
-14. Bonfire: Sum All Primes
-15. Bonfire: Smallest Common Multiple
-16. Bonfire: Finders Keepers
-17. Bonfire: Drop it
-18. Bonfire: Steamroller
-19. Bonfire: Binary Agents
-20. Bonfire: Everything Be True
-21. Bonfire: Arguments Optional
+1. [Bonfire: Sum All Numbers in a Range](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Sum-All-Numbers-in-a-Range)
+2. [Bonfire: Diff Two Arrays](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Diff-Two-Arrays)
+3. [Bonfire: Roman Numeral Converter](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Roman-Numeral-Converter)
+4. [Bonfire: Where art thou](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Where-art-thou)
+5. [Bonfire: Search and Replace](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Search-and-Replace)
+6. [Bonfire: Pig Latin](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Pig-Latin)
+7. [Bonfire: DNA Pairing](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-DNA-Pairing)
+8. [Bonfire: Missing letters](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Missing-letters)
+9. [Bonfire: Boo who](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Boo-who)
+10. [Bonfire: Sorted Union](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Sorted-Union)
+11. [Bonfire: Convert HTML Entities](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Convert-HTML-Entities)
+12. [Bonfire: Spinal Tap Case](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Spinal-Tap-Case)
+13. [Bonfire: Sum All Odd Fibonacci Numbers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Sum-All-Odd-Fibonacci-Numbers)
+14. [Bonfire: Sum All Primes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Sum-All-Primes)
+15. [Bonfire: Smallest Common Multiple](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Smallest-Common-Multiple)
+16. [Bonfire: Finders Keepers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Finders-Keepers)
+17. [Bonfire: Drop it](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Drop-it)
+18. [Bonfire: Steamroller](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Steamroller)
+19. [Bonfire: Binary Agents](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Binary-Agents)
+20. [Bonfire: Everything Be True](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Everything-Be-True)
+21. [Bonfire: Arguments Optional](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Arguments-Optional)
 
-JSON APIs and Ajax
 
-1. Lesson: Trigger Click Events with jQuery Incomplete
-2. Lesson: Change Text with Click Events
-3. Lesson: Get JSON with the jQuery getJSON Method
-4. Lesson: Convert JSON Data to HTM
-5. Lesson: Render Images from Data Sources
-6. Lesson: Prefilter JSON
-7. Lesson: Get Geo-location Data
+# JSON APIs and Ajax
 
-Intermediate Front End Development Projects
 
-1. Zipline: Stylize Stories on Camper News
-2. Zipline: Wikipedia Viewer
-3. Zipline: Build a Tic Tac Toe Game
-4. Zipline: Build a Simon Game
+1. [Lesson: Trigger Click Events with jQuery Incomplete](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Trigger-Click-Events-with-jQuery)
+2. [Lesson: Change Text with Click Events](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Change-Text-with-Click-Events)
+3. [Lesson: Get JSON with the jQuery getJSON Method](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-JSON-with-the-jQuery-getJSON-Method)
+4. [Lesson: Convert JSON Data to HTM](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Convert-JSON-Data-to-HTML)
+5. [Lesson: Render Images from Data Sources](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Render-Images-from-Data-Sources)
+6. [Lesson: Prefilter JSON](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Prefilter-JSON)
+7. [Lesson: Get Geo-location Data](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Geo-location-Data)
 
-Claim Your Front End Development Certificate
+# Intermediate Front End Development Projects
+1. [Zipline: Stylize Stories on Camper News](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Stylize-Stories-on-Camper-News)
+2. [Zipline: Wikipedia Viewer](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Wikipedia-Viewer)
+3. [Zipline: Build a Tic Tac Toe Game](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Tic-Tac-Toe-Game)
+4. [Zipline: Build a Simon Game](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Build-a-Simon-Game)
 
-1. My Front End Development Certificate
 
-SASS
+
+# Claim Your Front End Development Certificate
+
+1. [My Front End Development Certificate](http://www.freecodecamp.com/rafase282/front-end-certification)
+
+# SASS
 
 1. Lesson: Learn SASS Challenges
 
-React
-
+# React
 1. Lesson: Learn React Challenges
 
-React Projects
-
+# React Projects
 1. Zipline: Build a Markdown Previewer
 2. Zipline: Build a Camper Leaderboard
 3. Zipline: Build a Recipe Box
 4. Zipline: Build the Game of Life
 5. Zipline: Build a Roguelike Dungeon Crawler Game
 
-D3
 
+# D3
 1. Lesson: Learn D3 Challenges
 
-Data Visualization Projects
+# Data Visualization Projects
 
 1. Zipline: Visualize Data with a Bar Chart
 2. Zipline: Visualize Data with a Scatterplot Graph
@@ -376,134 +444,134 @@ Data Visualization Projects
 4. Zipline: Show Relationships with a Force Directed Graph
 5. Zipline: Map Data Across the Globe
 
-Claim Your Data Visualization Certificate
 
+# Claim Your Data Visualization Certificate
 1.Lesson: Claim Your Data Visualization Certificate
 
-Upper Intermediate Algorithm Scripting
+  ## Upper Intermediate Algorithm Scripting
 
-1. Bonfire: Make a Person
-2. Bonfire: Map the Debris
-3. Bonfire: Pairwise
+      1. [Bonfire: Make a Person](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Make-a-Person)
+      2. [Bonfire: Map the Debris](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Map-the-Debris)
+      3. [Bonfire: Pairwise](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Pairwise)
 
-Automated Testing and Debugging
+   ## Automated Testing and Debugging
 
-1. Lesson: Use the Javascript Console
-2. Lesson: Using typeof
+      1. [Lesson: Use the Javascript Console](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-the-Javascript-Console)
+      2. [Lesson: Using typeof](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Using-typeof)
 
-Advanced Algorithm Scripting
+   ## Advanced Algorithm Scripting
 
-1. Bonfire: Validate US Telephone Numbers
-2. Bonfire: Symmetric Difference
-3. Bonfire: Exact Change
-4. Bonfire: Inventory Update
-5. Bonfire: No repeats please
-6. Bonfire: Friendly Date Ranges
+      1. [Bonfire: Validate US Telephone Numbers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Validate-US-Telephone-Numbers)
+      2. [Bonfire: Symmetric Difference](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Symmetric-Difference)
+      3. [Bonfire: Exact Change](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Exact-Change)
+      4. [Bonfire: Inventory Update](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Inventory-Update)
+      5. [Bonfire: No repeats please](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-No-repeats-please)
+      6. [Bonfire: Friendly Date Ranges](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Friendly-Date-Ranges)
 
-AngularJS
+   ## AngularJS
 
-- Lesson: Get Started with Angular.js
-  - Creating Modules
-  - Including the module
-  - Expressions
-  - Controllers
-  - Show and Hide Buttons
-- Lesson: Apply Angular.js Directives
-  - Filters
-- Lesson: Power Forms with Angular.js
-- Lesson: Customize Angular.js Directives
-- Lesson: Create Angular.js Services
+   - [Lesson: Get Started with Angular.js](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js)
+     - [Creating Modules](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#creating-modules)
+     - [Including the module](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#including-the-module)
+     - [Expressions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#expressions)
+     - [Controllers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#controllers)
+     - [Show and Hide Buttons](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#show-and-hide-buttons)
+   - [Lesson: Apply Angular.js Directives](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Apply-Angularjs-Directives)
+     - [Filters](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Apply-Angularjs-Directives#filters)
+   - [Lesson: Power Forms with Angular.js](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Power-Forms-with-Angularjs)
+   - [Lesson: Customize Angular.js Directives](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Customize-Angularjs-Directives)
+   - [Lesson: Create Angular.js Services](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Create-Angularjs-Services)
 
-Git
+   ## Git
 
-1. Lesson: Save your Code Revisions Forever with Git
+      1. [Lesson: Save your Code Revisions Forever with Git](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git)
 
-- Install and configure Git
-- Create a local repository
-- Check status, add and commit changes
-- Get a GitHub account
-- Connect local repositories to remote ones on GitHub.com
-- Fork and clone an open source repository
-- Create a branch for features/changes
-- Add and sync with a collaborator (Hi, @reporobot!)
-- Push and pull to sync changes to GitHub.com
-- Create a pull request
-- Merge and delete branches
+   - [Install and configure Git](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#install-and-configure-git)
+   - [Create a local repository](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#create-a-local-repository)
+   - [Check status, add and commit changes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#check-status-add-and-commit-changes)
+   - [Get a GitHub account](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#get-a-github-account)
+   - [Connect local repositories to remote ones on GitHub.com](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#connect-local-repositories-to-remote-ones-on-githubcom)
+   - [Fork and clone an open source repository](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#fork-and-clone-an-open-source-repository)
+   - [Create a branch for features/changes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#create-a-branch-for-featureschanges)
+   - [Add and sync with a collaborator (Hi, @reporobot!)](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#add-and-sync-with-a-collaborator)
+   - [Push and pull to sync changes to GitHub.com](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#push-and-pull-to-sync-changes-to-githubcom)
+   - [Create a pull request](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#create-a-pull-request)
+   - [Merge and delete branches](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#merge-and-delete-branches)
 
-Node.js and Express.js
+   ## Node.js and Express.js
 
-- Lesson: Manage Packages with NPM
-  - Install NPM
-  - Setup Dev Envirioment
-  - Start A project
-  - Install a Module
-  - Listing Dependencies
-  - NPM Test
-  - Package Niceties
-  - Publish
-  - Version
-- Lesson: Start a Node.js Server
-  - Baby Steps
-  - My First I/O
-  - My First ASYNC I/O
-  - Filtered LS
-  - Make it Modular
-  - HTTP Client
-- Lesson: Continue working with Node.js Servers
-  - HTTP Collect
-  - Juggling Async
-  - Time Server
-- Lesson: Finish working with Node.js Servers
-  - HTTP File Server
-  - HTTP Uppercaserer
-  - HTTP JSON API Server
-- Lesson: Build Web Apps with Express.js
-  - Hello World!
-  - Static
-  - Jade
-  - Good Old Form
-  - Stylish CSS
-  - Param Pam Pam
-  - What's In Query
-  - JSON Me
+   - [Lesson: Manage Packages with NPM](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM)
+     - [Install NPM](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#install-npm)
+     - [Setup Dev Envirioment](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#setup-development-envirioment)
+     - [Start A project](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#start-a-project)
+     - [Install a Module](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#install-a-module)
+     - [Listing Dependencies](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#listing-dependencies)
+     - [NPM Test](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#npm-test)
+     - [Package Niceties](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#package-niceties)
+     - [Publish](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#publish)
+     - [Version](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manage-Packages-with-NPM#version)
+   - [Lesson: Start a Node.js Server](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server)
+     - [Baby Steps](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#baby-steps)
+     - [My First I/O](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#my-first-io)
+     - [My First ASYNC I/O](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#my-first-async-io)
+     - [Filtered LS](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#filtered-ls)
+     - [Make it Modular](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#make-it-modular)
+     - [HTTP Client](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Start-a-Nodejs-Server#http-client)
+   - [Lesson: Continue working with Node.js Servers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Continue-working-with-Node.js-Servers)
+     - [HTTP Collect](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Continue-working-with-Node.js-Servers#http-collect)
+     - [Juggling Async](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Continue-working-with-Node.js-Servers#juggling-async)
+     - [Time Server](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Continue-working-with-Node.js-Servers#time-server)
+   - [Lesson: Finish working with Node.js Servers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finish-working-with-Nodejs-Servers)
+     - [HTTP File Server](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finish-working-with-Nodejs-Servers#http-file-server)
+     - [HTTP Uppercaserer](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finish-working-with-Nodejs-Servers#http-uppercaserer)
+     - [HTTP JSON API Server](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finish-working-with-Nodejs-Servers#http-json-api-server)
+   - [Lesson: Build Web Apps with Express.js](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Build-Web-Apps-With-Express)
+     - [Hello World!](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Hello-World)
+     - [Static](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Static)
+     - [Jade](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Jade)
+     - [Good Old Form](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Good-Old-Form)
+     - [Stylish CSS](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Stylish-CSS)
+     - [Param Pam Pam](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Param-Pam-Pam)
+     - [What's In Query](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-Whats-In-Query)
+     - [JSON Me](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Express-App-JSON-Me)
 
-MongoDB
+   ## MongoDB
 
-1. Lesson: Store Data in MongoDB
+      1. [Lesson: Store Data in MongoDB](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Store-Data-In-MongoDB)
 
-- Mongod
-- Connect
-- Find
-- Find Project
-- Insert
-- Update
-- Remove
-- Count
-- Aggregate
-- Rounding
+   - [Mongod](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Mongod)
+   - [Connect](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Connect)
+   - [Find](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Find)
+   - [Find Project](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Find-project)
+   - [Insert](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Insert)
+   - [Update](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Update)
+   - [Remove](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Remove)
+   - [Count](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Count)
+   - [Aggregate](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Aggregate)
+   - [Rounding](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MongoDB-Rounding)
 
-API Projects
+   ## API Projects
 
-- Get Set for our Back End Development Projects
-  - Ubuntu Setup
-- Timestamp Microservice
-- Request Header Parser Microservice
-- URL Shortener Microservice
-- Image Search Abstraction Layer
-- File Metadata Microservice
+   - [Get Set for our Back End Development Projects](https://www.freecodecamp.com/challenges/get-set-for-our-back-end-development-projects)
+     - [Ubuntu Setup](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/MERN-on-Ubuntu)
+   - [Timestamp Microservice](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Timestamp-Microservice)
+   - [Request Header Parser Microservice](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Request-Header-Parser-Microservice)
+   - [URL Shortener Microservice](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/URL-Shortener-Microservice)
+   - [Image Search Abstraction Layer](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Image-Search-Abstraction-Layer)
+   - File Metadata Microservice
 
-Dynamic Web Applications
+   ## Dynamic Web Applications
 
-1. Build a Voting App
-2. Build a Nightlife Coordination App
-3. Chart the Stock Market
-4. Manage a Book Trading Club
-5. Build a Pinterest Clone
+      1. [Build a Voting App](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Build-a-Voting-App)
+      2. Build a Nightlife Coordination App
+      3. Chart the Stock Market
+      4. Manage a Book Trading Club
+      5. Build a Pinterest Clone
 
-Claim Your Full Stack Development Certificate
+   ## Claim Your Full Stack Development Certificate
 
-1. My Full Stack Development Certificate
+      1. My Full Stack Development Certificate
 
-codepen操作方法20180223
+# [codepen操作方法20180223](https://github.com/zilongxuan001/LearnFreecode/wiki/codepen%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%9520180223)
 
-Issues的正确使用方法 180223
+# [Issues的正确使用方法 180223](https://github.com/zilongxuan001/LearnFreecode/wiki/Issues%E7%9A%84%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95-180223) 
