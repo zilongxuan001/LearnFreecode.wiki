@@ -566,12 +566,250 @@ Bootstrap有一个button的class叫做`btn-default`
 
 # Create a Class to Target with jQuery Selectors 
 
+## 介绍
+不是每一个class都是为了响应CSS。
+
+有时我们创建class只是有目的的选择这些元素，以便于使用jQuery。
+
+## 方法
+每个button里加上class `target`
+
+## 代码
+
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <div class="well">
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <div class="well">
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+
+## 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/36767157-4139f93e-1c74-11e8-8e99-93cec4a36b8d.png)
+
+
+
 # Add ID Attributes to Bootstrap Elements 
 
-# Label Bootstrap Wells Incomplete
+## 介绍
+除了增加class属性外，还可为每个元素增加id属性。
 
-# Give Each Element a Unique ID Incomplete
+每个id只属于一个元素，只能在每个页面上使用一次。
 
-# Label Bootstrap Buttons Incomplete
+##方法
+在每个带 class`well`的`div`里加上id。
+
+##代码
+
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <div class="well" id="left-well">
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <div class="well" id="right-well">
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+
+##浏览器显示
+![image](https://user-images.githubusercontent.com/19257507/36767372-32e038b6-1c75-11e8-9edd-c6e88a89d2fb.png)
+
+
+
+
+# Label Bootstrap Wells 
+
+## 目的
+为了更清晰一点，在带id的weill上打个标签
+
+## 方法
+在left-well，带有class `col-xs-6`的`div`里，加上`h4`，文本为`#left-well`
+
+相应的，在right-well也添加类似的内容。
+
+## 代码
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      
+      <h4>#left-well</h4>
+      <div class="well" id="left-well">
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      
+      <h4>#right-well</h4>
+      <div class="well" id="right-well">
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+        <button class="btn btn-default target"></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+## 浏览器显示如下
+
+![image](https://user-images.githubusercontent.com/19257507/36767683-8605b722-1c76-11e8-87bf-6c853085e6c1.png)
+
+# Give Each Element a Unique ID 
+
+##目的
+为了让jQuery可以对每个button进行定位，可以使用id
+
+##方法
+每个button里加上id，从target1 到target2
+
+##代码
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <h4>#left-well</h4>
+      <div class="well" id="left-well">
+        <button class="btn btn-default target" id="target1"></button>
+        <button class="btn btn-default target" id="target2"></button>
+        <button class="btn btn-default target" id="target3"></button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <h4>#right-well</h4>
+      <div class="well" id="right-well">
+        <button class="btn btn-default target" id=target4></button>
+        <button class="btn btn-default target" id=target5></button>
+        <button class="btn btn-default target" id=target6></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+##浏览器显示
+![image](https://user-images.githubusercontent.com/19257507/36767857-48ffa90e-1c77-11e8-9e02-f3ebd096dde5.png)
+
+
+
+
+# Label Bootstrap Buttons 
+
+## 目的
+就像我们给well打标签，我们也可以给button打标签。
+
+## 方法
+给你的每个button元素里，加上相应的id选择器的文本。
+
+## 代码
+
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <h4>#left-well</h4>
+      <div class="well" id="left-well">
+        <button class="btn btn-default target" id="target1">#target1</button>
+        <button class="btn btn-default target" id="target2">#target2</button>
+        <button class="btn btn-default target" id="target3">#target3</button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <h4>#right-well</h4>
+      <div class="well" id="right-well">
+        <button class="btn btn-default target" id="target4">#target4</button>
+        <button class="btn btn-default target" id="target5">#target5</button>
+        <button class="btn btn-default target" id="target6">#target6</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+##浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/36768300-8186ed1c-1c79-11e8-919e-1a139c74b938.png)
+
+
+
 
 # Use Comments to Clarify Code
+
+## 目的
+当你开始使用jQuery，可以直接修改HTML元素，而不用实际在HTML改变。
+
+让我们确定每个人都知道不应该直接改变代码。
+
+## 方法
+使用`<!--  -->`，
+
+## 代码
+
+```
+
+<!-- Only change code above this line-->
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <h4>#left-well</h4>
+      <div class="well" id="left-well">
+        <button class="btn btn-default target" id="target1">#target1</button>
+        <button class="btn btn-default target" id="target2">#target2</button>
+        <button class="btn btn-default target" id="target3">#target3</button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <h4>#right-well</h4>
+      <div class="well" id="right-well">
+        <button class="btn btn-default target" id="target4">#target4</button>
+        <button class="btn btn-default target" id="target5">#target5</button>
+        <button class="btn btn-default target" id="target6">#target6</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+
+## 浏览器显示
+![image](https://user-images.githubusercontent.com/19257507/36768847-069cfc38-1c7c-11e8-85f3-00bc0e075601.png)
