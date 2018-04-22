@@ -168,14 +168,6 @@ E-Mail:zilongxuan001@163.com
 31. [Lesson: Use Comments to Clarify Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Responsive-Design-with-Bootstrap#use-comments-to-clarify-code)
 
 
-# Gear up for Success
-
-1. [Lesson: Browse Camper News Incomplete](http://freecodecamp.com/challenges/browse-camper-news)
-2. [Lesson: Reference our Wiki Incomplete](http://freecodecamp.com/challenges/reference-our-wiki)
-3. [Lesson: Join our LinkedIn Alumni Network Incomplete](http://freecodecamp.com/challenges/join-our-linkedin-alumni-network)
-4. [Lesson: Commit to a Goal and a Nonprofit](http://freecodecamp.com/challenges/commit-to-a-goal-and-a-nonprofit)
-
-
 # jQuery
 
 1. [Lesson: Learn how Script Tags and Document Ready Work](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#learn-how-script-tags-and-document-ready-work)
