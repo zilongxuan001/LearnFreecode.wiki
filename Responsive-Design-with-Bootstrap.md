@@ -274,25 +274,295 @@ Font Awesome是个图标库。图标是生动的载体，前缀是`.svg`。
 
 # Responsively Style Radio Buttons 
 
+利用栅格，将单选按钮分成两列，样式如下
+
+```
+<div class="row">
+      <div class="col-xs-6">
+        <label><input type="radio" name="indoor-outdoor"> Indoor</label>
+      </div>
+      <div class="col-xs-6">
+        <label><input type="radio" name="indoor-outdoor"> Outdoor</label>
+      </div>
+    </div>
+```
+浏览器显示如下
+
+![image](https://user-images.githubusercontent.com/19257507/36709703-281822de-1bb4-11e8-8ec8-47a9e4878444.png)
+
+
+
+
 # Responsively Style Checkboxes 
+
+用栅格，把复选框分为3列，样式如下
+
+```
+<div class="row">
+      <div class="col-xs-4">
+        <label><input type="checkbox" name="personality"> Loving</label>
+      </div>
+      <div class="col-xs-4">
+        <label><input type="checkbox" name="personality"> Lazy</label>
+      </div>
+      <div class="col-xs-4">
+        <label><input type="checkbox" name="personality"> Crazy</label>
+      </div>
+    </div>
+```
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36709825-ef9df3a6-1bb4-11e8-9579-45e89a6d3b26.png)
+
+
+
 
 # Style Text Inputs as Form Controls 
 
+在form表单的`<input>`里加入class `form-control`，可以让input文本框横向满屏。
+
+样式如下
+```
+<input  class="form-control" type="text" placeholder="cat photo URL" required>
+    
+```
+浏览器显示如下
+
+![image](https://user-images.githubusercontent.com/19257507/36712853-b31e4f96-1bc5-11e8-9911-554edab9d07d.png)
+
+另外，在form的button里加入class `btn btn-primary`和`<i></i>的class `fa fa-paper-plane `
+
+样式如下
+```
+<button class="btn btn-primary" type="submit"><i class="fa fa-paper-plane">Submit</i></button>
+
+```
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36712916-142099ac-1bc6-11e8-813e-95f568747287.png)
+
+
+
+
 # Line up Form Elements Responsively with Bootstrap 
+
+把表单里的`input`和`button`放在同一行，使用Bootstrap使其自响应。
+
+样式如下
+```
+<form>
+   <div class="row">
+      <div class="col-xs-7">
+        <input type="text" class="form-control" placeholder="cat photo URL" required>
+      </div>
+      <div class="col-xs-5">
+        <button type="submit" class="btn btn-primary"><i class="fa fa-paper-plane"></i> Submit</button>
+      </div>
+   </div>
+</form>
+```
+浏览器中显示如下
+![image](https://user-images.githubusercontent.com/19257507/36713144-0bc9a5cc-1bc7-11e8-9521-b4f1a0698d18.png)
+
+
+
 
 # Create a Bootstrap Headline 
 
+练习HTML，CSS和Bootsrap技能，为学习jQuery做准备。
+
+首先建立h3标题，文本为jQuery Playground，class为`text-primary text-center`
+
+内容如下
+```
+<h3 class="text-primary text-center">jQuery Playground</h3>
+```
+浏览器显示内容如下
+![image](https://user-images.githubusercontent.com/19257507/36763026-34a24c2a-1c61-11e8-8fa9-96ba11258019.png)
+
+
 # House our page within a Bootstrap Container Fluid Div 
+
+将h3放入`div`里，并加上响应式框架。
+
+内容如下
+
+```
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+</div>
+```
+
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36763257-25313c50-1c62-11e8-8568-ed4c75120f5c.png)
+
+
 
 # Create a Bootstrap Row 
 
+## 目的
+为行内元素创建一个Bootstrap行。
+
+## 方法
+在h3下建立`div`元素，加上class `row`
+
+## 内容
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class=row>
+    
+  </div>
+
+</div>
+```
+
+##浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36763378-a97ddbc6-1c62-11e8-8f87-d26a5fcbe740.png)
+
+
 # Split your Bootstrap Row 
+
+## 目的
+
+现在我们有了Bootstrap行，现在把它分为两列，以用来放元素。
+
+## 方法
+在行里加两个`div`元素，以及两个class `col-xs-6`
+
+## 内容
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6"></div>
+    <div class="col-xs-6"></div>
+
+  </div>
+</div>
+
+```
+
+## 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/36763510-3c83ec62-1c63-11e8-9f75-ffafc55573b9.png)
+
+
+
+
+
+
+
 
 # Create Bootstrap Wells 
 
+## 目的
+Bootstrap有个class叫`well`，可以为列创造一个视觉效果。
+
+## 方法
+在`div`元素的`col-xs-6`里加上`well`
+
+##内容
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <div class="well">
+        
+      </div>
+
+    </div>
+    <div class="col-xs-6">
+      <div class="well">
+        
+      </div>
+
+    </div>
+  </div>
+</div>
+```
+## 浏览器显示
+![image](https://user-images.githubusercontent.com/19257507/36765693-6ff4d598-1c6d-11e8-9f17-26644f8f729e.png)
+
+
+
 # Add Elements within your Bootstrap Wells 
 
+## 目的
+现在咱们行的列里有了几个`div`元素，现在添加几个`button`元素。
+
+##方法
+在带有class`well`的`div`下面，分别加上三个元素。
+
+##内容
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <div class="well">
+        <button></button>
+        <button></button>
+        <button></button>
+      </div>
+      
+    </div>
+    <div class="col-xs-6">
+      <div class="well">
+        <button></button>
+        <button></button>
+        <button></button>        
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/36766368-8439e2d4-1c70-11e8-95da-e64d85517c5e.png)
+
+
+
+
+
 # Apply the Default Bootstrap Button Style 
+
+## 介绍
+Bootstrap有一个button的class叫做`btn-default`
+
+##方法
+把`btn`和`btn-default`放入button元素里
+
+##内容
+```
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <div class="well">
+        <button class="btn btn-default"></button>
+        <button class="btn btn-default"></button>
+        <button class="btn btn-default"></button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <div class="well">
+        <button class="btn btn-default"></button>
+        <button class="btn btn-default"></button>
+        <button class="btn btn-default"></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+## 浏览器显示
+![image](https://user-images.githubusercontent.com/19257507/36766923-f8f1f484-1c72-11e8-90f9-82b1e2333e70.png)
+
 
 # Create a Class to Target with jQuery Selectors 
 
