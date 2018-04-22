@@ -54,51 +54,51 @@ class名称为`btn`，样式如下
 ![image](https://user-images.githubusercontent.com/19257507/36704413-3b220e1c-1b9b-11e8-8d8d-3ae048f14d73.png)
 
 
-# Create a Block Element Bootstrap Button Incomplete
+# Create a Block Element Bootstrap Button 
 
-# Taste the Bootstrap Button Color Rainbow Incomplete
+# Taste the Bootstrap Button Color Rainbow 
 
-# Call out Optional Actions with Button Info Incomplete
+# Call out Optional Actions with Button Info 
 
-# Warn your Users of a Dangerous Action Incomplete
+# Warn your Users of a Dangerous Action 
 
-# Use the Bootstrap Grid to Put Elements Side By Side Incomplete
+# Use the Bootstrap Grid to Put Elements Side By Side 
 
-# Ditch Custom CSS for Bootstrap Incomplete
+# Ditch Custom CSS for Bootstrap 
 
-# Use Spans for Inline Elements Incomplete
+# Use Spans for Inline Elements 
 
-# Create a Custom Heading Incomplete
+# Create a Custom Heading 
 
-# Add Font Awesome Icons to our Buttons Incomplete
+# Add Font Awesome Icons to our Buttons 
 
-# Add Font Awesome Icons to all of our Buttons Incomplete
+# Add Font Awesome Icons to all of our Buttons 
 
-# Responsively Style Radio Buttons Incomplete
+# Responsively Style Radio Buttons 
 
-# Responsively Style Checkboxes Incomplete
+# Responsively Style Checkboxes 
 
-# Style Text Inputs as Form Controls Incomplete
+# Style Text Inputs as Form Controls 
 
-# Line up Form Elements Responsively with Bootstrap Incomplete
+# Line up Form Elements Responsively with Bootstrap 
 
-# Create a Bootstrap Headline Incomplete
+# Create a Bootstrap Headline 
 
-# House our page within a Bootstrap Container Fluid Div Incomplete
+# House our page within a Bootstrap Container Fluid Div 
 
-# Create a Bootstrap Row Incomplete
+# Create a Bootstrap Row 
 
-# Split your Bootstrap Row Incomplete
+# Split your Bootstrap Row 
 
-# Create Bootstrap Wells Incomplete
+# Create Bootstrap Wells 
 
-# Add Elements within your Bootstrap Wells Incomplete
+# Add Elements within your Bootstrap Wells 
 
-# Apply the Default Bootstrap Button Style Incomplete
+# Apply the Default Bootstrap Button Style 
 
-# Create a Class to Target with jQuery Selectors Incomplete
+# Create a Class to Target with jQuery Selectors 
 
-# Add ID Attributes to Bootstrap Elements Incomplete
+# Add ID Attributes to Bootstrap Elements 
 
 # Label Bootstrap Wells Incomplete
 
