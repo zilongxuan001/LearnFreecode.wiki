@@ -217,15 +217,15 @@
 
 [cite](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-[u （underline 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[u （underline 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#u )
 
-[abbr （abbreviation 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[abbr （abbreviation 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#abbr )
 
-[dfn （defining instance 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[dfn （defining instance 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#dfn )
 
-[var](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[var](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#var)
 
-[samp （sample 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[samp （sample 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#samp)
 
 [kbd （keyboard 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#kbd)
 
