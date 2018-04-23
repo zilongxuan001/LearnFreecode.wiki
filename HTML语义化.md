@@ -80,7 +80,7 @@
     - 任何相关`<logo>`
   - 不限制`<header>`个数
 
-## `<footer></footer>`
+## footer
 
 - 含义
   - 代表“网页”或“section”的页脚（底部部分）
