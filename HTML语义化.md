@@ -44,7 +44,7 @@
 
 # 节元素标签详解
 
-`<header></header>`
+[`<header></header>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#<header></header详解)
 
 `<footer></footer>`
 
@@ -65,7 +65,7 @@
 `h1-h6`
 
 
-## `<header></header>`
+## `<header></header>详解`
 
 - 含义
   - 代表“网页”或“section”的页眉
