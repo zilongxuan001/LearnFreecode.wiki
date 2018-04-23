@@ -456,14 +456,7 @@
 ## canvas(绘画)
 
 
-
-
-
-
-
-
-
-
+具体演示代码见[codepen](https://codepen.io/zilongxuan001/pen/ZobZPP?editors=1010)
 
 
 参考文章：
