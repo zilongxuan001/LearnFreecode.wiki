@@ -100,7 +100,7 @@
     - 类别
   - 没有个数限制
 
-## `<hgroup></hgroup>`
+## hgroup
 
 - 含义
   - 代表“网页”或“section”的标题
@@ -114,7 +114,7 @@
       - h1-h6用hgruop包住
       - 其他文章数据放入header标签
 
-## `<nav></nav>`
+## nav
 
 - 含义
   - 代表页面的导航链接区域，定义页面的主要导航部分
@@ -125,7 +125,7 @@
   - 搜索样式
   - 下一篇上一篇文章
 
-## `<aside></aside>`
+## aside
 
 - 含义
   - 包含在`<article></article>`元素中作为主要内容的复述信息部分
@@ -139,7 +139,7 @@
     - 广告
   - 没有article与之对应，最好不用
 
-## `<section></section>`
+## section
 
 - 含义
   - 代表文档中的“节”或“段”
@@ -158,7 +158,7 @@
   - 能用article、nav、aside就不用section
   - 没实际意义就用div
 
-## `<article></article>`
+## article
 
 - 含义
   - 代表在一个文档，页面或者网站中自成一体的内容
@@ -185,15 +185,15 @@
   - 是相关内容的，用section
   - 没有语义的，用div
 
-## `<body></body>`
+## body
 
-## `<address>`
+## address
 
 - 代表区块容器
 - 作为联系信息出现，邮编，邮件地址等
 - 一般出现在footer里
 
-## `h1-h6`
+## h1h6
 
 - 允许出现多个h1
 
