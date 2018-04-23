@@ -199,23 +199,23 @@
 
 # 文本元素标签详解
 
-[a（anchor 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[a（anchor 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#a)
 
-[em(emphasis 的缩写)](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[em(emphasis 的缩写)](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#em)
 
-[strong](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[strong](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#strong)
 
-[p](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[p](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#p)
 
-[b（bold 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[b（bold 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#b)
 
-[i（italic 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[i（italic 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#i)
 
-[code](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[code](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#code)
 
-[q（quote 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[q（quote 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#q)
 
-[cite](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
+[cite](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#cite)
 
 [u （underline 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#u )
 
