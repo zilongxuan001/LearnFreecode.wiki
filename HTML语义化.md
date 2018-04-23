@@ -199,54 +199,56 @@
 
 # 文本元素标签详解
 
-a（anchor 的缩写）
+[a（anchor 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-em(emphasis 的缩写)
+[em(emphasis 的缩写)](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-strong
+[strong](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-p
+[p](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-b（bold 的缩写）
+[b（bold 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-i（italic 的缩写）
+[i（italic 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-code
+[code](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-q（quote 的缩写）
+[q（quote 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-cite
+[cite](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-u （underline 的缩写）
+[u （underline 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-abbr （abbreviation 的缩写）
+[abbr （abbreviation 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-dfn （defining instance 的缩写）
+[dfn （defining instance 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-var
+[var](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-samp （sample 的缩写）
+[samp （sample 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#)
 
-kbd （keyboard 的缩写）
+[kbd （keyboard 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#kbd)
 
-wbr (word break)的缩写
+[wbr (word break)的缩写](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#wbr)
 
-span
+[span](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#span)
 
-br
+[br](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#br)
 
-time
+[time](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#time)
 
-mark
-
-
+[mark](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#mark)
 
 
-## a（anchor 的缩写）
+
+
+
+
+## a
 
 -  用于定义超链接
 
-## em(emphasis 的缩写)
+## em
 
 - em 是句意强调，加与不加会引起语义变化，也可以理解为局部强调，用在语句某个单词上来改变句子的侧重。
 
@@ -258,13 +260,13 @@ mark
 
 - p元素
 
-## b（bold 的缩写）
+## b
 
 - b 元素原本就是加粗，现在表示“文体突出”文字，
 - 通俗讲是用来在文本中高亮显示某个或者几个字符，旨在引起用户的特别注意，无强调作用。
 - 譬如文档概要中的关键字，评论中的产品名，以及分类名。
 
-## i（italic 的缩写）
+## i
 
 - i 元素原本只是倾斜，
 - 现在描述为在普通文章中突出不同意见或语气或其他的一段文本，就像剧本里的话外音（外语、译音）
@@ -274,7 +276,7 @@ mark
 
 - 定义计算机代码文本。
 
-## q（quote 的缩写）
+## q
 
 - 用于定义一段引用的内容（短内容）
 
@@ -282,15 +284,15 @@ mark
 
 - 用于定义引用内容出自书籍或杂志等的标题，不允许其他信息，如作者，日期等。
 
-## u （underline 的缩写）
+## u 
 
 - 定义下划线文本
 
-## abbr （abbreviation 的缩写）
+## abbr
 
 - 定义一个缩写文本，建议在 abbr 的 title 属性中描述缩写的全称
 
-## dfn （defining instance 的缩写）
+## dfn 
 
 - 用于定义一个术语
 
@@ -298,15 +300,15 @@ mark
 
 - 定义计算机代码中的变量
 
-## samp （sample 的缩写）
+## samp 
 
 - 由程序输出的示例文本
 
-## kbd （keyboard 的缩写）
+## kbd
 
 - 定义由键盘输入的文本
 
-## wbr (word break)的缩写
+## wbr
 
 - 定义换行的时机
 
