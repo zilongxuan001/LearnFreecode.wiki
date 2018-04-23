@@ -44,7 +44,7 @@
 
 # 节元素标签详解
 
-['<header></header>'](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#header)
+[`<header></header>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#header)
 
 
 `<footer></footer>`
