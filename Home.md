@@ -585,7 +585,7 @@ E-Mail:zilongxuan001@163.com
 - XHR或者Ajax
 - ES6+的所有新特性
 
-## 了解jQuery
+## 了解jQuery(可选)
 
 ## 4.响应式网站用JavaScript增加交互性
 
