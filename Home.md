@@ -597,7 +597,7 @@ E-Mail:zilongxuan001@163.com
 
 > 就像这个[repo](http://github.com/kamranahmedse/developer-roadmap)一样，告诉他们你正在学习让他们就你的PR以及可以如何加以改进提供反馈。
 
-6.**鼓励自己一下**
+## 6.鼓励自己一下
 
 去找份自由职业工作或者也许可以去试试能不能找份全职了。
 
@@ -632,3 +632,5 @@ E-Mail:zilongxuan001@163.com
 20180412，目录参考的是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)，内容是自己的思考和理解。      
 
 20180418，根据FreeCodecamp最新版本目录调整。
+
+20180424,增加Web Developer
