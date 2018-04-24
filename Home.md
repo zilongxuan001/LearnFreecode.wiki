@@ -1,6 +1,6 @@
 # Welcome
 
-此wiki用作我的FreeCodeCamp记录。
+此wiki用作我的FreeCodeCamp记录和前端学习记录
 
 
 
