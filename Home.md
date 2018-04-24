@@ -566,7 +566,7 @@ E-Mail:zilongxuan001@163.com
 
 ## 1.学习HTML
 
-- 语义HTML
+- [语义HTML](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96)
 - 组织DOM（文档对象模型）
 - 至少要制作5个HTML网页
 
