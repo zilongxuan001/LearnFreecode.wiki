@@ -564,7 +564,7 @@ E-Mail:zilongxuan001@163.com
 
 # Web Developer
 
-## [HTML语义化]()
+## 
 
 文档记录：
 20180412，目录参考的是大神[Rafael J. Rodriguez](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#claim-your-full-stack-development-certificate)，内容是自己的思考和理解。      
