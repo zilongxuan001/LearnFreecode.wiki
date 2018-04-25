@@ -496,6 +496,17 @@
 - 定义有记号的文本。
 - 需要突出文本时使用<mark>标签
 
+- 代码
+
+```
+<p>Do not forget to buy <mark>milk</mark> today.</p>
+```
+
+- 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/39232250-410de96e-489f-11e8-8a27-b1dcdd85fbc2.png)
+
+
 ## 注意
 
 - 在下面这些元素都不适合的时候：表重要的 strong ，表强调的 em ，表标题的 h1–h6，表高亮或标记文本的 p 等，就用 b 来表示。
