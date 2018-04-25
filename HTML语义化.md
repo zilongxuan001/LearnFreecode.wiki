@@ -76,6 +76,17 @@
     - 任何相关`<logo>`
   - 不限制`<header>`个数
 
+- 代码
+```
+<header>
+  <hgroup>
+    <h1>网站标题</h1>
+    <h1>网站副标题</h1>    
+  </hgroup>
+</header>
+```
+- 浏览器显示
+![image](https://user-images.githubusercontent.com/19257507/39231183-d1416122-489b-11e8-8f6f-2a56df8b4262.png)
 
 
 ## footer
