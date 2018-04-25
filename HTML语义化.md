@@ -110,6 +110,140 @@
     - 类别
   - 没有个数限制
 
+- 代码
+
+```
+<footer>
+  COPYRIGHT@Cao
+</footer>
+
+```
+
+- 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/39231455-abf2ecaa-489c-11e8-8670-681251f6af34.png)
+
+
+- 代码
+
+```
+<article>
+  <h1>一篇文章</h1>
+  <p>文章内容</p>
+  <footer>
+    <p><small>版权：XX所属，作者：XXX</small></p>
+  </footer>
+</article>
+
+```
+
+- 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/39231499-d5975d0c-489c-11e8-9e63-d93a8e3982ad.png)
+
+
+- 代码
+
+```
+<!--article嵌套article-->
+<article>
+  <header>
+    <h1>一篇文章</h1>
+    <p><time putdate datetime="20180-4-23"></time></p>
+  </header>
+  
+  <p>文章内容...</p>
+  
+  <article>
+    <h2>评论</h2>
+    <article>
+      <header>
+        <h3>评论者：XXX</h3>
+        <p><time pubdate datetime="2018-04-23T14:30-15:30">~1 hour ago</time></p>
+      </header>
+      <p>我勒个去</p>
+    </article>
+    
+    <article>
+      <header>
+        <h3>评论者：XXX</h3>
+        <p><time pubdate datetime="2018-04-23T14:30-15:30">~1 hour ago</time></p>
+      </header>
+      <p>我勒？个？去？</p>
+    </article>
+  </article>
+</article>
+
+```
+
+- 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/39231552-0b2c30e6-489d-11e8-92d4-7c9dfcddc554.png)
+
+
+
+- 代码
+
+```
+<!--article嵌套section-->
+<article>
+  <h1>前端技术</h1>
+  <p>前端技术有哪些</p>
+  
+  <section>
+    <h2>CSS</h2>
+    <p>样式...</p>    
+  </section>
+  
+  <section>
+    <h2>JS</h2>
+    <p>脚本</p>
+  </section>
+  
+  <section>
+    <h2>HTML</h2>
+    <p>框架</p>
+  </section>
+</article>
+
+
+```
+
+- 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/39231691-74f0c9ce-489d-11e8-92ca-015cd164937a.png)
+
+
+- 代码
+
+```
+<!--section嵌套article-->
+<section>
+  <h1>介绍：网站制作的成员配备</h1>
+  
+  <article>
+    <h2>设计师</h2>
+    <p>设计网页的</p>
+  </article>
+  
+  <article>
+    <h2>程序员</h2>
+    <p>后台写程序的</p>
+  </article>
+  
+  <article>
+    <h2>前端工程师</h2>
+    <p>给楼上两位打杂的</p>
+  </article>
+</section>
+
+
+```
+
+- 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/39231768-c0927f76-489d-11e8-8354-d5e25efb7070.png)
+
 ## hgroup
 
 - 含义
@@ -134,6 +268,23 @@
   - 面包屑导航
   - 搜索样式
   - 下一篇上一篇文章
+- 代码
+
+```
+<nav>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+</nav>
+```
+
+- 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/39231323-4546c2ce-489c-11e8-8fd3-54a740f9299a.png)
+
+
 
 ## aside
 
@@ -194,6 +345,24 @@
   - 自身独立的情况下，用article
   - 是相关内容的，用section
   - 没有语义的，用div
+
+- 代码
+
+```
+<article>
+  <p>内容</p>
+  <aside>
+    <h1>作者简介</h1>
+    <p>Cao，一个学习者</p>    
+  </aside>
+</article>
+
+```
+
+- 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/39231386-68e6fcda-489c-11e8-8e07-557a66ec9517.png)
+
 
 ## body
 
@@ -303,6 +472,25 @@
   - time位于一个article中，那么它表示这篇文章的发布时间；
   - 不在article之中表示整个文档的发布时间。
 
+- 代码
+
+```
+<article>
+  <header>
+    <h1>XX公司<time datetime="2018-04-23">4月23日</time>成立</h1>
+    <p>发布<time datetime="2018-04-24" pubdate>2018年4月24日</time>分类：前端交流</p>
+  </header>
+  <p>你好世界！</p>
+</article>
+
+
+```
+
+- 浏览器显示
+
+
+![image](https://user-images.githubusercontent.com/19257507/39231883-238c6a60-489e-11e8-96ec-163a9ecba5e6.png)
+
 ## mark
 
 - 定义有记号的文本。
@@ -337,6 +525,20 @@
   - 定义列表编号的起始位置
 - reversed
   - 表示将列表反转
+- 代码
+
+```
+<ol start="4" reversed>
+  <li>中国</li>
+  <li>日本</li>
+  <li>美国</li>
+</ol>
+```
+
+- 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/39231961-5b57f6c6-489e-11e8-89cf-93ffa71f9a62.png)
+
 
 ## ul
 
