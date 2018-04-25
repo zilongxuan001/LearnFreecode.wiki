@@ -62,29 +62,6 @@
 
 
 # 节元素标签详解
-
-[`<header></header>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#header)
-
-
-[`<footer></footer>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#footer)
-
-[`<hgroup></hgroup>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#hgroup)
-
-[`<nav></nav>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#nav)
-
-[`<aside></aside>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#aside)
-
-[`<section></section>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#section)
-
-[`<article></article>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#article)
-
-[`<body></body>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#body)
-
-[`<address>`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#address)
-
-[`h1-h6`](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#h1h6)
-
-
 ## header
 
 - 含义
@@ -218,51 +195,6 @@
 
 # 文本元素标签详解
 
-[a（anchor 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#a)
-
-[em(emphasis 的缩写)](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#em)
-
-[strong](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#strong)
-
-[p](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#p)
-
-[b（bold 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#b)
-
-[i（italic 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#i)
-
-[code](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#code)
-
-[q（quote 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#q)
-
-[cite](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#cite)
-
-[u （underline 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#u )
-
-[abbr （abbreviation 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#abbr )
-
-[dfn （defining instance 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#dfn )
-
-[var](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#var)
-
-[samp （sample 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#samp)
-
-[kbd （keyboard 的缩写）](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#kbd)
-
-[wbr (word break)的缩写](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#wbr)
-
-[span](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#span)
-
-[br](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#br)
-
-[time](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#time)
-
-[mark](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#mark)
-
-
-
-
-
-
 ## a
 
 -  用于定义超链接
@@ -369,31 +301,6 @@
 
 # 分组元素标签详解
 
-[div](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#div)
-
-[p](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#p)
-
-[dl](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#dl)
-
-[dt](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#dt)
-
-[dd](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#dd)
-
-[ol](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#ol)
-
-[ul](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#ul)
-
-[li](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#li)
-
-[hr](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#hr)
-
-[blockquote](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#blockquote)
-
-[pre](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#pre)
-
-[figure](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#figure)
-
-[figcaption](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%AF%AD%E4%B9%89%E5%8C%96#figcaption)
 ## div
 
 ## p
