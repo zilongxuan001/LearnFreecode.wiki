@@ -23,6 +23,7 @@ A spicy drink made with black tea, spices, milk and honey.
 ```
 
 2.双击打开index.html，在浏览器中显示如下
+
 ![image](https://user-images.githubusercontent.com/19257507/39911655-be768050-552e-11e8-903d-4d9a81f795af.png)
 
 
@@ -63,6 +64,7 @@ A spicy drink made with black tea, spices, milk and honey.
 
 
 效果如下
+
 ![image](https://user-images.githubusercontent.com/19257507/39912139-4f185722-5530-11e8-9c07-34837237713d.png)
 
 
