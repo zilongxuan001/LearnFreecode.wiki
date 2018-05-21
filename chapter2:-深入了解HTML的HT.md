@@ -1,6 +1,6 @@
 # chapter2: 深入了解HTML的HT
 
-[回到目录](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
+
 ##  制作lounge页面
 
 - 创建链接
