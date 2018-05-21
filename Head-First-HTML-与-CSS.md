@@ -4,4 +4,4 @@
 
 [chapter3：Web页面建设](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter3%EF%BC%9AWeb%E9%A1%B5%E9%9D%A2%E5%BB%BA%E8%AE%BE)
 
-chapter4: 把网站发布到网上
+[chapter4: 把网站发布到网上](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter4:-%E6%8A%8A%E7%BD%91%E7%AB%99%E5%8F%91%E5%B8%83%E5%88%B0%E7%BD%91%E4%B8%8A)
