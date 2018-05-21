@@ -1,6 +1,6 @@
 # chapter1:理解HTML
 
-[回到目录](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
+
 
 任务：制作Starbuzz网站
 
