@@ -8,6 +8,11 @@
 
 E-Mail:zilongxuan001@163.com
 
+# 《Head First HTML与CSS》（第二版中文）
+
+介绍
+《Head First HTML与CSS》，Elisabeth Robson & Eric Freeman 著，徐阳 丁晓峰等译，第二版 O‘REILLY
+Media, Inc 授权中国电力出版社出版，2013年9月。
 
 # [HTML5 and CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5-and-CSS)
 
