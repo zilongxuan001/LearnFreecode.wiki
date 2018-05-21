@@ -1,0 +1,192 @@
+# chapter1:理解HTML
+## 制作Starbuzz网站
+
+### 制作文本版本
+1. 将文字输入到notepad中，【编码】选择【以utf-8格式编码】，保存为`index.html`。
+```
+Starbuzz Coffee Beverages
+
+House Blend, $1.49
+A smooth, mild blend of coffees from Mexico, Bolivia and Guatemela.
+
+
+
+Mocha Cafe Latte, $2.35
+Espresso, steamed milk and chocolate syrup.
+
+Cappuccino, $1.89
+A mixture of expresso, steamed milk and foam.
+
+
+Chai Tea, $1.85
+A spicy drink made with black tea, spices, milk and honey.
+```
+
+2.双击打开index.html，在浏览器中显示如下
+![image](https://user-images.githubusercontent.com/19257507/39911655-be768050-552e-11e8-903d-4d9a81f795af.png)
+
+
+###  加上HTML标记
+添加`<h>``<p>`元素
+
+添加`<html>`、`<head>`、`<title>`、`<body>`元素
+```
+<html>
+	<head>
+		<title>Starbuzz Coffee</title>	
+	</head>
+	
+
+<body>
+	<h1>Starbuzz Coffee Beverages</h1>
+
+	<h2>House Blend, $1.49</h2>
+	<p>A smooth, mild blend of coffees from Mexico, Bolivia and Guatemela.
+</p>
+
+
+	<h2>Mocha Cafe Latte, $2.35</h2>
+	<p>Espresso, steamed milk and chocolate syrup.</p>
+
+	<h2>Cappuccino, $1.89</h2>
+	<p>A mixture of expresso, steamed milk and foam.</p>
+
+
+	<h2>Chai Tea, $1.85</h2>
+	<p>A spicy drink made with black tea, spices, milk and honey.</p>
+</body>
+
+</html>
+
+```
+
+
+
+效果如下
+![image](https://user-images.githubusercontent.com/19257507/39912139-4f185722-5530-11e8-9c07-34837237713d.png)
+
+
+
+资料来源：
+《Head+First+HTML与CSS（第2版）》，P23
+![image](https://user-images.githubusercontent.com/19257507/39912020-d70e7414-552f-11e8-8b1c-16c9415739ab.png)
+
+###  制作一个mission页面
+
+制作一个mission页面，保存为`mission.html`
+
+```
+<html>
+	<head>
+		<title>Starbuzz Coffee's Mission</title>
+	</head>
+	
+
+<body>
+<h1>Starbuzz Coffee's Mission</h1>
+
+<p>To provide all the caffeine that you need to power your life.</p>
+
+<p>Just drink it.</p>
+
+</body>
+</html>
+
+```
+浏览器显示如下
+![image](https://user-images.githubusercontent.com/19257507/39916329-b749e688-553c-11e8-8334-4c4e16a454d5.png)
+
+
+###  增加`<style>`元素
+
+
+资料来源
+《Head+First+HTML与CSS（第2版）》，P29
+![image](https://user-images.githubusercontent.com/19257507/39916395-e7e80946-553c-11e8-823a-151a90a85661.png)
+
+###  添加CSS
+在style里加上body的属性。
+```
+<html>
+	<head>
+		<title>Starbuzz Coffee</title>
+		<style type="text/css">
+		    body{
+				background-color: #d2b48c;
+				margin-left: 20%;
+				margin-right: 20%;
+				border: 2px dotted black;
+				padding: 10px 10px 10px 10px;
+				font-family: sans=serif;
+			}
+		</style>
+	</head>
+	
+
+<body>
+	<h1>Starbuzz Coffee Beverages</h1>
+
+	<h2>House Blend, $1.49</h2>
+	<p>A smooth, mild blend of coffees from Mexico, Bolivia and Guatemela.
+</p>
+
+
+	<h2>Mocha Cafe Latte, $2.35</h2>
+	<p>Espresso, steamed milk and chocolate syrup.</p>
+
+	<h2>Cappuccino, $1.89</h2>
+	<p>A mixture of expresso, steamed milk and foam.</p>
+
+
+	<h2>Chai Tea, $1.85</h2>
+	<p>A spicy drink made with black tea, spices, milk and honey.</p>
+</body>
+
+</html>
+````
+结果如下
+![image](https://user-images.githubusercontent.com/19257507/39918940-ab9373f6-5544-11e8-9681-6e6570e6c706.png)
+
+
+资料来源：
+《Head+First+HTML与CSS（第2版）》，P31
+![image](https://user-images.githubusercontent.com/19257507/39918911-8ff3ee78-5544-11e8-80d2-bfdbb6bcd448.png)
+
+
+###  更新mission页面
+在`mission.html`里添加css的body属性。
+```
+<html>
+	<head>
+		<title>Starbuzz Coffee's Mission</title>
+		<style type="text/css">
+		    body{
+				background-color: #d2b48c;
+				margin-left: 20%;
+				margin-right: 20%;
+				border: 2px dotted black;
+				padding: 10px 10px 10px 10px;
+				font-family: sans=serif;
+			}
+		</style>
+	</head>
+	
+
+<body>
+<h1>Starbuzz Coffee's Mission</h1>
+
+<p>To provide all the caffeine that you need to power your life.</p>
+
+<p>Just drink it.</p>
+
+</body>
+</html>
+
+```
+效果如下
+![image](https://user-images.githubusercontent.com/19257507/39919311-bcfd0a2a-5545-11e8-8872-1ea917331dcb.png)
+
+
+
+
+
