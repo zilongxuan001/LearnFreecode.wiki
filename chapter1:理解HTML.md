@@ -1,5 +1,20 @@
 # chapter1:理解HTML
-## 制作Starbuzz网站
+
+任务：制作Starbuzz网站
+
+主要内容：
+
+* 制作文本版本
+
+* 加上HTML标记
+
+* 制作一个mission页面
+
+* 增加<style>元素
+
+* 添加CSS
+
+* 更新mission页面
 
 ### 制作文本版本
 1. 将文字输入到notepad中，【编码】选择【以utf-8格式编码】，保存为`index.html`。
