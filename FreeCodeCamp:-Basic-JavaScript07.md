@@ -1,3 +1,4 @@
+[Basic JavaScript目录](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript)
 # Lesson: Iterate with JavaScript For Loops
 # Lesson: Iterate Odd Numbers With a For Loop
 # Lesson: Count Backwards With a For Loop
