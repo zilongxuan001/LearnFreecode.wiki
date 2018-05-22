@@ -3,8 +3,7 @@
 -  [`<img>`元素及属性介绍](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter5-:%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7#img%E5%85%83%E7%B4%A0)
 -  [图像格式选择](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter5-:%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7#%E5%9B%BE%E5%83%8F%E6%A0%BC%E5%BC%8F%E9%80%89%E6%8B%A9)
 -  [图像大小设置](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter5-:%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7#%E5%9B%BE%E5%83%8F%E5%A4%A7%E5%B0%8F%E7%9A%84%E8%AE%BE%E7%BD%AE)
--  [web图片编辑（包括照片和logo）](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter5-:%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7#%E5%9B%BE%E5%83%8F%E5%A4%A7%E5%B0%8F%E7%9A%84%E8%AE%BE%E7%BD%AE)
-
+-  [web图片编辑（包括照片和logo）](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter5-:%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7#web%E5%9B%BE%E7%89%87%E7%BC%96%E8%BE%91)
 -  [缩略图设置](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter5-:%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7#%E7%BC%A9%E7%95%A5%E5%9B%BE)
 
 ## `<img>`元素
