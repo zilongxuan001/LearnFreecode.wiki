@@ -15,14 +15,14 @@
 
 ## Advanced Algorithm Scripting
 
-      1. [Bonfire: Validate US Telephone Numbers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Validate-US-Telephone-Numbers)
-      2. [Bonfire: Symmetric Difference](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Symmetric-Difference)
-      3. [Bonfire: Exact Change](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Exact-Change)
-      4. [Bonfire: Inventory Update](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Inventory-Update)
-      5. [Bonfire: No repeats please](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-No-repeats-please)
-      6. [Bonfire: Friendly Date Ranges](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Friendly-Date-Ranges)
+1. [Bonfire: Validate US Telephone Numbers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Validate-US-Telephone-Numbers)
+2. [Bonfire: Symmetric Difference](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Symmetric-Difference)
+3. [Bonfire: Exact Change](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Exact-Change)
+4. [Bonfire: Inventory Update](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Inventory-Update)
+5. [Bonfire: No repeats please](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-No-repeats-please)
+6. [Bonfire: Friendly Date Ranges](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Friendly-Date-Ranges)
 
-   ## AngularJS
+## AngularJS
 
    - [Lesson: Get Started with Angular.js](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js)
      - [Creating Modules](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Get-Started-with-Angular.js#creating-modules)
