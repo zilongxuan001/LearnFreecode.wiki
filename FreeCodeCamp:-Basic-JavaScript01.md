@@ -284,7 +284,7 @@ https://www.freecodecamp.org/challenges/subtract-one-number-from-another-with-ja
 
 # Lesson: Multiply Two Numbers with JavaScript
 
-# 介绍
+## 介绍
 `*` 符号可以让数字相乘。
 
 ## 方法
@@ -305,12 +305,168 @@ var product = 8 * 10;
 https://www.freecodecamp.org/challenges/multiply-two-numbers-with-javascript
 
 # Lesson: Divide One Number by Another with JavaScript
+
+## 介绍
+`/`作为除号。
+
+# 方法
+```
+myVar =16/2; // assigned 8
+
+```
+
+## 练习
+```
+
+var quotient = 66 / 33;
+
+```
+
+## 浏览器
+![image](https://user-images.githubusercontent.com/19257507/37328080-c084866e-26d3-11e8-82c2-e38d08331a54.png)
+
+
+## 来源
+https://www.freecodecamp.org/challenges/divide-one-number-by-another-with-javascript
+
+
 # Lesson: Increment a Number with Javascript
+
+## 介绍
+使用`++`可自动加1
+
+## 方法
+`i++；`相当于`i=i+1;`
+
+## 练习
+```
+var myVar = 87;
+// Only change code below this line
+myVar++;
+```
+
+## 浏览器
+![image](https://user-images.githubusercontent.com/19257507/37330192-4397fd40-26db-11e8-8c18-e2fb1c96a321.png)
+
+
+## 来源
+https://www.freecodecamp.org/challenges/increment-a-number-with-javascript
+
+
+
 # Lesson: Decrement a Number with Javascript
+## 介绍
+使用`--`可以减去1
+
+## 方法
+`i--;`相当于`i=i-1;`
+
+## 练习
+```
+var myVar = 11;
+// Only change code below this line
+myVar--;
+```
+## 浏览器
+
+![image](https://user-images.githubusercontent.com/19257507/37331112-f237a7ae-26dd-11e8-8a4c-4a9de849437e.png)
+
+
+## 来源
+https://www.freecodecamp.org/challenges/decrement-a-number-with-javascript
+
+
 # Lesson: Create Decimal Numbers with JavaScript
+## 介绍
+可以用储存小数（decimal numbers）。小数有时被称为浮点数（floating point）.
+
+## 方法
+```
+var ourDecimal = 5.7;
+```
+
+## 练习
+```
+var myDecimal =6.8;
+```
+
+
+## 浏览器
+
+![image](https://user-images.githubusercontent.com/19257507/37331686-8504a02c-26df-11e8-981b-d0af04d41a8c.png)
+
+
+## 来源
+https://www.freecodecamp.org/challenges/create-decimal-numbers-with-javascript
+
+
+
 # Lesson: Multiply Two Decimals with JavaScript
+## 介绍
+小数相乘
+
+## 练习
+```
+var product = 2.0 * 2.5;
+```
+
+## 浏览器
+![image](https://user-images.githubusercontent.com/19257507/37331935-5519c83c-26e0-11e8-82ee-dd8f43149466.png)
+
+
+## 来源
+https://www.freecodecamp.org/challenges/multiply-two-decimals-with-javascript
+
+
 # Lesson: Divide one Decimal by Another with JavaScript
+## 介绍
+小数可以相除。
+
+## 练习
+```
+var quotient = 4.4 / 2.0;
+```
+
+## 浏览器
+![image](https://user-images.githubusercontent.com/19257507/37332223-0720fab4-26e1-11e8-8d3c-e34b4fd2eb12.png)
+
+
+
+## 来源
+https://www.freecodecamp.org/challenges/divide-one-decimal-by-another-with-javascript
+
+
+
 # Lesson: Finding a Remainder in Javascript
+## 介绍
+求余数的运算符`%`可以两个数相除的余数。
+
+## 方法
+
+比如
+```
+5 % 2 = 1 because
+Math.floor(5 / 2) = 2 (Quotient)
+2 * 2 = 4
+5 - 4 = 1 (Remainder)
+```
+
+## 练习
+```
+// Only change code below this line
+
+var remainder=11%3;
+```
+
+## 浏览器
+
+![image](https://user-images.githubusercontent.com/19257507/37332502-d9b871e6-26e1-11e8-9083-cdbb8fd91872.png)
+
+
+## 来源
+https://www.freecodecamp.org/challenges/finding-a-remainder-in-javascript
+
+
 # Lesson: Assignment with Plus Equals
 # Lesson: Assignment with Minus Equals
 # Lesson: Assignment with Times Equals
