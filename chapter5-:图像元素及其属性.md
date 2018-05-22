@@ -1,7 +1,7 @@
 ## 主要内容
 
 -  [`<img>`元素及属性介绍](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter5-:%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7#img%E5%85%83%E7%B4%A0)
--  图像格式选择
+-  [图像格式选择]()
 -  图像大小设置
 -  web图片编辑（包括照片和logo）
 -  缩略图设置
