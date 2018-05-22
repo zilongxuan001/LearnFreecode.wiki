@@ -1,23 +1,24 @@
-
-
-1. [Lesson: Learn how Script Tags and Document Ready Work](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#learn-how-script-tags-and-document-ready-work)
-2. [Lesson: Target HTML Elements with Selectors Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-html-elements-with-selectors-using-jquery)
-3. [Lesson: Target Elements by Class Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-elements-by-class-using-jquery)
-4. [Lesson: Target Elements by ID Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-elements-by-id-using-jquery)
-5. [Lesson: Delete your jQuery Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#delete-your-jquery-functions)
-6. [Lesson: Target the same element with multiple jQuery Selectors](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-the-same-element-with-multiple-jquery-selectors)
-7. [Lesson: Remove Classes from an element with jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#remove-classes-from-an-element-with-jquery)
-8. [Lesson: Change the CSS of an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#change-the-css-of-an-element-using-jquery)
-9. [Lesson: Disable an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#disable-an-element-using-jquery)
+1. [Lesson: Learn how Script Tags and Document Ready Work](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#learn-how-script-tags-and-document-ready-work)
+2. [Lesson: Target HTML Elements with Selectors Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#target-html-elements-with-selectors-using-jquery)
+3. [Lesson: Target Elements by Class Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#target-elements-by-class-using-jquery)
+4. [Lesson: Target Elements by ID Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#target-elements-by-id-using-jquery)
+5. [Lesson: Delete your jQuery Functions](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#delete-your-jquery-functions)
+6. [Lesson: Target the same element with multiple jQuery Selectors](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#target-the-same-element-with-multiple-jquery-selectors)
+7. [Lesson: Remove Classes from an element with jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#remove-classes-from-an-element-with-jquery)
+8. [Lesson: Change the CSS of an Element Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#change-the-css-of-an-element-using-jquery)
+9. [Lesson: Disable an Element Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#disable-an-element-using-jquery)
 10. [Lesson: Change Text Inside an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Change-Text-Inside-an-Element-Using-jQuery)
-11. [Lesson: Remove an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#remove-an-element-using-jquery)
-12. [Lesson: Use appendTo to Move Elements with jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#use-appendto-to-move-elements-with-jquery)
-13. [Lesson: Clone an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#clone-an-element-using-jquery)
-14. [Lesson: Target the Parent of an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-the-parent-of-an-element-using-jquery)
-15. [Lesson: Target the Children of an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-the-children-of-an-element-using-jquery)
-16. [Lesson: Target a Specific Child of an Element Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-a-specific-child-of-an-element-using-jquery)
-17. [Lesson: Target Even Numbered Elements Using jQuery](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#target-even-numbered-elements-using-jquery)
-18. [Lesson: Use jQuery to Modify the Entire Page](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/jQuery#use-jquery-to-modify-the-entire-page)
+11. [Lesson: Remove an Element Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#remove-an-element-using-jquery)
+12. [Lesson: Use appendTo to Move Elements with jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#use-appendto-to-move-elements-with-jquery)
+13. [Lesson: Clone an Element Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#clone-an-element-using-jquery)
+14. [Lesson: Target the Parent of an Element Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#target-the-parent-of-an-element-using-jquery)
+15. [Lesson: Target the Children of an Element Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#target-the-children-of-an-element-using-jquery)
+16. [Lesson: Target a Specific Child of an Element Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#target-a-specific-child-of-an-element-using-jquery)
+17. [Lesson: Target Even Numbered Elements Using jQuery](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#target-even-numbered-elements-using-jquery)
+18. [Lesson: Use jQuery to Modify the Entire Page](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-jQuery#use-jquery-to-modify-the-entire-page)
+
+
+
 
 # Learn how Script Tags and Document Ready Work
 
