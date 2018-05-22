@@ -1,3 +1,4 @@
+[Basic JavaScript目录](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript)
 # Lesson: Selecting from many options with Switch Statements
 # Lesson: Adding a default option in Switch statements
 # Lesson: Multiple Identical Options in Switch Statements
