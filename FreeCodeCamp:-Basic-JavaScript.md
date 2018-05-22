@@ -63,7 +63,7 @@
 54. [Lesson: Assignment with a Returned Value](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-With-A-Returned-Value)
 55. [Lesson Review: Stand in Line](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Stand-In-Line)
 
-# FreeCodeCamp: Basic JavaScript05
+# [FreeCodeCamp: Basic JavaScript05](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript05)
 56. [Lesson: Use Conditional Logic with If Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-Conditional-Logic-with-If-Statements)
 57. [Lesson: Comparison with the Equality Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Equality-Operator)
 58. [Lesson: Comparison with the Strict Equality Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Strict-Equality-Operator)
@@ -80,7 +80,7 @@
 69. [Lesson: Chaining If Else Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Chaining-If-Else-Statements)
 70. [Lesson Review: Golf Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Golf-Code)
 
-# FreeCodeCamp: Basic JavaScript06
+# [FreeCodeCamp: Basic JavaScript06](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript06)
 71. [Lesson: Selecting from many options with Switch Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Selecting-From-Many-Options-With-Switch-Statements)
 72. [Lesson: Adding a default option in Switch statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Adding-A-Default-Option-In-Switch-Statements)
 73. [Lesson: Multiple Identical Options in Switch Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Multiple-Identical-Options-In-Switch-Statements)
@@ -102,7 +102,7 @@
 89. [Lesson: Accessing Nested Arrays in JSON](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Accessing-Nested-Arrays-In-JSON)
 90. [Lesson Review: Record Collection](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Record-Collection)
 
-# FreeCodeCamp: Basic JavaScript07
+# [FreeCodeCamp: Basic JavaScript07](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript07)
 91. [Lesson: Iterate with JavaScript For Loops](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Iterate-with-JavaScript-For-Loops)
 92. [Lesson: Iterate Odd Numbers With a For Loop](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Iterate-Odd-Numbers-With-a-For-Loop)
 93. [Lesson: Count Backwards With a For Loop](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Count-Backwards-With-a-For-Loop)
