@@ -467,8 +467,159 @@ var remainder=11%3;
 https://www.freecodecamp.org/challenges/finding-a-remainder-in-javascript
 
 
-# Lesson: Assignment with Plus Equals
-# Lesson: Assignment with Minus Equals
-# Lesson: Assignment with Times Equals
-# Lesson: Assignment with Divided by Equals
+# Lesson: Compound Assignment With Augmented Addition 
+## 介绍
+可以使用`+=`实现变量自加。
+
+## 方法
+`myVar+=5;`相当于`myVar=myVar+5;`
+
+## 练习
+···
+
+var a = 3;
+var b = 17;
+var c = 12;
+
+// Only modify code below this line
+
+a +=12;
+b +=9;
+c +=7;
+···
+
+## 浏览器
+![image](https://user-images.githubusercontent.com/19257507/37332797-ac787964-26e2-11e8-8943-d4dce9c43e5e.png)
+
+
+## 来源
+https://www.freecodecamp.org/challenges/compound-assignment-with-augmented-addition
+
+# Lesson: Compound Assignment With Augmented Subtraction
+
+## 介绍
+使用`-=`实现变量自减
+
+## 方法
+`myVAR-=5;`相当于`myVar=myVar-5;`
+
+## 练习
+```
+
+var a = 11;
+var b = 9;
+var c = 3;
+
+// Only modify code below this line
+
+a -=6;
+b -=15;
+c -=1;
+```
+
+
+## 浏览器
+![image](https://user-images.githubusercontent.com/19257507/37333049-4f3aefe2-26e3-11e8-93d0-4529ffab75f5.png)
+
+
+## 来源
+
+https://www.freecodecamp.org/challenges/compound-assignment-with-augmented-subtraction
+
+
+
+# Lesson: Compound Assignment With Augmented Multiplication
+## 介绍
+使用`*=`复合分配符，可以实现变量的自乘
+
+## 方法
+`myVar*=5`相当于`myVar=myVar*5`
+
+## 练习
+```
+var a = 5;
+var b = 12;
+var c = 4.6;
+
+// Only modify code below this line
+
+a *=5;
+b *=3;
+c *=10;
+```
+
+## 浏览器
+
+![image](https://user-images.githubusercontent.com/19257507/37333776-21ff109c-26e5-11e8-8a88-73a87f70d24a.png)
+
+
+## 来源
+https://www.freecodecamp.org/challenges/compound-assignment-with-augmented-multiplication
+
+
+
+# Lesson: Compound Assignment With Augment Division
+## 介绍
+使用`/=`可以使变量自相除。
+
+## 方法
+`myVar/=5`相当于`myVar=myVar/5`
+
+## 练习
+```
+
+var a = 48;
+var b = 108;
+var c = 33;
+
+// Only modify code below this line
+
+a /=12;
+b /=4;
+c /=11;
+
+```
+
+## 浏览器
+
+
+![image](https://user-images.githubusercontent.com/19257507/37334126-fc0b958a-26e5-11e8-8e89-b6135a5edfe1.png)
+
+
+
+## 来源
+https://www.freecodecamp.org/challenges/compound-assignment-with-augmented-division
+
+
+
 # Lesson Review: Convert Celsius to Fahrenheit
+
+## 介绍
+为测试已经学到的东西，这里有一个小测验——将摄氏度转化为华氏度。
+
+## 方法
+华氏度=（摄氏度*9/5）+32
+
+## 练习
+```
+
+function convertToF(celsius) {
+  var fahrenheit;
+  // Only change code below this line
+  
+  fahrenheit=(celsius*9/5)+32;
+  // Only change code above this line
+  return fahrenheit;
+}
+
+// Change the inputs below to test your code
+convertToF(30);
+
+```
+
+## 浏览器
+![image](https://user-images.githubusercontent.com/19257507/37334410-c22d50d2-26e6-11e8-926c-ac49d61bb154.png)
+
+
+## 来源
+https://www.freecodecamp.org/challenges/convert-celsius-to-fahrenheit
