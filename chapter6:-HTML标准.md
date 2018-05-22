@@ -1,4 +1,9 @@
-
+- [HTML简史](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter6:-HTML%E6%A0%87%E5%87%86#html%E7%AE%80%E5%8F%B2)
+- [浏览器](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter6:-HTML%E6%A0%87%E5%87%86#%E6%B5%8F%E8%A7%88%E5%99%A8)
+- [HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter6:-HTML%E6%A0%87%E5%87%86#html5)
+- [验证页面](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter6:-HTML%E6%A0%87%E5%87%86#%E9%AA%8C%E8%AF%81%E9%A1%B5%E9%9D%A2)
+- [字符编码](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter6:-HTML%E6%A0%87%E5%87%86#%E5%AD%97%E7%AC%A6%E7%BC%96%E7%A0%81)
+- [Web镇HTML指南](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter6:-HTML%E6%A0%87%E5%87%86#web%E9%95%87html%E6%8C%87%E5%8D%97)
 
 ## HTML简史
 
