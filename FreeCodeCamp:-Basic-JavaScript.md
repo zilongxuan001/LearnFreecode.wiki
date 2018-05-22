@@ -3,7 +3,7 @@
 1. [Lesson: Comment your JavaScript Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comment-your-JavaScript-Code)
 3. [Lesson: Declare JavaScript Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Declare-JavaScript-Variables)
 4. [Lesson: Storing Values with the Assignment Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Storing-Values-with-the-Equal-Operator)
-5. [Lesson: Initializing Variables with the Equal](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Initializing-Variables-with-the-Equal-Operator)
+5. [Lesson: Initializing Variables with the Assignment Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Initializing-Variables-with-the-Equal-Operator)
 6. [Lesson: Understanding Uninitialized Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Uninitialized-Variables)
 7. [Lesson: Understanding Case Sensitivity in Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Case-Sensitivity-in-Variables)
 8. [Lesson: Add Two Numbers with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Add-Two-Numbers-with-JavaScript)
