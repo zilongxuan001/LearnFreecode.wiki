@@ -17,9 +17,9 @@
 16. [Lesson: Divide one Decimal by Another with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Divide-One-Decimal-by-Another-with-JavaScript)
 17. [Lesson: Finding a Remainder in Javascript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finding-a-Remainder-in-Javascript)
 18. Lesson: Compound Assignment With Augmented Addition 
-19. Lesson: Assignment with Minus Equals
-20. Lesson: Assignment with Times Equals
-21. Lesson: Assignment with Divided by Equals
+19. Lesson: Compound Assignment With Augmented Subtraction 
+20. Lesson: Compound Assignment With Augmented Multiplication
+21. Lesson: Compound Assignment With Augment Division
 22. Lesson Review: Convert Celsius to Fahrenheit](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Convert-Celsius-to-Fahrenheit)
 
 # [FreeCodeCamp: Basic JavaScript02](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript02)
