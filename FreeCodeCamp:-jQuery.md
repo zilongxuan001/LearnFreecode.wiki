@@ -573,3 +573,365 @@ $("#target2").clone().appendTo("#right-well");
 https://www.freecodecamp.org/challenges/clone-an-element-using-jquery
 
 # Tgaret the Parent of an Element Using jQuery
+
+## 介绍
+
+每个HTML元素都有一个父元素`parent`，可以从父元素中继承`inherits`特性
+
+举例，`h3`元素有父元素`div`，`div`有父元素`body`
+
+通过`.parent()`功能，可以实现通过定位子元素，改变父元素的特性。
+
+## 方法
+
+举例 选择`#left-well`的div，将其父元素的div特性改为红色背景。
+$("#left-well").parent().css("background-color", "blue")
+
+$("子元素选择器").parent().css("属性"，“属性值”);
+
+## 练习
+把`#target1 `元素的父元素改为红色背景。
+
+
+## 代码
+
+```
+
+<script>
+  $(document).ready(function() {
+    $("#target1").css("color", "red");
+    $("#target1").prop("disabled", true);
+    $("#target4").remove();
+    $("#target2").appendTo("#right-well");
+    $("#target5").clone().appendTo("#left-well");
+    $("#target1").parent().css("background-color","red");
+
+  });
+</script>
+
+<!-- Only change code above this line. -->
+
+<body>
+  <div class="container-fluid">
+    <h3 class="text-primary text-center">jQuery Playground</h3>
+    <div class="row">
+      <div class="col-xs-6">
+        <h4>#left-well</h4>
+        <div class="well" id="left-well">
+          <button class="btn btn-default target" id="target1">#target1</button>
+          <button class="btn btn-default target" id="target2">#target2</button>
+          <button class="btn btn-default target" id="target3">#target3</button>
+        </div>
+      </div>
+      <div class="col-xs-6">
+        <h4>#right-well</h4>
+        <div class="well" id="right-well">
+          <button class="btn btn-default target" id="target4">#target4</button>
+          <button class="btn btn-default target" id="target5">#target5</button>
+          <button class="btn btn-default target" id="target6">#target6</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+```
+
+
+## 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/36825877-bb327948-1d44-11e8-9e80-3c0668f24439.png)
+
+来源：
+https://www.freecodecamp.org/challenges/target-the-parent-of-an-element-using-jquery
+
+# Target the Children of an Element Using jQuery
+
+## 介绍
+如同#119 所有，每个元素都有父元素，同样，每个元素也可能会有子元素。
+
+## 方法
+通过`children`功能，可以改变子元素的特性。
+
+
+## 练习
+
+举例给`#right-well`元素的子元素变成橙色
+$("#right-well").children().css("color","orange");
+
+$("父元素选择器").parent().css("属性"，“属性值”);
+
+## 代码
+
+```
+
+<script>
+  $(document).ready(function() {
+    $("#target1").css("color", "red");
+    $("#target1").prop("disabled", true);
+    $("#target4").remove();
+    $("#target2").appendTo("#right-well");
+    $("#target5").clone().appendTo("#left-well");
+    $("#target1").parent().css("background-color", "red");
+    $("#right-well").children().css("color","orange");
+
+  });
+</script>
+
+<!-- Only change code above this line. -->
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <h4>#left-well</h4>
+      <div class="well" id="left-well">
+        <button class="btn btn-default target" id="target1">#target1</button>
+        <button class="btn btn-default target" id="target2">#target2</button>
+        <button class="btn btn-default target" id="target3">#target3</button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <h4>#right-well</h4>
+      <div class="well" id="right-well">
+        <button class="btn btn-default target" id="target4">#target4</button>
+        <button class="btn btn-default target" id="target5">#target5</button>
+        <button class="btn btn-default target" id="target6">#target6</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+```
+
+
+
+## 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/36830001-9775a1ca-1d5c-11e8-855f-2ec7eb20a3cc.png)
+
+
+
+来源：
+https://www.freecodecamp.org/challenges/target-the-children-of-an-element-using-jquery
+
+# Target a Specific Child of an Element Using jQuery
+
+## 介绍
+你可以看到d属性如此方便jQuery选择器定位。但是你不会总是有这么灵巧的id去使用。
+
+怎么办？
+
+幸运的是，jQuery有很多定位元素的技巧。
+
+css选择器`target:nth-child(n)`，可以让你选择class或元素类型中要定位的的某个元素。
+
+## 方法
+
+举例，让每个well的第三个子元素弹跳
+$(".target:nth-child(3)").addClass("animated bounce");
+
+## 练习
+
+让你的每个well元素的第二个子元素弹跳。
+
+## 代码
+```
+
+<script>
+  $(document).ready(function() {
+    $("#target1").css("color", "red");
+    $("#target1").prop("disabled", true);
+    $("#target4").remove();
+    $("#target2").appendTo("#right-well");
+    $("#target5").clone().appendTo("#left-well");
+    $("#target1").parent().css("background-color", "red");
+    $("#right-well").children().css("color", "orange");
+    $(".target:nth-child(2)").addClass("animated bounce");
+
+  });
+</script>
+
+<!-- Only change code above this line. -->
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <h4>#left-well</h4>
+      <div class="well" id="left-well">
+        <button class="btn btn-default target" id="target1">#target1</button>
+        <button class="btn btn-default target" id="target2">#target2</button>
+        <button class="btn btn-default target" id="target3">#target3</button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <h4>#right-well</h4>
+      <div class="well" id="right-well">
+        <button class="btn btn-default target" id="target4">#target4</button>
+        <button class="btn btn-default target" id="target5">#target5</button>
+        <button class="btn btn-default target" id="target6">#target6</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+
+
+
+## 浏览器显示
+
+
+![image](https://user-images.githubusercontent.com/19257507/36831191-9a6e1eca-1d61-11e8-8037-3439d13cdd14.png)
+
+
+来源：
+https://www.freecodecamp.org/challenges/target-a-specific-child-of-an-element-using-jquery
+
+# Target Even Numbered Elements Using jQuery
+
+## 介绍
+我们可以选择奇数或偶数的元素，来改变元素特性。
+
+
+## 方法
+
+$(".target:even").addClass("新class")
+$(".target:odd").addClass("新class")
+
+举例，让所有的奇数元素闪动
+$(".target:odd").addClass("animated shake");
+
+注意：jQuery的索引是从0开始，所以选中odd元素其实是选中了偶数元素
+
+
+## 练习
+为偶数的元素添加闪动class。
+
+
+## 代码
+```
+
+<script>
+  $(document).ready(function() {
+    $("#target1").css("color", "red");
+    $("#target1").prop("disabled", true);
+    $("#target4").remove();
+    $("#target2").appendTo("#right-well");
+    $("#target5").clone().appendTo("#left-well");
+    $("#target1").parent().css("background-color", "red");
+    $("#right-well").children().css("color", "orange");
+    $("#left-well").children().css("color", "green");
+    $(".target:nth-child(2)").addClass("animated bounce");
+    $(".target:even").addClass("animated shake");
+
+  });
+</script>
+
+<!-- Only change code above this line. -->
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <h4>#left-well</h4>
+      <div class="well" id="left-well">
+        <button class="btn btn-default target" id="target1">#target1</button>
+        <button class="btn btn-default target" id="target2">#target2</button>
+        <button class="btn btn-default target" id="target3">#target3</button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <h4>#right-well</h4>
+      <div class="well" id="right-well">
+        <button class="btn btn-default target" id="target4">#target4</button>
+        <button class="btn btn-default target" id="target5">#target5</button>
+        <button class="btn btn-default target" id="target6">#target6</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+
+
+## 浏览器显示
+![image](https://user-images.githubusercontent.com/19257507/36831438-b451c9da-1d62-11e8-96df-c093ca1758d8.png)
+
+
+来源：
+https://www.freecodecamp.org/challenges/target-even-numbered-elements-using-jquery
+
+# Use jQuery to Modify the Entire Page
+## 介绍
+jQuery可以定位`body`元素。
+
+
+## 方法
+
+$("body").addClass("animated fadeOut");
+
+## 练习
+
+给body加一个`animated hinge`的class
+
+## 代码
+
+```
+
+<script>
+  $(document).ready(function() {
+    $("#target1").css("color", "red");
+    $("#target1").prop("disabled", true);
+    $("#target4").remove();
+    $("#target2").appendTo("#right-well");
+    $("#target5").clone().appendTo("#left-well");
+    $("#target1").parent().css("background-color", "red");
+    $("#right-well").children().css("color", "orange");
+    $("#left-well").children().css("color", "green");
+    $(".target:nth-child(2)").addClass("animated bounce");
+    $(".target:even").addClass("animated shake");
+    $("body").addClass("animated hinge");
+
+  });
+</script>
+
+<!-- Only change code above this line. -->
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <h4>#left-well</h4>
+      <div class="well" id="left-well">
+        <button class="btn btn-default target" id="target1">#target1</button>
+        <button class="btn btn-default target" id="target2">#target2</button>
+        <button class="btn btn-default target" id="target3">#target3</button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <h4>#right-well</h4>
+      <div class="well" id="right-well">
+        <button class="btn btn-default target" id="target4">#target4</button>
+        <button class="btn btn-default target" id="target5">#target5</button>
+        <button class="btn btn-default target" id="target6">#target6</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+```
+
+
+
+
+## 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/36831958-a9415f04-1d64-11e8-8bf2-75d3e1cae6f0.png)
+
+来源：
+
+https://www.freecodecamp.org/challenges/use-jquery-to-modify-the-entire-page
+
