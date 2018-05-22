@@ -1,5 +1,5 @@
 
-## FreeCodeCamp: Basic JavaScript01
+## [FreeCodeCamp: Basic JavaScript01](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01)
 1. [Lesson: Comment your JavaScript Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comment-your-JavaScript-Code)
 2. [Lesson: Understand Boolean Values](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understand-Boolean-Values)
 3. [Lesson: Declare JavaScript Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Declare-JavaScript-Variables)
@@ -23,7 +23,7 @@
 21. [Lesson: Assignment with Divided by Equals](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-with-Divided-by-Equals)
 22. [Lesson Review: Convert Celsius to Fahrenheit](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Convert-Celsius-to-Fahrenheit)
 
-FreeCodeCamp: Basic JavaScript02
+# [FreeCodeCamp: Basic JavaScript02](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript02)
 23. [Lesson: Declare String Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript#declare-string-variables)
 24. [Lesson: Escaping Literal Quotes in Strings](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Escaping-Literal-Quotes-in-Strings)
 25. [Lesson: Quoting Strings with Single Quotes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Quoting-Strings-with-Single-Quotes)
@@ -40,7 +40,7 @@ FreeCodeCamp: Basic JavaScript02
 36. [Lesson: Use Bracket Notation to Find the Nth-to-Last Character in a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-Bracket-Notation-to-Find-the-Nth-to-Last-Character-in-a-String)
 37. [Lesson Review: Word Blanks](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Word-Blanks)
 
-FreeCodeCamp: Basic JavaScript03
+# [FreeCodeCamp: Basic JavaScript03](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript03)
 38. [Lesson: Store Multiple Values in one Variable using JavaScript Arrays](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Store-Multiple-Values-in-one-Variable-using-JavaScript-Arrays)
 39. [Lesson: Nest one Array within Another Array](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Nest-one-Array-within-Another-Array)
 40. [Lesson: Access Array Data with Indexes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Access-Array-Data-with-Indexes)
@@ -51,6 +51,9 @@ FreeCodeCamp: Basic JavaScript03
 45. [Lesson: Manipulate Arrays With shift()](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manipulate-Arrays-With-shift())
 46. [Lesson: Manipulate Arrays With unshift()](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Manipulate-Arrays-With-unshift())
 47. [Lesson Review: Shopping List](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Shopping-List)
+
+
+# [FreeCodeCamp: Basic JavaScript04](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript04)
 48. [Lesson: Write Reusable JavaScript with Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Write-Reusable-JavaScript-with-Functions)
 49. [Lesson: Passing Values to Functions with Arguments](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Passing-Values-To-Functions-With-Arguments)
 50. [Lesson: Global Scope and Functions](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Global-Scope-And-Functions)
@@ -60,7 +63,7 @@ FreeCodeCamp: Basic JavaScript03
 54. [Lesson: Assignment with a Returned Value](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-With-A-Returned-Value)
 55. [Lesson Review: Stand in Line](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Stand-In-Line)
 
-FreeCodeCamp: Basic JavaScript04
+# FreeCodeCamp: Basic JavaScript05
 56. [Lesson: Use Conditional Logic with If Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-Conditional-Logic-with-If-Statements)
 57. [Lesson: Comparison with the Equality Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Equality-Operator)
 58. [Lesson: Comparison with the Strict Equality Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comparison-With-The-Strict-Equality-Operator)
@@ -77,7 +80,7 @@ FreeCodeCamp: Basic JavaScript04
 69. [Lesson: Chaining If Else Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Chaining-If-Else-Statements)
 70. [Lesson Review: Golf Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Golf-Code)
 
-FreeCodeCamp: Basic JavaScript05
+# FreeCodeCamp: Basic JavaScript06
 71. [Lesson: Selecting from many options with Switch Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Selecting-From-Many-Options-With-Switch-Statements)
 72. [Lesson: Adding a default option in Switch statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Adding-A-Default-Option-In-Switch-Statements)
 73. [Lesson: Multiple Identical Options in Switch Statements](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Multiple-Identical-Options-In-Switch-Statements)
@@ -99,7 +102,7 @@ FreeCodeCamp: Basic JavaScript05
 89. [Lesson: Accessing Nested Arrays in JSON](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Accessing-Nested-Arrays-In-JSON)
 90. [Lesson Review: Record Collection](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Record-Collection)
 
-FreeCodeCamp: Basic JavaScript06
+# FreeCodeCamp: Basic JavaScript07
 91. [Lesson: Iterate with JavaScript For Loops](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Iterate-with-JavaScript-For-Loops)
 92. [Lesson: Iterate Odd Numbers With a For Loop](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Iterate-Odd-Numbers-With-a-For-Loop)
 93. [Lesson: Count Backwards With a For Loop](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Count-Backwards-With-a-For-Loop)
