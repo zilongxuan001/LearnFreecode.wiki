@@ -32,7 +32,7 @@ jQuery板块的笔记
 ### [Basic JavaScript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript)
 
 Basic JavaScript板块的笔记
-## Deprecated:
+### Deprecated:
 
 
 1. [Old One Page Basic JavaScript Lessons](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript)
