@@ -1,0 +1,20 @@
+
+
+1. [Lesson: Get Set for Bonfires](http://www.freecodecamp.com/challenges/get-set-for-bonfires)
+2. [Bonfire: Meet Bonfire](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Meet-Bonfire)
+3. [Bonfire: Reverse a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Reverse-a-String)
+4. [Bonfire: Factorialize a Number](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Factorialize-a-Number)
+5. [Bonfire: Check for Palindromes](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Check-for-Palindromes)
+6. [Bonfire: Find the Longest Word in a String](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Find-the-Longest-Word-in-a-String)
+7. [Bonfire: Title Case a Sentence](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Title-Case-a-Sentence)
+8. [Bonfire: Return Largest Numbers in Arrays](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Return-Largest-Numbers-in-Arrays)
+9. [Bonfire: Confirm the Ending](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Confirm-the-Ending)
+10. [Bonfire: Repeat a string repeat a string](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Repeat-a-string-repeat-a-string)
+11. [Bonfire: Truncate a string](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Truncate-a-string)
+12. [Bonfire: Chunky Monkey](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Chunky-Monkey)
+13. [Bonfire: Slasher Flick](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Slasher-Flick)
+14. [Bonfire: Mutations](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Mutations)
+15. [Bonfire: Falsey Bouncer](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Falsey-Bouncer)
+16. [Bonfire: Seek and Destroy](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Seek-and-Destroy)
+17. [Bonfire: Where do I belong](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Where-do-I-belong)
+18. Bonfire: Caesar's Cipher
