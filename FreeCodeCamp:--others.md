@@ -3,17 +3,17 @@
 # Claim Your Data Visualization Certificate
 1.Lesson: Claim Your Data Visualization Certificate
 
-  ## Upper Intermediate Algorithm Scripting
-      1. [Bonfire: Make a Person](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Make-a-Person)
-      2. [Bonfire: Map the Debris](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Map-the-Debris)
-      3. [Bonfire: Pairwise](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Pairwise)
+## Upper Intermediate Algorithm Scripting
+1. [Bonfire: Make a Person](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Make-a-Person)
+2. [Bonfire: Map the Debris](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Map-the-Debris)
+3. [Bonfire: Pairwise](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Pairwise)
 
-   ## Automated Testing and Debugging
+## Automated Testing and Debugging
 
-      1. [Lesson: Use the Javascript Console](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-the-Javascript-Console)
-      2. [Lesson: Using typeof](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Using-typeof)
+1. [Lesson: Use the Javascript Console](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Use-the-Javascript-Console)
+2. [Lesson: Using typeof](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Using-typeof)
 
-   ## Advanced Algorithm Scripting
+## Advanced Algorithm Scripting
 
       1. [Bonfire: Validate US Telephone Numbers](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Validate-US-Telephone-Numbers)
       2. [Bonfire: Symmetric Difference](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Bonfire-Symmetric-Difference)
