@@ -1,3 +1,5 @@
+[Basic JavaScript目录](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript)
+
 # Lesson: Comment your JavaScript Code
 JavaScirpt的注释有两种
 
@@ -57,11 +59,85 @@ var myName;
 # 来源
 https://www.freecodecamp.org/challenges/declare-javascript-variables
 
-# Lesson: Storing Values with the Equal Operator
+# Lesson: Storing Values with the Assignment  Operator
+
+# 介绍 
+在JavaScript，你可以通过赋值运算符（assignment operator）为变量储存值。
+
+# 方法
+例如
+```
+myVariable=5;
+```
+就是把`Number`的`5`赋值给了`myVariable`.
+
+赋值通常是从右边到左边。
+
+```
+myVar=5;
+myNum=myVar;
+```
+`5`被赋值给`myVar`，又通过`myVar`分配给`myNum`
+
+# 练习
+
+把7赋值给a，
+
+把a赋值给b
+
+# 代码
+```
+
+// Setup
+var a;
+var b = 2;
+
+// Only change code below this line
+a=7;
+
+b=a;
+
+
+```
+
+# 浏览器显示
+
+![image](https://user-images.githubusercontent.com/19257507/37267657-bb378e86-25fc-11e8-95a1-27a727499d59.png)
+
+# 来源
+
+https://www.freecodecamp.org/challenges/storing-values-with-the-assignment-operator
+
+# Lesson: Initializing Variables with the Assignment Operator
+
+# 介绍 
+初始化`initialize`一个变量就是在声称变量的同一行里给一个初始值。
+
+# 方法
+
+`var myVar=0;`
+
+这样，就创造了一个新变量，名称叫`myVar`，分配制度初始值是`0`。
+
+# 练习
+
+定义一个变量`a`，并初始化，值为`9`。
+
+# 代码
+
+```
+var a=9;
+```
+
+# 浏览器显示
+![image](https://user-images.githubusercontent.com/19257507/37268429-e9cc5520-2600-11e8-8e81-8c2aec076fa9.png)
 
 
 
-# Lesson: Initializing Variables with the Equal
+# 来源
+
+https://www.freecodecamp.org/challenges/initializing-variables-with-the-assignment-operator
+
 # Lesson: Understanding Uninitialized Variables
 # Lesson: Understanding Case Sensitivity in Variables
 # Lesson: Add Two Numbers with JavaScript
