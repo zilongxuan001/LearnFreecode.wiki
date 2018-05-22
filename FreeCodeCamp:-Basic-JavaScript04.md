@@ -1,3 +1,4 @@
+[Basic JavaScript目录](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript)
 # Lesson: Use Conditional Logic with If Statements
 # Lesson: Comparison with the Equality Operator
 # Lesson: Comparison with the Strict Equality Operator
