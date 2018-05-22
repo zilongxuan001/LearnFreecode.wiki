@@ -20,7 +20,7 @@
 19. Lesson: Compound Assignment With Augmented Subtraction 
 20. Lesson: Compound Assignment With Augmented Multiplication
 21. Lesson: Compound Assignment With Augment Division
-22. Lesson Review: Convert Celsius to Fahrenheit](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Convert-Celsius-to-Fahrenheit)
+22. [Lesson Review: Convert Celsius to Fahrenheit](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Convert-Celsius-to-Fahrenheit)
 
 # [FreeCodeCamp: Basic JavaScript02](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript02)
 23. [Lesson: Declare String Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript#declare-string-variables)
