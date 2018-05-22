@@ -2,7 +2,7 @@
 ## [FreeCodeCamp: Basic JavaScript01](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01)
 1. [Lesson: Comment your JavaScript Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comment-your-JavaScript-Code)
 3. [Lesson: Declare JavaScript Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Declare-JavaScript-Variables)
-4. [Lesson: Storing Values with the Assignment Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Storing-Values-with-the-Equal-Operator)
+4. Lesson: Storing Values with the Assignment Operator
 5. [Lesson: Initializing Variables with the Assignment Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Initializing-Variables-with-the-Equal-Operator)
 6. [Lesson: Understanding Uninitialized Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Uninitialized-Variables)
 7. [Lesson: Understanding Case Sensitivity in Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Case-Sensitivity-in-Variables)
@@ -16,11 +16,11 @@
 15. [Lesson: Multiply Two Decimals with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Multiply-Two-Decimals-with-JavaScript)
 16. [Lesson: Divide one Decimal by Another with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Divide-One-Decimal-by-Another-with-JavaScript)
 17. [Lesson: Finding a Remainder in Javascript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finding-a-Remainder-in-Javascript)
-18. [Lesson: Assignment with Plus Equals](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-with-Plus-Equals)
-19. [Lesson: Assignment with Minus Equals](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-with-Minus-Equals)
-20. [Lesson: Assignment with Times Equals](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-with-Times-Equals)
-21. [Lesson: Assignment with Divided by Equals](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Assignment-with-Divided-by-Equals)
-22. [Lesson Review: Convert Celsius to Fahrenheit](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Convert-Celsius-to-Fahrenheit)
+18. Lesson: Compound Assignment With Augmented Addition 
+19. Lesson: Assignment with Minus Equals
+20. Lesson: Assignment with Times Equals
+21. Lesson: Assignment with Divided by Equals
+22. Lesson Review: Convert Celsius to Fahrenheit](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Convert-Celsius-to-Fahrenheit)
 
 # [FreeCodeCamp: Basic JavaScript02](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript02)
 23. [Lesson: Declare String Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript#declare-string-variables)
