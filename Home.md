@@ -1,6 +1,6 @@
 # Welcome
 
-此wiki用作我的FreeCodeCamp记录和前端学习记录
+此wiki用作我的前端学习记录
 
 
 
@@ -17,7 +17,7 @@ E-Mail:zilongxuan001@163.com
 Media, Inc 授权中国电力出版社出版，2013年9月。
 
 # [HTML5 and CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp-HTML&CSS)
-
+FreeCodeCamp的HTML5 and CSS的笔记
     ​
 # Responsive Design with Bootstrap
 
