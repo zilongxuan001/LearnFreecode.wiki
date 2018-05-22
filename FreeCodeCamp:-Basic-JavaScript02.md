@@ -1,3 +1,4 @@
+[Basic JavaScript目录](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript)
 # Lesson: Declare String Variables
 # Lesson: Escaping Literal Quotes in Strings
 # Lesson: Quoting Strings with Single Quotes
