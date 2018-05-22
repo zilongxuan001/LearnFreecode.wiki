@@ -1,9 +1,8 @@
 
 ## [FreeCodeCamp: Basic JavaScript01](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01)
 1. [Lesson: Comment your JavaScript Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comment-your-JavaScript-Code)
-2. [Lesson: Understand Boolean Values](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understand-Boolean-Values)
 3. [Lesson: Declare JavaScript Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Declare-JavaScript-Variables)
-4. [Lesson: Storing Values with the Equal Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Storing-Values-with-the-Equal-Operator)
+4. [Lesson: Storing Values with the Assignment Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Storing-Values-with-the-Equal-Operator)
 5. [Lesson: Initializing Variables with the Equal](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Initializing-Variables-with-the-Equal-Operator)
 6. [Lesson: Understanding Uninitialized Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Uninitialized-Variables)
 7. [Lesson: Understanding Case Sensitivity in Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Case-Sensitivity-in-Variables)
