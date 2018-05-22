@@ -3,12 +3,12 @@
 # Lesson: Comment your JavaScript Code
 JavaScirpt的注释有两种
 
-# 单行注释
+## 单行注释
 举例
 ```
 // This is an in-line comment.
 ```
-# 多行注释
+## 多行注释
 
 举例
 /*This is a 
@@ -16,7 +16,7 @@ JavaScirpt的注释有两种
 
 
 # Lesson: Declare JavaScript Variables
-# 介绍 
+## 介绍 
 
 在计算机科学中，数据`data`是非常有意义的。
 
@@ -26,7 +26,7 @@ JavaScript提供七种不同的数据类型`data types`，分别是`undefined`�
 
 变量`Varibles`,和数学的xy比较类似，能够代表我们想指代的数字。计算机的`Varibles`和数学变量区别就在于前者能够在不同时期储存不同的值values。
 
-# 方法
+## 方法
 
 JavaScript可以在变量前加一个`var`，从而创造或者说声称`declare`一个变量，像这样
 
@@ -41,10 +41,10 @@ var ourName;
 
 变量`Variable`可以由数字、字母以及`$`或者`_`组成，但不能包含空格和用数字开头。
 
-# 练习
+## 练习
 创造一个变量
 
-# 代码
+## 代码
 
 ```
 
@@ -56,15 +56,15 @@ var myName;
 
 ```
 
-# 来源
+## 来源
 https://www.freecodecamp.org/challenges/declare-javascript-variables
 
 # Lesson: Storing Values with the Assignment  Operator
 
-# 介绍 
+## 介绍 
 在JavaScript，你可以通过赋值运算符（assignment operator）为变量储存值。
 
-# 方法
+## 方法
 例如
 ```
 myVariable=5;
@@ -79,13 +79,13 @@ myNum=myVar;
 ```
 `5`被赋值给`myVar`，又通过`myVar`分配给`myNum`
 
-# 练习
+## 练习
 
 把7赋值给a，
 
 把a赋值给b
 
-# 代码
+## 代码
 ```
 
 // Setup
@@ -100,41 +100,41 @@ b=a;
 
 ```
 
-# 浏览器显示
+## 浏览器显示
 
 ![image](https://user-images.githubusercontent.com/19257507/37267657-bb378e86-25fc-11e8-95a1-27a727499d59.png)
 
-# 来源
+## 来源
 
 https://www.freecodecamp.org/challenges/storing-values-with-the-assignment-operator
 
 # Lesson: Initializing Variables with the Assignment Operator
 
-# 介绍 
+## 介绍 
 初始化`initialize`一个变量就是在声称变量的同一行里给一个初始值。
 
-# 方法
+## 方法
 
 `var myVar=0;`
 
 这样，就创造了一个新变量，名称叫`myVar`，分配制度初始值是`0`。
 
-# 练习
+## 练习
 
 定义一个变量`a`，并初始化，值为`9`。
 
-# 代码
+## 代码
 
 ```
 var a=9;
 ```
 
-# 浏览器显示
+## 浏览器显示
 ![image](https://user-images.githubusercontent.com/19257507/37268429-e9cc5520-2600-11e8-8e81-8c2aec076fa9.png)
 
 
 
-# 来源
+## 来源
 
 https://www.freecodecamp.org/challenges/initializing-variables-with-the-assignment-operator
 
