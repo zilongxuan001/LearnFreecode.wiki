@@ -37,10 +37,10 @@ Media, Inc 授权中国电力出版社出版，2013年9月。
 - [Data Visualization Projects](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Data-Visualization-Projects)
 - [others](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:--others)
 
+## 操作技巧
+- [codepen操作方法20180223](https://github.com/zilongxuan001/LearnFreecode/wiki/codepen%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%9520180223)
 
-## [codepen操作方法20180223](https://github.com/zilongxuan001/LearnFreecode/wiki/codepen%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%9520180223)
-
-## [Issues的正确使用方法 180223](https://github.com/zilongxuan001/LearnFreecode/wiki/Issues%E7%9A%84%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95-180223) 
+- [Issues的正确使用方法 180223](https://github.com/zilongxuan001/LearnFreecode/wiki/Issues%E7%9A%84%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95-180223) 
 
 # [Web Developer](https://github.com/zilongxuan001/LearnFreecode/wiki/Web-Developer)
 [原文](https://github.com/zilongxuan001/LearnFreecode/wiki/%E8%BD%AC%E8%BD%BD%EF%BC%9A%E7%8E%B0%E4%BB%A3%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E8%B7%AF%E7%BA%BF%E5%9B%BE%EF%BC%9A%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%EF%BC%8C%E4%B8%80%E6%AD%A5%E6%AD%A5%E6%88%90%E4%B8%BA%E5%89%8D%E7%AB%AF%E5%B7%A5%E7%A8%8B%E5%B8%88)
