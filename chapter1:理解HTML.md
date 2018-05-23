@@ -6,17 +6,14 @@
 
 主要内容：
 
-* 制作文本版本
+- [制作文本版本](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E5%88%B6%E4%BD%9C%E6%96%87%E6%9C%AC%E7%89%88%E6%9C%AC)
+- [加上HTML标记](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E5%8A%A0%E4%B8%8Ahtml%E6%A0%87%E8%AE%B0)
+- [制作一个mission页面](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E5%88%B6%E4%BD%9C%E4%B8%80%E4%B8%AAmission%E9%A1%B5%E9%9D%A2)
+- [增加`<style>`元素](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E5%A2%9E%E5%8A%A0style%E5%85%83%E7%B4%A0)
+- [添加CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E6%B7%BB%E5%8A%A0css)
+- [更新mission页面](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E6%9B%B4%E6%96%B0mission%E9%A1%B5%E9%9D%A2)
 
-* 加上HTML标记
 
-* 制作一个mission页面
-
-* 增加<style>元素
-
-* 添加CSS
-
-* 更新mission页面
 
 ### 制作文本版本
 1. 将文字输入到notepad中，【编码】选择【以utf-8格式编码】，保存为`index.html`。
