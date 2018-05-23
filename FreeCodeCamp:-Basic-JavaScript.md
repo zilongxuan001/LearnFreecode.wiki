@@ -1,6 +1,6 @@
 
 ## [FreeCodeCamp: Basic JavaScript01](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01)
-1. [Lesson: Comment your JavaScript Code](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Comment-your-JavaScript-Code)
+1.  [Lesson: Comment your JavaScript Code](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-comment-your-javascript-code)
 2. [Lesson: Declare JavaScript Variables](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Declare-JavaScript-Variables)
 3. [Lesson: Storing Values with the Assignment Operator](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-storing-values-with-the-assignment--operator)
 4. [Lesson: Initializing Variables with the Assignment Operator](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Initializing-Variables-with-the-Equal-Operator)
