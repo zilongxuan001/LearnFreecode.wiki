@@ -1,26 +1,27 @@
 
 ## [FreeCodeCamp: Basic JavaScript01](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01)
-1. [Lesson: Comment your JavaScript Code](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Comment-your-JavaScript-Code)
-3. [Lesson: Declare JavaScript Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Declare-JavaScript-Variables)
-4. Lesson: Storing Values with the Assignment Operator
-5. [Lesson: Initializing Variables with the Assignment Operator](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Initializing-Variables-with-the-Equal-Operator)
-6. [Lesson: Understanding Uninitialized Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Uninitialized-Variables)
-7. [Lesson: Understanding Case Sensitivity in Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Understanding-Case-Sensitivity-in-Variables)
-8. [Lesson: Add Two Numbers with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Add-Two-Numbers-with-JavaScript)
-9. [Lesson: Subtract One Number from Another with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Subtract-One-Number-from-Another-with-JavaScript)
-10. [Lesson: Multiply Two Numbers with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Multiply-Two-Numbers-with-JavaScript)
-11. [Lesson: Divide One Number by Another with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Divide-One-Number-by-Another-with-JavaScript)
-12. [Lesson: Increment a Number with Javascript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Increment-a-Number-with-Javascript)
-13. [Lesson: Decrement a Number with Javascript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Decrement-a-Number-with-Javascript)
-14. [Lesson: Create Decimal Numbers with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Create-Decimal-Numbers-with-JavaScript)
-15. [Lesson: Multiply Two Decimals with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Multiply-Two-Decimals-with-JavaScript)
-16. [Lesson: Divide one Decimal by Another with JavaScript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Divide-One-Decimal-by-Another-with-JavaScript)
-17. [Lesson: Finding a Remainder in Javascript](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Finding-a-Remainder-in-Javascript)
-18. Lesson: Compound Assignment With Augmented Addition 
-19. Lesson: Compound Assignment With Augmented Subtraction 
-20. Lesson: Compound Assignment With Augmented Multiplication
-21. Lesson: Compound Assignment With Augment Division
-22. [Lesson Review: Convert Celsius to Fahrenheit](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Review-Convert-Celsius-to-Fahrenheit)
+1. [Lesson: Comment your JavaScript Code](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Comment-your-JavaScript-Code)
+2. [Lesson: Declare JavaScript Variables](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Declare-JavaScript-Variables)
+3. [Lesson: Storing Values with the Assignment Operator](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-storing-values-with-the-assignment--operator)
+4. [Lesson: Initializing Variables with the Assignment Operator](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Initializing-Variables-with-the-Equal-Operator)
+5. [Lesson: Understanding Uninitialized Variables](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Understanding-Uninitialized-Variables)
+6. [Lesson: Understanding Case Sensitivity in Variables](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Understanding-Case-Sensitivity-in-Variables)
+7. [Lesson: Add Two Numbers with JavaScript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Add-Two-Numbers-with-JavaScript)
+8. [Lesson: Subtract One Number from Another with JavaScript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Subtract-One-Number-from-Another-with-JavaScript)
+9. [Lesson: Multiply Two Numbers with JavaScript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Multiply-Two-Numbers-with-JavaScript)
+10. [Lesson: Divide One Number by Another with JavaScript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Divide-One-Number-by-Another-with-JavaScript)
+11. [Lesson: Increment a Number with Javascript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Increment-a-Number-with-Javascript)
+12. [Lesson: Decrement a Number with Javascript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Decrement-a-Number-with-Javascript)
+13. [Lesson: Create Decimal Numbers with JavaScript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Create-Decimal-Numbers-with-JavaScript)
+14. [Lesson: Multiply Two Decimals with JavaScript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Multiply-Two-Decimals-with-JavaScript)
+15. [Lesson: Divide one Decimal by Another with JavaScript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Divide-One-Decimal-by-Another-with-JavaScript)
+16. [Lesson: Finding a Remainder in Javascript](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Finding-a-Remainder-in-Javascript)
+17. [Lesson: Compound Assignment With Augmented Addition](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-compound-assignment-with-augmented-addition) 
+18. [Lesson: Compound Assignment With Augmented Subtraction](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-compound-assignment-with-augmented-subtraction) 
+19. [Lesson: Compound Assignment With Augmented Multiplication](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-compound-assignment-with-augmented-multiplication)
+20. [Lesson: Compound Assignment With Augment Division](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-compound-assignment-with-augment-division)
+21. [Lesson Review: Convert Celsius to Fahrenheit](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript01#lesson-Review-Convert-Celsius-to-Fahrenheit)
+
 
 # [FreeCodeCamp: Basic JavaScript02](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-JavaScript02)
 23. [Lesson: Declare String Variables](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Basic-JavaScript#declare-string-variables)
