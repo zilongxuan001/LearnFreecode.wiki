@@ -1,5 +1,5 @@
 # chapter2: 深入了解HTML的HT
-[主目录](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
+[回主目录](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
 
 ##  制作lounge页面
 
