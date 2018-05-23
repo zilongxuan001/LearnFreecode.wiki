@@ -1,4 +1,4 @@
-## [《Head First HTML与CSS》（第二版中文）](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
+## [Head First HTML与CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
 ## FreeCodeCamp
 - 
   [HTML5 and CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-HTML&CSS)
