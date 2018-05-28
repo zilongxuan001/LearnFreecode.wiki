@@ -10,7 +10,7 @@
 
 [chapter6: HTML标准 ](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter6:-HTML%E6%A0%87%E5%87%86)
 
-
+[chapter7: CSS入门](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8)
 
 ### Head First的工作思路
 #### 1.分析网页
