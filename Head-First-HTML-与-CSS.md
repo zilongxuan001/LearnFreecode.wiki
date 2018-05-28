@@ -12,6 +12,7 @@
 
 [chapter7: CSS入门](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8)
 
+[chapter8: 字体和颜色样式](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter8:-%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F) 
 ### Head First的工作思路
 #### 1.分析网页
 看网页的元素设置：字体，字体颜色，图片，边框，缩进，内边距，外边距，位置等等。
