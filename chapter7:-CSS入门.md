@@ -1,23 +1,22 @@
 
 ## 主要内容
 
-HTML知识清单
+- [HTML知识清单](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8#html%E7%9F%A5%E8%AF%86%E6%B8%85%E5%8D%95)
+- [CSS语句](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8#css%E8%AF%AD%E5%8F%A5)
 
-CSS语句
+- [CSS样式](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8#css%E6%A0%B7%E5%BC%8F)
 
-CSS样式
+- [批量使用样式](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8#%E6%89%B9%E9%87%8F%E4%BD%BF%E7%94%A8%E6%A0%B7%E5%BC%8F)
 
-批量使用样式
+- [继承](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8#%E7%BB%A7%E6%89%BF)
 
-继承
+- [类(class)](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8#%E7%B1%BBclass)
 
-类(class)
+- [CSS应用指南](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8#css%E5%BA%94%E7%94%A8%E6%8C%87%E5%8D%97)
 
-CSS应用指南
+- [CSS验证工具](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8#css%E9%AA%8C%E8%AF%81%E5%B7%A5%E5%85%B7)
 
-CSS验证工具
-
-CSS属性
+- [CSS属性](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter7:-CSS%E5%85%A5%E9%97%A8#css%E5%B1%9E%E6%80%A7)
 
 
 ## HTML知识清单
