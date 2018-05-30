@@ -12,7 +12,7 @@
 - [字体颜色](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter8:-%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F#%E5%AD%97%E4%BD%93%E9%A2%9C%E8%89%B2)
 - [文本装饰](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter8:-%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F#%E6%96%87%E6%9C%AC%E8%A3%85%E9%A5%B0)
 - [`<delete>`和`<ins>`](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter8:-%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F#delete%E5%92%8Cins)
-
+- [字体格式的简写]()
 
 ## 字体
 
@@ -397,3 +397,22 @@ Web安全颜色是因为以前的浏览器版本老旧，无法识别太多颜�
 ![image](https://user-images.githubusercontent.com/19257507/40522021-55811b0e-6001-11e8-87ff-21c20d8d9679.png)
 
 来源：《Head First HTML 与 CSS》(中文第二版)P353
+
+
+### 字体的简写
+字体简写涵盖`font-family`，`font-style`，`font-weight`，`font-size`，`font-variant`，`line-weight`
+形式如下
+
+![image](https://user-images.githubusercontent.com/19257507/40697613-aa7d4448-63fd-11e8-9618-b725db581d9e.png)
+
+举例
+`font: small/1.6em Verdanan, Helvetica, Arial, sans-serif;`
+
+`small`是font-size;
+`1.6em`是line-height;
+`Verdanan, Helvetica, Arial, sans-serif`是font-family。
+
+
+查找属性性或属性语法的参考手册： Eric Meyer 《CSS Pocket Reference》
+
+来源：《Head First HTML 与 CSS》(中文第二版)P444-445;
