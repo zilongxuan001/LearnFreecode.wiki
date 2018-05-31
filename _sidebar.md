@@ -17,7 +17,7 @@
 
 - [chapter8: 字体和颜色样式](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter8:-%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F) 
 
-
+- [chapter9: 盒模型](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter9:-%E7%9B%92%E6%A8%A1%E5%9E%8B)
 
 ## FreeCodeCamp
 - 
