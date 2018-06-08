@@ -1,6 +1,6 @@
 # chapter2: 深入了解HTML的HT
 
-知识清单
+## 知识清单
 
 [概念](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter2:-%E7%90%86%E8%A7%A3HT#%E6%A6%82%E5%BF%B5)
 
@@ -17,6 +17,13 @@
 
 
 ## 概念
+
+### `<a>`
+> `<a>`元素可以创建一个超文本链接，链接到另一个Web页面。
+
+> `<a>`元素的内容会成为Web页面中可单击的文本。
+
+> `href`属性告诉浏览器链接的目标文件。
 
 
 
