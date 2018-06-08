@@ -25,6 +25,8 @@
 
 > `href`属性告诉浏览器链接的目标文件。
 
+* 来源：《Head First HTML 与 CSS》(中文第二版)P49
+
 
 
 ##  任务：制作lounge页面
