@@ -23,15 +23,35 @@
 
 > `<a>`元素的内容会成为Web页面中可单击的文本。
 
+* 来源：《Head First HTML 与 CSS》(中文第二版)P49 
 ### `href`
 
 > `href`属性告诉浏览器链接的目标文件。
 
 > href的含义是“超文本引用”（hypertextreference）,是互联网或计算机一个资源的别称，通常这个资源就是Web页面。href也可以指向pdf等各种各样的资源。
 
-* 来源：《Head First HTML 与 CSS》(中文第二版)P49， 53
+* 来源：《Head First HTML 与 CSS》(中文第二版)P53
 
+### 相对路径
 
+相对路径是在本地文件夹里建立的路径。
+
+#### 向下链接子文件
+形式如下
+```
+<a href="子文件夹名/子文件名.文件后缀">
+```
+举例,在fruit文件夹下有一个apple文件夹，里面有张apple的gif图片
+```
+<a href="apple/apple.gif">apple </a>
+```
+
+#### 向上链接父文件
+
+形式如下
+```
+
+```
 
 ##  任务：制作lounge页面
 
