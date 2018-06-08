@@ -2,6 +2,7 @@
 [回主目录](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
 
 
+
 任务：制作Starbuzz网站
 
 主要内容：
@@ -15,7 +16,7 @@
 
 
 
-### 制作文本版本
+### 制作文本版本[↑](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1%3A理解HTML)
 1. 将文字输入到notepad中，【编码】选择【以utf-8格式编码】，保存为`index.html`。
 ```
 Starbuzz Coffee Beverages
