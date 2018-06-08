@@ -71,6 +71,7 @@
 
 ![image](https://user-images.githubusercontent.com/19257507/41145157-c61724a4-6b31-11e8-815d-ba72e98ddf2f.png)
 
+
 ### `<html>`元素
 > 所有页面都要有一个`<html>`元素，内含一个`<head>`元素和`<body>`元素。
 
@@ -83,6 +84,9 @@
 
 ###  '<style>'元素
 > 用于放入CSS规则
+
+
+* 来源：《Head First HTML 与 CSS》(中文第二版)P36，51
 
 ## 任务：制作Starbuzz网站
 
