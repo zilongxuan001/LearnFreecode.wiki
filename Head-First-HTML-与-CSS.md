@@ -20,6 +20,22 @@
 
 [chapter11: 布局和定位](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D)
 
+### 书籍介绍
+[Head First HTML与CSS（第2版）](https://book.douban.com/subject/25752357/)
+> 作者: Elisabeth Robson / Eric Freeman 
+> 出版社: 中国电力出版社
+> 原作名: Head First HTML and CSS
+> 译者: 徐阳 / 丁小峰 
+> 出版年: 2013-9
+> 页数: 762
+> 定价: 98.00元
+> 装帧: 平装
+> 丛书: O'Reilly深入浅出系列
+> ISBN: 9787512344778
+
+
+
+
 ### Head First的工作思路
 #### 1.分析网页
 看网页的元素设置：字体，字体颜色，图片，边框，缩进，内边距，外边距，位置等等。
