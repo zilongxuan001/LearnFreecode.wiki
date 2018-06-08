@@ -73,7 +73,7 @@
 
 ## 任务：制作Starbuzz网站
 
-### 制作文本版本[↑](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1%3A%E7%90%86%E8%A7%A3HTML#chapter1%E7%90%86%E8%A7%A3html)
+### 制作文本版本
 1. 将文字输入到notepad中，【编码】选择【以utf-8格式编码】，保存为`index.html`。
 ```
 Starbuzz Coffee Beverages
