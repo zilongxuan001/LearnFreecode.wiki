@@ -1,6 +1,4 @@
 # chapter1:理解HTML
-[回主目录](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
-
 
 ## 清单
 
@@ -69,7 +67,8 @@
 #### 属性写法举例
 ![image](https://user-images.githubusercontent.com/19257507/41145157-c61724a4-6b31-11e8-815d-ba72e98ddf2f.png)
 
-![image](https://user-images.githubusercontent.com/19257507/41145157-c61724a4-6b31-11e8-815d-ba72e98ddf2f.png)
+![image](https://user-images.githubusercontent.com/19257507/41146551-4d3ffe48-6b36-11e8-8e25-dc85ae925f2c.png)
+
 
 
 ### `<html>`元素
