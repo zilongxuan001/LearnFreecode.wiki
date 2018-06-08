@@ -1,23 +1,32 @@
-流
+[流](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E6%B5%81)
 
-float
+[float](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#float)
 
-CSS布局工具箱
+[CSS布局工具箱](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#css%E5%B8%83%E5%B1%80%E5%B7%A5%E5%85%B7%E7%AE%B1)
 
-- 流体布局
-- 冻结布局
-- 凝胶布局
-- 绝对布局
-- CSS表格布局
+- [流体布局](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E6%B5%81%E4%BD%93%E5%B8%83%E5%B1%80the-liquid-layout)
+- [冻结布局](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E5%86%BB%E7%BB%93%E5%B8%83%E5%B1%80frozen-layouts)
+- [凝胶布局](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E5%87%9D%E8%83%B6%E5%B8%83%E5%B1%80the-jello-layout)
+- [绝对布局](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E7%BB%9D%E5%AF%B9%E5%AE%9A%E4%BD%8D%E7%9A%84%E5%87%A0%E4%B8%AA%E9%97%AE%E9%A2%98)
+- [CSS表格布局](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#css%E8%A1%A8%E6%A0%BC%E5%B8%83%E5%B1%80the-table-display-layout)
 
-定位
+[定位](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E5%AE%9A%E4%BD%8D)
 
-- 静态定位
-- 绝对定位
-- 固定定位
-- 相对定位
+- [静态定位](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E9%9D%99%E6%80%81%E5%AE%9A%E4%BD%8Dstatic)
 
-如何编写HMTL顺序和CSS顺序
+- [绝对定位](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E7%BB%9D%E5%AF%B9%E5%AE%9A%E4%BD%8Dabsolute)
+
+- [固定定位](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E5%9B%BA%E5%AE%9A%E5%AE%9A%E4%BD%8Dfixed)
+
+- [相对定位](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E7%9B%B8%E5%AF%B9%E5%AE%9A%E4%BD%8Drelative)
+
+
+[如何编写HMTL顺序和CSS顺序](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D#%E5%A6%82%E4%BD%95%E7%BC%96%E5%86%99hmtl%E9%A1%BA%E5%BA%8F%E5%92%8Ccss%E9%A1%BA%E5%BA%8F)
+
+
+
+
+
 
 
 
@@ -354,7 +363,7 @@ clear: left;
 
 固定元素在页面上的位置，不随浏览器窗口的变化而变化。
 
- #### 原理
+#### 原理
 
 > 一个元素绝对定位时，浏览器就会将其从流中删除，然后将其放在指定的位置上（比如根据top和right，或者bottom和left指定位置）。
 
@@ -363,12 +372,12 @@ clear: left;
 > 由于侧栏在流之外，其他元素不知道该元素存在，内联元素也不会围绕绝对定位元素周围。
 
 
- #### 适用
+#### 适用
 > 一部分大小固定，另一部分可以扩展和收缩
 
 > 需要精确地指定某个元素的位置。
 
- #### 优点
+#### 优点
 > 保证内容顺序
 
 #### 缺点
@@ -534,6 +543,7 @@ width: 20%;
 指定元素位置的方法有哪些？
 
 ### 四种定位方式
+
 #### 静态定位（static）
 
 > 不指定定位方式，则默认为静态定位，HTML文档内容正常流入页面。
@@ -595,7 +605,7 @@ width: 20%;
 ```
 
 #### 相对定位（relative）
->相对定位首先正常流入页面，然后按照指定的量偏移，从而留出它们原先所在的空间。
+> 相对定位首先正常流入页面，然后按照指定的量偏移，从而留出它们原先所在的空间。
 
 > 相对定位，相对于其外围包含元素来定位，元素仍在正常的页面流中，按照你指定的量来偏移元素。
 
