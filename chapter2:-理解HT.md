@@ -23,9 +23,13 @@
 
 > `<a>`元素的内容会成为Web页面中可单击的文本。
 
+### `href`
+
 > `href`属性告诉浏览器链接的目标文件。
 
-* 来源：《Head First HTML 与 CSS》(中文第二版)P49
+> href的含义是“超文本引用”（hypertextreference）,是互联网或计算机一个资源的别称，通常这个资源就是Web页面，也可以指向pdf等各种各样的资源。
+
+* 来源：《Head First HTML 与 CSS》(中文第二版)P49， 53
 
 
 
