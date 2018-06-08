@@ -1,5 +1,20 @@
 # chapter2: 深入了解HTML的HT
-[回主目录](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
+
+知识清单
+
+[概念](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter2:-%E7%90%86%E8%A7%A3HT#%E6%A6%82%E5%BF%B5)
+
+
+
+[任务：制作lounge页面](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter2:-%E7%90%86%E8%A7%A3HT#%E4%BB%BB%E5%8A%A1%E5%88%B6%E4%BD%9Clounge%E9%A1%B5%E9%9D%A2)
+
+[正确的建立网站步骤](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter2:-%E7%90%86%E8%A7%A3HT#%E6%AD%A3%E7%A1%AE%E7%9A%84%E5%BB%BA%E7%AB%8B%E7%BD%91%E7%AB%99%E6%AD%A5%E9%AA%A4)
+
+* [1.规划文档结构](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter2:-%E7%90%86%E8%A7%A3HT#1%E8%A7%84%E5%88%92%E6%96%87%E6%A1%A3%E7%BB%93%E6%9E%84)
+
+* [2.设计页面内容](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter2:-%E7%90%86%E8%A7%A3HT#2%E8%AE%BE%E8%AE%A1%E9%A1%B5%E9%9D%A2%E5%86%85%E5%AE%B9)
+
+
 
 ## 概念
 
