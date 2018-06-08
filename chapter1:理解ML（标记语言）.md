@@ -4,7 +4,7 @@
 
 ## 清单
 
-概念
+### 概念
 * Web服务器
 
 * HTML
@@ -22,7 +22,7 @@
 * '<style>'元素
 
 
-任务：制作Starbuzz网站
+### 任务：制作Starbuzz网站
 
 - [制作文本版本](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E5%88%B6%E4%BD%9C%E6%96%87%E6%9C%AC%E7%89%88%E6%9C%AC)
 - [加上HTML标记](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E5%8A%A0%E4%B8%8Ahtml%E6%A0%87%E8%AE%B0)
