@@ -16,6 +16,9 @@
 
 [chapter9: 盒模型](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter9:-%E7%9B%92%E6%A8%A1%E5%9E%8B)
 
+[chapter10: div和span]()
+
+[chapter11: 布局和定位]()
 
 ### Head First的工作思路
 #### 1.分析网页
