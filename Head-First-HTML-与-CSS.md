@@ -1,4 +1,4 @@
-[chapter1:理解ML(标记语言)](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML)
+[chapter1:理解ML(标记语言)](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3ML%EF%BC%88%E6%A0%87%E8%AE%B0%E8%AF%AD%E8%A8%80%EF%BC%89)
 
 [chapter2: 理解HT(超文本)](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter2:-%E6%B7%B1%E5%85%A5%E4%BA%86%E8%A7%A3HTML%E7%9A%84HT)
 
