@@ -1,7 +1,11 @@
 # chapter2: 深入了解HTML的HT
 [回主目录](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
 
-##  制作lounge页面
+## 概念
+
+
+
+##  任务：制作lounge页面
 
 - 创建链接
 
@@ -11,31 +15,30 @@
 
 - 链接的路径
 
-创建三个页面：lounge.html，directions.html，elixir.html。其中lounge.html为主页，放在lunge文件夹下，directions.html放在about文件夹下，elixir.html放在beverages文件夹下，图片放入images文件夹下。
+创建三个页面：lounge.html，directions.html，elixir.html。
+
+其中lounge.html为主页，放在lunge文件夹下，directions.html放在about文件夹下，elixir.html放在beverages文件夹下，图片放入images文件夹下。
+
 文档结构如下
+
 ![image](https://user-images.githubusercontent.com/19257507/40091332-95b772e6-58e9-11e8-971c-e4481f79b63f.png)
 
 ![image](https://user-images.githubusercontent.com/19257507/40091346-a8b1cad6-58e9-11e8-8e69-188de9b720ca.png)
 ![image](https://user-images.githubusercontent.com/19257507/40091354-aed946aa-58e9-11e8-9aac-f54b425da6b4.png)
 ![image](https://user-images.githubusercontent.com/19257507/40091359-b537901a-58e9-11e8-93fb-36da6bed39e9.png)
 
-### 制作步骤
-1.首先制作网页
-2.加上链接
-3.网页和图片放入文件夹
-4.修改链接
 
-### 正确的建立网站步骤
-1.规划文档结构
+## 正确的建立网站步骤
+### 1.规划文档结构
 
 - 页面的名称和功能
 - 文件夹的名称和功能
 - 哪些页面放入什么文件夹中
 - 页面如何连接
 
-2.设计页面内容
+### 2.设计页面内容
 
-### lounge.html
+#### lounge.html
 代码
 ```
 <html>
@@ -66,7 +69,7 @@
 浏览显示
 ![image](https://user-images.githubusercontent.com/19257507/40091487-a0f3e210-58ea-11e8-8a6a-9d7b51cb0936.png)
 
-### directions.html
+####  directions.html
 代码
 ```
 <html>
@@ -88,7 +91,7 @@
 浏览器显示
 ![image](https://user-images.githubusercontent.com/19257507/40091511-cb0a6970-58ea-11e8-8016-14891e36900a.png)
 
-### elixir.html
+#### elixir.html
 代码
 ```
 <html>
