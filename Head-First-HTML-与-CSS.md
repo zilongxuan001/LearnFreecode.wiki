@@ -23,14 +23,23 @@
 ### 书籍介绍
 [Head First HTML与CSS（第2版）](https://book.douban.com/subject/25752357/)
 > 作者: Elisabeth Robson / Eric Freeman 
+
 > 出版社: 中国电力出版社
+
 > 原作名: Head First HTML and CSS
+
 > 译者: 徐阳 / 丁小峰 
+
 > 出版年: 2013-9
+
 > 页数: 762
+
 > 定价: 98.00元
+
 > 装帧: 平装
+
 > 丛书: O'Reilly深入浅出系列
+
 > ISBN: 9787512344778
 
 
