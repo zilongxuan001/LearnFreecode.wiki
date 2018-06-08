@@ -16,7 +16,7 @@
 
 [chapter9: 盒模型](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter9:-%E7%9B%92%E6%A8%A1%E5%9E%8B)
 
-[chapter10: div和span](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter10:-div%E5%92%8Cspan#%E5%B1%82%E5%8F%A0)
+[chapter10: div和span](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter10:-div和span)
 
 [chapter11: 布局和定位]()
 
