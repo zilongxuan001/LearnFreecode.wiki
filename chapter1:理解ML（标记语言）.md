@@ -2,10 +2,11 @@
 [回主目录](https://github.com/zilongxuan001/LearnFreecode/wiki/Head-First-HTML-%E4%B8%8E-CSS)
 
 
+主要内容：
+
+概念
 
 任务：制作Starbuzz网站
-
-主要内容：
 
 - [制作文本版本](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E5%88%B6%E4%BD%9C%E6%96%87%E6%9C%AC%E7%89%88%E6%9C%AC)
 - [加上HTML标记](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E5%8A%A0%E4%B8%8Ahtml%E6%A0%87%E8%AE%B0)
@@ -14,7 +15,19 @@
 - [添加CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E6%B7%BB%E5%8A%A0css)
 - [更新mission页面](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1:%E7%90%86%E8%A7%A3HTML#%E6%9B%B4%E6%96%B0mission%E9%A1%B5%E9%9D%A2)
 
+## 概念
 
+> 元素=开始标记+内容+结束标记
+
+> 属性：属性提供一个元素的附件信息。比如`<style>`元素的`type`可以指定是什么类型的样式（比如`text/CSS`）
+可以写成
+```
+<style type="text/css">
+```
+
+
+
+## 任务：制作Starbuzz网站
 
 ### 制作文本版本[↑](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter1%3A%E7%90%86%E8%A7%A3HTML#chapter1%E7%90%86%E8%A7%A3html)
 1. 将文字输入到notepad中，【编码】选择【以utf-8格式编码】，保存为`index.html`。
