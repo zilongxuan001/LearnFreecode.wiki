@@ -19,7 +19,7 @@
 
 * `<body>`元素
 
-* '<style>'元素
+* `<style>`元素
 
 
 ### 任务：制作Starbuzz网站
