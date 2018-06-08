@@ -69,6 +69,11 @@
 
 ![image](https://user-images.githubusercontent.com/19257507/41146551-4d3ffe48-6b36-11e8-8e25-dc85ae925f2c.png)
 
+#### 如何知道元素有哪些属性
+
+> 一个给定元素只能使用某些特定的属性。
+
+参考书《HTML & XHTML: The Definitive Guide》(O' Relly)
 
 
 ### `<html>`元素
@@ -85,7 +90,7 @@
 > 用于放入CSS规则
 
 
-* 来源：《Head First HTML 与 CSS》(中文第二版)P36，51
+* 来源：《Head First HTML 与 CSS》(中文第二版)P36，51,52
 
 ## 任务：制作Starbuzz网站
 
