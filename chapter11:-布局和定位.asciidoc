@@ -501,15 +501,15 @@ border-space的外边距不会和外边距重合折叠的。
 
 #### 多行表格和多列表格
 
-多行表格，在table下再加一个table。
+多行表格，在table-row下再加一个table-row。
 
-多列表格，在一个table里加块元素。
+多列表格，在一个table-row里加块元素。
 
 #### CSS表格对齐方式
 
 > 表格对齐，即`vertical-align`，对齐方式
 
-> （1）top   顶端赌气
+> （1）top   顶端对齐
 
 > （2）middle 中间对齐，浏览器中默认对齐方式
 
