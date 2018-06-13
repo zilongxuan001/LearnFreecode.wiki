@@ -28,7 +28,7 @@
 
 > `<a>`元素的内容会成为Web页面中可单击的文本。
 
-['<a>'的装饰](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter8:-%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F#%E6%96%87%E6%9C%AC%E8%A3%85%E9%A5%B0)
+[`<a>`的装饰](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter8:-%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F#%E6%96%87%E6%9C%AC%E8%A3%85%E9%A5%B0)
 
 * 来源：《Head First HTML 与 CSS》(中文第二版)P49 
 
