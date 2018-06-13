@@ -113,7 +113,7 @@ CSS样式参考书《CSS Pocket Reference》(O' Relly)
 
 - 添加样式链接，使用什么元素？格式是什么？都有哪些属性？放在哪里？
 
-批量使用样式的步骤：
+### 批量使用样式的步骤：
 
 1. 建立`.css`文件，编写css语句。注意不要写`<style></style>`。
 
@@ -121,9 +121,13 @@ CSS样式参考书《CSS Pocket Reference》(O' Relly)
 
 3.测试。运行HTML文档，查看效果。
 
-CSS文件又称样式表，英文stylesheets。
+### CSS文件
 
-添加样式链接，使用`<link>`元素，放在`<head></head>`里。格式如下
+又称样式表，英文stylesheets。
+
+### 添加样式链接
+ 
+使用`<link>`元素，放在`<head></head>`里。格式如下
 ```
 <link type="text/css"  rel= "stylesheet"  href=" ">
 ```
