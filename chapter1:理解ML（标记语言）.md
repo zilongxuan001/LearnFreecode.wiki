@@ -40,11 +40,17 @@
 ### Web服务器
 > 存储并提供由HTML和CSS创建的网页，浏览器获取页面，并根据HTML和CSS显示网页内容。
 
+
+***
+
+
 ### HTML
 > 超文本标记语言（HyperText Markup Language）的缩写，用来建立网页的结构。
 
+***
 ### CSS
 >  层叠样式表（Cascading Style Sheets）的缩写，用来控制HTML的表现。
+***
 
 ### 元素
 > 通过HTML，我们利用标记来表示内容提供结构。我们把匹配标记以及标记包围的内容，成为元素。
@@ -52,7 +58,7 @@
 ```
 <p> Chiina </p>
 ```
-
+***
 ### 属性
 > 属性提供一个元素的附件信息。比如`<style>`元素的`type`可以指定是什么类型的样式（比如`text/CSS`）
 可以写成
@@ -77,22 +83,28 @@
 
 参考书《HTML & XHTML: The Definitive Guide》(O' Relly)
 
+***
 
 ### `<html>`元素
 > 所有页面都要有一个`<html>`元素，内含一个`<head>`元素和`<body>`元素。
 
+***
 
 ### `<head>`元素
 > 放置网页的信息，比如`<title>`,`<style>`，`<meta>`,`<link>`等元素。
+***
 
 ### `<body>`元素
 > 放的是你在浏览器里看到的东西。
+***
 
 ###  '<style>'元素
 > 用于放入CSS规则
 
 
 * 来源：《Head First HTML 与 CSS》(中文第二版)P36，51,52
+
+***
 
 ## 任务：制作Starbuzz网站
 
