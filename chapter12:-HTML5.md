@@ -1,7 +1,19 @@
 ## 知识清单
 
+* [HTML5新标记](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#html5%E6%96%B0%E6%A0%87%E8%AE%B0)
+* [新标记的意义](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#%E6%96%B0%E6%A0%87%E8%AE%B0%E7%9A%84%E6%84%8F%E4%B9%89)
+* [如何查找浏览器是否支持HTML5新元素](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#%E5%A6%82%E4%BD%95%E6%9F%A5%E6%89%BE%E6%B5%8F%E8%A7%88%E5%99%A8%E6%98%AF%E5%90%A6%E6%94%AF%E6%8C%81html5%E6%96%B0%E5%85%83%E7%B4%A0)
+* [如何建网页](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#%E5%A6%82%E4%BD%95%E5%BB%BA%E7%BD%91%E9%A1%B5)
+* [div、 article和section的区别](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#div-article%E5%92%8Csection%E7%9A%84%E5%8C%BA%E5%88%AB)
+* [time元素](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#time%E5%85%83%E7%B4%A0)
+* [`<header>`和`<footer>](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#header%E5%92%8Cfooter)`
+* [导航](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#%E5%AF%BC%E8%88%AA)
+* [Web视频](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#web%E8%A7%86%E9%A2%91)
 
 
+
+***
+***
 
 ## HTML5新标记
 都有哪些HTML5新标记？都有哪些功能？
