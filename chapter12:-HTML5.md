@@ -6,7 +6,7 @@
 * [如何建网页](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#%E5%A6%82%E4%BD%95%E5%BB%BA%E7%BD%91%E9%A1%B5)
 * [div、 article和section的区别](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#div-article%E5%92%8Csection%E7%9A%84%E5%8C%BA%E5%88%AB)
 * [time元素](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#time%E5%85%83%E7%B4%A0)
-* [`<header>`和`<footer>](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#header%E5%92%8Cfooter)`
+* [`<header>`和`<footer>`](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#header%E5%92%8Cfooter)`
 * [导航](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#%E5%AF%BC%E8%88%AA)
 * [Web视频](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5#web%E8%A7%86%E9%A2%91)
 
@@ -144,6 +144,8 @@
 
 > 定义类似照片、图表甚至代码清单等独立的内容。
 
+***
+***
 ### 新标记的意义
 
 新标记可增加语义意义，让编程人员和程序更容易识别代码的意义。
@@ -161,7 +163,8 @@
 
 
 
-
+***
+***
 ## 如何查找浏览器是否支持HTML5新元素
 
 > IE8及更早版本、Safari 3及更早版本等较老的浏览器不支持这些新元素。
@@ -177,7 +180,8 @@ https://caniuse.com/#search=new%20elements
 
 
 
-
+***
+***
 ## 如何建网页
 （1）画显示页面草图。画出浏览器要显示什么样的页面。
 （2）画HTML文档草图。画出框架图，标出需要哪些元素。
@@ -190,7 +194,8 @@ https://caniuse.com/#search=new%20elements
 
 
 
-
+***
+***
 ##  div、 article和section的区别
 
 通用程度比较 `<div>` > `<section>` > `<article>`
@@ -224,7 +229,8 @@ https://caniuse.com/#search=new%20elements
 
 
 
-
+***
+***
 ## time元素
 time元素的属性？值的几种表示方法？
 
@@ -244,7 +250,8 @@ date 表示日期
 
 
 
-
+***
+***
 ## `<header>`和`<footer>`
 除了 主页眉，`<header>` 、`<footer>`还可以放在哪里？
 
@@ -262,7 +269,8 @@ date 表示日期
 
 
 
-
+***
+***
 
 ## 导航
 如何用无序列表做导航栏？
@@ -311,7 +319,8 @@ display: inline;
 
 
 
-
+***
+***
 
 ## Web视频
 
