@@ -20,7 +20,7 @@
 
 [chapter11: 布局和定位](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D)
 
-[chapter12: HTML5]()
+[chapter12: HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5)
 
 [chapter13: 表格和列表]()
 
