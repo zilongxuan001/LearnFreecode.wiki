@@ -24,6 +24,8 @@
 
 - [chapter12: HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5)
 
+- [chapter13: 表格和列表](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter13:-%E8%A1%A8%E6%A0%BC%E4%B8%8E%E5%88%97%E8%A1%A8#%E8%A1%A8%E6%A0%BC%E9%A2%9C%E8%89%B2)
+
 ## FreeCodeCamp
 - 
   [HTML5 and CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-HTML&CSS)
