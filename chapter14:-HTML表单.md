@@ -1,3 +1,60 @@
+### 知识清单
+
+* [表单](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E8%A1%A8%E5%8D%95)
+
+* [术语：控件](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E6%9C%AF%E8%AF%AD%E6%8E%A7%E4%BB%B6)
+
+* [form元素组成？](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#form%E5%85%83%E7%B4%A0%E7%BB%84%E6%88%90)
+
+* [input元素](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#input%E5%85%83%E7%B4%A0)
+
+* [数字输入](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E6%95%B0%E5%AD%97%E8%BE%93%E5%85%A5)
+
+* [范围输入](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E8%8C%83%E5%9B%B4%E8%BE%93%E5%85%A5)
+
+* [颜色输入](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E9%A2%9C%E8%89%B2%E8%BE%93%E5%85%A5)
+
+* [日期输入](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E6%97%A5%E6%9C%9F%E8%BE%93%E5%85%A5)
+
+* [email输入](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#email%E8%BE%93%E5%85%A5)
+
+* [url输入](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#url%E8%BE%93%E5%85%A5)
+
+* [tel输入](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#tel%E8%BE%93%E5%85%A5)
+
+* [tel、email、url和text输入类型的元素的区别](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#telemailurl%E5%92%8Ctext%E8%BE%93%E5%85%A5%E7%B1%BB%E5%9E%8B%E7%9A%84%E5%85%83%E7%B4%A0%E7%9A%84%E5%8C%BA%E5%88%AB)
+
+* [文件输入](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E6%96%87%E4%BB%B6%E8%BE%93%E5%85%A5)
+
+* [textarea元素](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#textarea%E5%85%83%E7%B4%A0)
+
+* [select元素](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#select%E5%85%83%E7%B4%A0)
+
+* [option元素](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#option%E5%85%83%E7%B4%A0)
+
+* [多选菜单元素](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E5%A4%9A%E9%80%89%E8%8F%9C%E5%8D%95%E5%85%83%E7%B4%A0)
+
+* [name](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#name)
+
+* [提交按钮](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E6%8F%90%E4%BA%A4%E6%8C%89%E9%92%AE)
+
+* [单选按钮](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E5%8D%95%E9%80%89%E6%8C%89%E9%92%AE-1)
+
+* [复选框](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#%E5%A4%8D%E9%80%89%E6%A1%86)
+
+* [`<label>`](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#label)
+
+* [`<fieldset>`和`<legend>`](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#fieldset%E5%92%8Clegend)
+
+* [`<passwords>`](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#passwords)
+
+* [placeholder](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#placeholder)
+
+* [required](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#required)
+
+* [POST](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#post)
+
+* [GET](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95#get)
 
 
 
