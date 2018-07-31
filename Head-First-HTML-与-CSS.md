@@ -10,8 +10,6 @@
 
 * [字体和颜色样式](https://github.com/zilongxuan001/LearnFreecode/wiki/%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F) 
 
-* [CSS入门](https://github.com/zilongxuan001/LearnFreecode/wiki/CSS%E5%85%A5%E9%97%A8)
-
 ### 建立页面
 
 * [Web页面建设](https://github.com/zilongxuan001/LearnFreecode/wiki/Web%E9%A1%B5%E9%9D%A2%E5%BB%BA%E8%AE%BE)
@@ -34,9 +32,14 @@
 
 * [表单](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%A1%A8%E5%8D%95)
 
+### 规范和CSS入门
 
 * [HTML标准](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E6%A0%87%E5%87%86)
+
 * [HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5)
+
+* [CSS入门](https://github.com/zilongxuan001/LearnFreecode/wiki/CSS%E5%85%A5%E9%97%A8)
+
 ### 书籍介绍
 [Head First HTML与CSS（第2版）](https://book.douban.com/subject/25752357/)
 > 作者: Elisabeth Robson / Eric Freeman 
