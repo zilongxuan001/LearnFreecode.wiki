@@ -6,7 +6,7 @@
 
 [把网站发布到网上](https://github.com/zilongxuan001/LearnFreecode/wiki/%E6%8A%8A%E7%BD%91%E7%AB%99%E5%8F%91%E5%B8%83%E5%88%B0%E7%BD%91%E4%B8%8A)
 
-[chapter5 :图像元素及其属性](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter5-:%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7)
+[图像元素及其属性](https://github.com/zilongxuan001/LearnFreecode/wiki/%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7)
 
 [chapter6: HTML标准](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter6:-HTML%E6%A0%87%E5%87%86)
 
