@@ -12,19 +12,19 @@
 
 [CSS入门](https://github.com/zilongxuan001/LearnFreecode/wiki/CSS%E5%85%A5%E9%97%A8)
 
-[chapter8: 字体和颜色样式](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter8:-%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F) 
+[字体和颜色样式](https://github.com/zilongxuan001/LearnFreecode/wiki/%E5%AD%97%E4%BD%93%E5%92%8C%E9%A2%9C%E8%89%B2%E6%A0%B7%E5%BC%8F) 
 
-[chapter9: 盒模型](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter9:-%E7%9B%92%E6%A8%A1%E5%9E%8B)
+[盒模型](https://github.com/zilongxuan001/LearnFreecode/wiki/%E7%9B%92%E6%A8%A1%E5%9E%8B)
 
-[chapter10: div和span](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter10:-div和span)
+[div和span](https://github.com/zilongxuan001/LearnFreecode/wiki/div%E5%92%8Cspan)
 
-[chapter11: 布局和定位](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter11:-%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D)
+[布局和定位](https://github.com/zilongxuan001/LearnFreecode/wiki/%E5%B8%83%E5%B1%80%E5%92%8C%E5%AE%9A%E4%BD%8D)
 
-[chapter12: HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter12:-HTML5)
+[HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML5)
 
-[chapter13: 表格和列表](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter13:-%E8%A1%A8%E6%A0%BC%E4%B8%8E%E5%88%97%E8%A1%A8#%E8%A1%A8%E6%A0%BC%E9%A2%9C%E8%89%B2)
+[表格和列表](https://github.com/zilongxuan001/LearnFreecode/wiki/%E8%A1%A8%E6%A0%BC%E4%B8%8E%E5%88%97%E8%A1%A8)
 
-[chapter14: 表单](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter14:-HTML%E8%A1%A8%E5%8D%95)
+[表单](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E8%A1%A8%E5%8D%95)
 
 ### 书籍介绍
 [Head First HTML与CSS（第2版）](https://book.douban.com/subject/25752357/)
