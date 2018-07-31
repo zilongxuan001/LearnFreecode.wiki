@@ -1,4 +1,4 @@
-# chapter2: 深入了解HTML的HT
+深入了解HTML的HT
 
 ## 知识清单
 
