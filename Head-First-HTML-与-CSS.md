@@ -40,7 +40,7 @@
 
 * [CSS入门](https://github.com/zilongxuan001/LearnFreecode/wiki/CSS%E5%85%A5%E9%97%A8)
 
-### 书籍介绍
+## 书籍介绍
 [Head First HTML与CSS（第2版）](https://book.douban.com/subject/25752357/)
 > 作者: Elisabeth Robson / Eric Freeman 
 
@@ -64,9 +64,9 @@
 
 > 豆瓣评分：9.3
 
-### 阅读时间
+## 阅读时间
 
-20180517-
+20180517-201807
 
 
 ### Head First的工作思路
