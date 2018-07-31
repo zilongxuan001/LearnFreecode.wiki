@@ -8,7 +8,7 @@
 
 [图像元素及其属性](https://github.com/zilongxuan001/LearnFreecode/wiki/%E5%9B%BE%E5%83%8F%E5%85%83%E7%B4%A0%E5%8F%8A%E5%85%B6%E5%B1%9E%E6%80%A7)
 
-[chapter6: HTML标准](https://github.com/zilongxuan001/LearnFreecode/wiki/chapter6:-HTML%E6%A0%87%E5%87%86)
+[HTML标准](https://github.com/zilongxuan001/LearnFreecode/wiki/HTML%E6%A0%87%E5%87%86)
 
 [CSS入门](https://github.com/zilongxuan001/LearnFreecode/wiki/CSS%E5%85%A5%E9%97%A8)
 
