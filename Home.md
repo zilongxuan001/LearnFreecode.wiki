@@ -19,7 +19,7 @@ Media, Inc 授权中国电力出版社出版，2013年9月。
 ## FreeCodeCamp
 
 ### Responsive Web Design Certification
-- [Basic HTML and HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-HTML&CSS)
+- [Basic HTML and HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-HTML-and-HTML5)
 - [Basic CSS]
 - [Applied Visual Design]
 - [Applied Accessibillity]
