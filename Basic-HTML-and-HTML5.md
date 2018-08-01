@@ -17,10 +17,18 @@ opening tag和closing tag的区别是closing tag多了一个slash，就是 /。
 # Heading with the h2 Elements
 元素会告诉浏览器你网站的结构。`h1`元素常用于主标题，`h2`常用于次标题。`h3`、`h4`、`h5`、`h6`元素标明不同的新部分。
 
+***
+
 # Inform with the Paragraph Element
 p元素指网站中的正常大小的段落文本。P是“paragraph”的缩写。
 p的写法是
 `<p>文本</p>`
+***
+
+#  Fill in the Blank with Placeholder Text
+通常使用`lorem ipsum text`作为文字占位符，lorem ipsum，译为“乱数假文”。
+
+
 
 #  Uncomment HTML
 
@@ -34,19 +42,45 @@ p的写法是
 代码
 -->
 ```
+***
+
 
 # Comment out HTML
 如果你要开始一个注释，开头用`<!--`
 
 如果你要结束一个注释，结尾用`-->`
 
-
-#  Fill in the Blank with Placeholder Text
-通常使用`lorem ipsum text`作为文字占位符，lorem ipsum，译为“乱数假文”。
+***
 
 
 #  Delete HTML Elements
 删除不必要的元素，这里删除了h1标题。
+
+***
+
+# Introduction to HTML5 Elements
+
+HTML5 有很多很多新元素，用于划分网页结构，比如`<main></main>`,`<article><article>`,`<section></section>`
+
+***
+
+#  Add Images to your Website
+
+
+
+添加图片，使用`<img>` ，样式如下
+
+```
+<img src="https://www.your-image-source.com/your-image.jpg" alt="Author standing on a beach with two thumbs up. ">
+```
+`<img>`  说明是图片元素，‘<img>‘ 是自封闭标签。
+
+‘src="图片地址" ’   表明图片的源位置。
+
+'alt="图片说明"'   说明图片的内容是什么，当图片无法显示时，会显示alt的内容。
+
+
+***
 
 
 # Change the Color of Text
@@ -211,20 +245,7 @@ p {
 
 
 
-#  Add Images to your Website
 
-
-
-添加图片，使用`<img>` ，样式如下
-
-```
-<img src="https://www.your-image-source.com/your-image.jpg" alt="Author standing on a beach with two thumbs up. ">
-```
-`<img>`  说明是图片元素，‘<img>‘ 是自封闭标签。
-
-‘src="图片地址" ’   表明图片的源位置。
-
-'alt="图片说明"'   说明图片的内容是什么，当图片无法显示时，会显示alt的内容。
 
 #  Size your Images
 
