@@ -10,8 +10,8 @@ Cactlog
 * Responsive Web Design Projects
 
 ***
-## Introduction to Basic HTML and HTML5
-分为
+## Basic HTML and HTML5
+
 * 标题、问题和注释
 * 链接
 * 表单
