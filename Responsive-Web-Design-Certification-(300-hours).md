@@ -21,7 +21,7 @@ Cactlog
 ###  标题、问题和注释
 * [Say Hello to HTML Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/Say-Hello-to-HTML-Elements)
 * [Headline with the h2 Element](https://github.com/zilongxuan001/LearnFreecode/wiki/Heading-with-the-h2-Elements)
-* Inform with the Paragraph Element
+* [Inform with the Paragraph Element](https://github.com/zilongxuan001/LearnFreecode/wiki/Inform-with-the-Paragraph-Element)
 * Fill in the Blank with Placeholder Text
 * Uncomment HTML
 * Comment out HTML
