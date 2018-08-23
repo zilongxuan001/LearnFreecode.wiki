@@ -1,6 +1,6 @@
 
 Cactlog
-* [Basic HTML and HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/Introduction-to-Basic-HTML-and-HTML5)
+* Basic HTML and HTML5
 * Basic CSS
 * Applied Visual Design
 * Applied Accessibility
