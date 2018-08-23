@@ -16,6 +16,20 @@ E-Mail:zilongxuan001@163.com
 《Head First HTML与CSS》，Elisabeth Robson & Eric Freeman 著，徐阳 丁晓峰等译，第二版 O‘REILLY
 Media, Inc 授权中国电力出版社出版，2013年9月。
 
+## FreeCodeCamp新版
+
+FreeCodeCamp在2018年改版，新版分为如下部分
+
+* Responsive Web Design Certification (300 hours)
+* Javascript Algorithms And Data Structures Certification (300 hours)
+* Front End Libraries Certification (300 hours)
+* Data Visualization Certification (300 hours)
+* Apis And Microservices Certification (300 hours)
+* Information Security And Quality Assurance Certification (300 hours)
+* Coding Interview Prep (Thousands of hours of challenges)
+
+
+
 ## FreeCodeCamp
 
 ### Responsive Web Design Certification
