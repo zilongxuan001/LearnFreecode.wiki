@@ -30,7 +30,9 @@ FreeCodeCamp在2018年改版，新版分为如下部分
 
 
 
-## FreeCodeCamp
+## FreeCodeCamp旧版
+
+国内中文版仍为旧版
 
 ### Responsive Web Design Certification
 - [Basic HTML and HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-HTML-and-HTML5)
