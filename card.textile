@@ -1,0 +1,28 @@
+<!-- import the necessary files -->  
+<script src="http://code.jquery.com/jquery-1.9.1.js"></script>  
+<script src="http://code.jquery.com/ui/1.10.3/jquery-ui.js"></script>  
+ 
+<body>
+    <div class="card">  
+      <header class="cardTitle">
+       <h3>总述：永吉县开展工作</h3>
+      </header>
+      <article class="cardExcept">
+        <p>近日，永吉县在吉林地区率先开展生猪“拱e拱”可追溯体系建设工作。</p>
+          
+          <p>此举旨在全面落实党的十九大关于食品安全工作重要部署和省市政府关于加强食品质量安全监管的工作要求，保障畜产品从生产环节到消费环节的全链条安全可追溯。</p>  
+      </article> 
+   </div>
+  <div class="card">  
+      <header class="cardTitle">
+       <h3>事件发生顺序</h3>
+      </header>
+      <article class="cardExcept">
+        <p>从6月初开始，永吉县畜牧局联合吉林大学信息化与信息管理研究中心在永吉县某生猪屠宰场开展了“拱e拱”可追溯体系建设工作，通过利用微信、APP、PC三类平台的技术融和及信息互享互通，使养殖场、经纪人、屠宰场、摊床之间全部处于有效监管和二维码可追溯系统中。</p>
+          </p>消费者通过扫描二维码可以查询生猪从养殖、运输、屠宰到贩卖的全流程信息，实现畜产品从饲养到餐桌全过程可追溯，确保畜产品的质量得到全方位跟踪和有效监管。</p>  
+      </article> 
+   </div>  
+</body>
+
+
+  
