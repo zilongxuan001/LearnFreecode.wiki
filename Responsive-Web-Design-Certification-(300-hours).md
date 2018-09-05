@@ -22,10 +22,10 @@ Cactlog
 * [Say Hello to HTML Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/Say-Hello-to-HTML-Elements)
 * [Headline with the h2 Element](https://github.com/zilongxuan001/LearnFreecode/wiki/Heading-with-the-h2-Elements)
 * [Inform with the Paragraph Element](https://github.com/zilongxuan001/LearnFreecode/wiki/Inform-with-the-Paragraph-Element)
-* Fill in the Blank with Placeholder Text
-* Uncomment HTML
-* Comment out HTML
-* Delete HTML Elements
+* [Fill in the Blank with Placeholder Text](https://github.com/zilongxuan001/LearnFreecode/wiki/Fill-in-the-Blank-with-Placeholder-Text)
+* [Uncomment HTML](https://github.com/zilongxuan001/LearnFreecode/wiki/Uncomment-HTML)
+* [Comment out HTML](https://github.com/zilongxuan001/LearnFreecode/wiki/Comment-out-HTML)
+* [Delete HTML Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/Delete-HTML-Elements)
 * Introduction to HTML5 Elements
 * Add Images to Your Website
 
