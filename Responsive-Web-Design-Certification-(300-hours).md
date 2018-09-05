@@ -26,15 +26,14 @@ Cactlog
 * [Uncomment HTML](https://github.com/zilongxuan001/LearnFreecode/wiki/Uncomment-HTML)
 * [Comment out HTML](https://github.com/zilongxuan001/LearnFreecode/wiki/Comment-out-HTML)
 * [Delete HTML Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/Delete-HTML-Elements)
-* Introduction to HTML5 Elements
-* Add Images to Your Website
+* [Introduction to HTML5 Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/Introduction-to-HTML5-Elements)
+* [Add Images to Your Website](https://github.com/zilongxuan001/LearnFreecode/wiki/Add-Images-to-Your-Website)
 
 ###  链接
-* Link to External Pages with Anchor Elements
-* Link to Internal Sections of a Page with Anchor Elements
-* Nest an Anchor Element within a Paragraph
-* Make Dead Links Using the Hash Symbol
-* Turn an Image into a Link
+* [Link to Internal Sections of a Page with Anchor Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/Link-to-External-Pages-with-Anchor-Elements)
+* [Nest an Anchor Element within a Paragraph](https://github.com/zilongxuan001/LearnFreecode/wiki/Nest-an-Anchor-Element-within-a-Paragraph)
+* [Make Dead Links Using the Hash Symbol](https://github.com/zilongxuan001/LearnFreecode/wiki/Make-Dead-Links-Using-the-Hash-Symbol)
+* [Turn an Image into a Link](https://github.com/zilongxuan001/LearnFreecode/wiki/Turn-an-Image-into-a-Link)
 
 ###  表单
 * Create a Bulleted Unordered List
