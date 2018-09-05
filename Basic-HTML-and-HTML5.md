@@ -35,6 +35,8 @@ p的写法是
 注释就是让你的注释留在代码里，却不影响代码本身。
 
 注释也常用于不删除代码，又让代码不起作用。
+***
+
 
 注释的形式是
 ```
@@ -336,6 +338,7 @@ border-radius: 10px;
 border-radius: 50%;
 ```
 
+***
 #  Link to External Pages with Anchor Elements
 
 
@@ -355,7 +358,7 @@ border-radius: 50%;
 
 ![image](https://user-images.githubusercontent.com/19257507/36580504-82355598-18a3-11e8-997e-fcd9b4ce2ed0.png)
 
-
+***
 #  Nest an Anchor Element within a Paragraph
 
 
@@ -365,7 +368,7 @@ border-radius: 50%;
 ```
 <p>Here's a <a href="https://freecodecamp.org"> link to Free Code Camp</a> for you to follow.</p>
 ```
- 
+*** 
 
 #  Make Dead Links using the Hash Symbol
 
