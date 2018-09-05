@@ -2,17 +2,17 @@
 
 #  Use HTML5 to Require a Field
 
-# 介绍 
+## 介绍 
 你可以要求用户必须填写数据才能提交。
 
 
-# 方法
+## 方法
 在`input`元素里机上`required`
 ```
 <input type="text" required>
 ```
  
-# 代码
+## 代码
 ```
 
 <link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">
@@ -66,7 +66,7 @@
 </form>
 
 ```
-# 结果显示
+## 结果显示
 没有填内容就提交
 ![image](https://user-images.githubusercontent.com/19257507/38965895-e964c080-43b1-11e8-9836-ba6acb68a1ce.png)
 
@@ -74,7 +74,7 @@
 ![image](https://user-images.githubusercontent.com/19257507/38965908-f8ccb2da-43b1-11e8-8ba8-5a0b0825472d.png)
 
 
-# 来源
+## 来源
 
 https://www.freecodecamp.org/challenges/use-html5-to-require-a-field
 
