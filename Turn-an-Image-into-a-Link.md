@@ -4,7 +4,7 @@
 
 
 
-使用`<a></a>`可以将图片作为链接，只需要将`<img>`潜逃到`<a></a>`中即可，HTML中形式如下
+使用`<a></a>`可以将图片作为链接，只需要将`<img>`嵌套到`<a></a>`中即可，HTML中形式如下
 
 ```
 <a href="#"><img src="https://bit.ly/fcc-running-cats" alt="Three kittens running towards the camera. "></a>
