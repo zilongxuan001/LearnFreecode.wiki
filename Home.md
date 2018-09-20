@@ -34,6 +34,10 @@ Media, Inc 授权中国电力出版社出版，2013年9月。
 
 国内中文版仍为旧版
 
+2018年9月15日，微信公众号 freeCodeCamp发表[freeCodeCamp中国001号声明](https://mp.weixin.qq.com/s/0BaCNxgxCEmk1i7nt2ignA),解开了一段撕逼历程。2018年8月9日，苏州猿生态信息科技有限公司的晋剑将原团队全部剔除，重新招人。于是原团队，就发表了上面那个声明，表示要另起茅庐，老网址是https://www.freecodecamp.cn，新网址是，https://learn.freecodecamp.one/。
+
+
+
 ### Responsive Web Design Certification
 - [Basic HTML and HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/FreeCodeCamp:-Basic-HTML-and-HTML5)
 - [Basic CSS]
