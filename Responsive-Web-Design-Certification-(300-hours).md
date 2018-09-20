@@ -59,6 +59,6 @@ Cactlog
 ## Basic CSS
 
 ### 介绍
-* [Introduction to Basic CSS]
+* [Introduction to Basic CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/Introduction-to-Basic-CSS)
 
 ***
