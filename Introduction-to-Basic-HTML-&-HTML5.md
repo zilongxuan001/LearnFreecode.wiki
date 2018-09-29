@@ -24,7 +24,8 @@ HTML的HT是指超文本，来自于早期的网页和它的原始用例。页�
 这部分就是介绍怎么使用HTML元素为你的网页内容提供结构和含义。
 
 ### 来源
-[Introduction to Basic HTML & HTML5](https://learn.freecodecamp.org/responsive-web-design/basic-html-and-html5/)
+
+[Basic HTML and HTML5 | freeCodeCamp](https://learn.freecodecamp.org/responsive-web-design/basic-html-and-html5/)
 
 ### CHANGELOG
 2018-9-29 16:08:27
