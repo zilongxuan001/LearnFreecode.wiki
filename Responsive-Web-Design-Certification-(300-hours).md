@@ -63,6 +63,17 @@ Cactlog
 ***
 ## Basic CSS
 
+* 介绍
+* 文本颜色、CSS选择器、Class选择器
+* 文字大小、字体、字体降级
+* 图片大小 、边框、边角、背景颜色
+* id选择器、内边距、外边距
+* 属性选择器、body样式、继承样式
+* 样式的优先级
+* 颜色设置
+* CSS变量
+
+***
 ### 介绍
 * [Introduction to Basic CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/Introduction-to-Basic-CSS)
 
