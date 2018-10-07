@@ -205,6 +205,10 @@ CSS变量是一种有效的方法，只需要改变一个值，就可以改变CS
 </div>
 ```
 
+原图显示如下
+
+![image](https://user-images.githubusercontent.com/19257507/46580306-d7b7a300-ca54-11e8-9c49-9e3e36b1701b.png)
+
 修改`penguin`的class如下
 ```
   .penguin {
