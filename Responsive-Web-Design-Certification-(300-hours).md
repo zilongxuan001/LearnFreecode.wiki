@@ -2,7 +2,7 @@
 # Cactlog
 * [Basic HTML and HTML5](https://github.com/zilongxuan001/LearnFreecode/wiki/Responsive-Web-Design-Certification-(300-hours)#basic-html-and-html5)
 * [Basic CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/Responsive-Web-Design-Certification-(300-hours)#basic-css)
-* Applied Visual Design
+* [Applied Visual Design](https://github.com/zilongxuan001/LearnFreecode/wiki/Responsive-Web-Design-Certification-(300-hours)#applied-visual-design)
 * Applied Accessibility
 * Responsive Web Design Principles
 * CSS Flexbox
