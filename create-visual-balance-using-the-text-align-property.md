@@ -3,13 +3,13 @@
 
 文本（text）经常含有很大部分网页内容。CSS使用`text-align`,可以有许多方法分布文本。
 
-`text-align:justify;` 导致除了最后一行的其他文本行去满足线框（the line box）左右边，就是分散排列。
+`text-align:justify;` 导致除了最后一行的其他文本行去满足线框（the line box）左右边，就是两端对齐。
 
 `text-align: center;` 文本居中。
 
-`text-align: right;`  文本靠右
+`text-align: right;`  文本右对齐
 
-`text-aglign: left;`   文本靠左（默认）
+`text-aglign: left;`   文本左对齐（默认）
 
 
 
