@@ -7,8 +7,7 @@
 * Responsive Web Design Principles
 * CSS Flexbox
 * CSS Grid
-
-# Responsive Web Design Projects
+* Responsive Web Design Projects
 
 ***
 ## Basic HTML and HTML5
