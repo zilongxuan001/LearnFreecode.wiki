@@ -145,6 +145,86 @@
 - [Change a variable for a specific area](https://github.com/zilongxuan001/LearnFreecode/wiki/change-a-variable-for-a-specific-area)
 - [Use a media query to change a variable](https://github.com/zilongxuan001/LearnFreecode/wiki/use-a-media-query-to-change-a-variable)
 
+
+
+***
+## Applied Visual Design
+
+* 介绍
+* 文字、透明度、阴影
+* 位置
+* 颜色
+* 变换
+* 动画
+
+***
+### 文字、透明度、阴影
+
+- [Create Visual Balance Using the text-align Property](https://github.com/zilongxuan001/LearnFreecode/wiki/create-visual-balance-using-the-text-align-property)
+- [Adjust the Width of an Element Using the width Property](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-width-of-an-element-using-the-width-property)
+- [Adjust the Height of an Element Using the height Property](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-height-of-an-element-using-the-height-property)
+- [Use the strong Tag to Make Text Bold](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-strong-tag-to-make-text-bold)
+- [Use the u Tag to Underline Text](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-u-tag-to-underline-text)
+- [Use the em Tag to Italicize Text](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-em-tag-to-italicize-text)
+- [Use the s Tag to Strikethrough Text](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-s-tag-to-strikethrough-text)
+- [Create a Horizontal Line Using the hr Element](https://github.com/zilongxuan001/LearnFreecode/wiki/create-a-horizontal-line-using-the-hr-element)
+- [Adjust the background-color Property of Text](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-background-color-property-of-text)
+- [Adjust the Size of a Header Versus a Paragraph Tag](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-size-of-a-header-versus-a-paragraph-tag)
+- [Add a box-shadow to a Card-like Element](https://github.com/zilongxuan001/LearnFreecode/wiki/add-a-box-shadow-to-a-card-like-element)
+- [Decrease the Opacity of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/decrease-the-opacity-of-an-element)
+- [Use the text-transform Property to Make Text Uppercase](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-text-transform-property-to-make-text-uppercase)
+- [Set the font-size for Multiple Heading Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/set-the-font-size-for-multiple-heading-elements)
+- [Set the font-weight for Multiple Heading Elements](https://github.com/zilongxuan001/LearnFreecode/wiki/set-the-font-weight-for-multiple-heading-elements)
+- [Set the font-size of Paragraph Text](https://github.com/zilongxuan001/LearnFreecode/wiki/set-the-font-size-of-paragraph-text)
+- [Set the line-height of Paragraphs](https://github.com/zilongxuan001/LearnFreecode/wiki/set-the-line-height-of-paragraphs)
+- [Adjust the Hover State of an Anchor Tag](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-hover-state-of-an-anchor-tag)
+
+### 位置
+
+- [Change an Element's Relative Position](https://github.com/zilongxuan001/LearnFreecode/wiki/change-an-elements-relative-position)
+- [Move a Relatively Positioned Element with CSS Offsets](https://github.com/zilongxuan001/LearnFreecode/wiki/move-a-relatively-positioned-element-with-css-offsets)
+- [Lock an Element to its Parent with Absolute Positioning](https://github.com/zilongxuan001/LearnFreecode/wiki/lock-an-element-to-its-parent-with-absolute-positioning)
+- [Lock an Element to the Browser Window with Fixed Positioning](https://github.com/zilongxuan001/LearnFreecode/wiki/lock-an-element-to-the-browser-window-with-fixed-positioning)
+- [Push Elements Left or Right with the float Property](https://github.com/zilongxuan001/LearnFreecode/wiki/push-elements-left-or-right-with-the-float-property)
+- [Change the Position of Overlapping Elements with the z-index Property](https://github.com/zilongxuan001/LearnFreecode/wiki/change-the-position-of-overlapping-elements-with-the-z-index-property)
+- [Center an Element Horizontally Using the margin Property](https://github.com/zilongxuan001/LearnFreecode/wiki/center-an-element-horizontally-using-the-margin-property)
+
+### 颜色
+
+- [Learn about Complementary Colors](https://github.com/zilongxuan001/LearnFreecode/wiki/learn-about-complementary-colors)
+- [Learn about Tertiary Colors](https://github.com/zilongxuan001/LearnFreecode/wiki/learn-about-tertiary-colors)
+- [Adjust the Color of Various Elements to Complementary Colors](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-color-of-various-elements-to-complementary-colors)
+- [Adjust the Hue of a Color](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-hue-of-a-color)
+- [Adjust the Tone of a Color](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-tone-of-a-color)
+- [Create a Gradual CSS Linear Gradient](https://github.com/zilongxuan001/LearnFreecode/wiki/create-a-gradual-css-linear-gradient)
+- [Use a CSS Linear Gradient to Create a Striped Element](https://github.com/zilongxuan001/LearnFreecode/wiki/use-a-css-linear-gradient-to-create-a-striped-element)
+- [Create Texture by Adding a Subtle Pattern as a Background Image](https://github.com/zilongxuan001/LearnFreecode/wiki/create-texture-by-adding-a-subtle-pattern-as-a-background-image)
+
+### 变换
+
+- [Use the CSS Transform scale Property to Change the Size of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-css-transform-scale-property-to-change-the-size-of-an-element)
+- [Use the CSS Transform scale Property to Scale an Element on Hover](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-css-transform-scale-property-to-scale-an-element-on-hover)
+- [Use the CSS Transform Property skewX to Skew an Element Along the X-Axis](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-css-transform-property-skewx-to-skew-an-element-along-the-x-axis)
+- [Use the CSS Transform Property skewY to Skew an Element Along the Y-Axis](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-css-transform-property-skewy-to-skew-an-element-along-the-y-axis)
+- [Create a Graphic Using CSS](https://github.com/zilongxuan001/LearnFreecode/wiki/create-a-graphic-using-css)
+- [Create a More Complex Shape Using CSS and HTML](https://github.com/zilongxuan001/LearnFreecode/wiki/create-a-more-complex-shape-using-css-and-html)
+
+### 动画
+
+- [Learn How the CSS @keyframes and animation Properties Work](https://github.com/zilongxuan001/LearnFreecode/wiki/learn-how-the-css-keyframes-and-animation-properties-work)
+- [Use CSS Animation to Change the Hover State of a Button](https://github.com/zilongxuan001/LearnFreecode/wiki/use-css-animation-to-change-the-hover-state-of-a-button)
+- [Modify Fill Mode of an Animation](https://github.com/zilongxuan001/LearnFreecode/wiki/modify-fill-mode-of-an-animation)
+- [Create Movement Using CSS Animation](https://github.com/zilongxuan001/LearnFreecode/wiki/create-movement-using-css-animation)
+- [Create Visual Direction by Fading an Element from Left to Right](https://github.com/zilongxuan001/LearnFreecode/wiki/create-visual-direction-by-fading-an-element-from-left-to-right)
+- [Animate Elements Continually Using an Infinite Animation Count](https://github.com/zilongxuan001/LearnFreecode/wiki/animate-elements-continually-using-an-infinite-animation-count)
+- [Make a CSS Heartbeat using an Infinite Animation Count](https://github.com/zilongxuan001/LearnFreecode/wiki/make-a-css-heartbeat-using-an-infinite-animation-count)
+- [Animate Elements at Variable Rates](https://github.com/zilongxuan001/LearnFreecode/wiki/animate-elements-at-variable-rates)
+- [Animate Multiple Elements at Variable Rates](https://github.com/zilongxuan001/LearnFreecode/wiki/animate-multiple-elements-at-variable-rates)
+- [Change Animation Timing with Keywords](https://github.com/zilongxuan001/LearnFreecode/wiki/change-animation-timing-with-keywords)
+- [Learn How Bezier Curves Work](https://github.com/zilongxuan001/LearnFreecode/wiki/learn-how-bezier-curves-work)
+- [Use a Bezier Curve to Move a Graphic](https://github.com/zilongxuan001/LearnFreecode/wiki/use-a-bezier-curve-to-move-a-graphic)
+- [Make Motion More Natural Using a Bezier Curve](https://github.com/zilongxuan001/LearnFreecode/wiki/make-motion-more-natural-using-a-bezier-curve)
+
 ***
 
 
