@@ -151,16 +151,17 @@
 ## Applied Visual Design
 
 * 介绍
-* 文字、透明度、阴影
-* 位置
+* 字体排版
+* 布局
 * 颜色
-* 变换
+* 变形
 * 动画
-
+* 制图
 ***
 ### 介绍
-- [Introduction to the Applied Visual Design Challenges](https://github.com/zilongxuan001/LearnFreecode/wiki/Introduction-to-the-Applied-Visual-Design-Challenges)
-### 文字、透明度、阴影
+- [Introduction to the Applied Visual Design Challenges](https://github.com/zilongxuan001/LearnFreecode/wiki/Introduction-to-the-Applied-Visual-Design-Challenges)、
+
+### 字体排版
 
 - [Create Visual Balance Using the text-align Property](https://github.com/zilongxuan001/LearnFreecode/wiki/create-visual-balance-using-the-text-align-property)
 - [Adjust the Width of an Element Using the width Property](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-width-of-an-element-using-the-width-property)
@@ -181,7 +182,7 @@
 - [Set the line-height of Paragraphs](https://github.com/zilongxuan001/LearnFreecode/wiki/set-the-line-height-of-paragraphs)
 - [Adjust the Hover State of an Anchor Tag](https://github.com/zilongxuan001/LearnFreecode/wiki/adjust-the-hover-state-of-an-anchor-tag)
 
-### 位置
+### 布局
 
 - [Change an Element's Relative Position](https://github.com/zilongxuan001/LearnFreecode/wiki/change-an-elements-relative-position)
 - [Move a Relatively Positioned Element with CSS Offsets](https://github.com/zilongxuan001/LearnFreecode/wiki/move-a-relatively-positioned-element-with-css-offsets)
@@ -202,7 +203,7 @@
 - [Use a CSS Linear Gradient to Create a Striped Element](https://github.com/zilongxuan001/LearnFreecode/wiki/use-a-css-linear-gradient-to-create-a-striped-element)
 - [Create Texture by Adding a Subtle Pattern as a Background Image](https://github.com/zilongxuan001/LearnFreecode/wiki/create-texture-by-adding-a-subtle-pattern-as-a-background-image)
 
-### 变换
+### 变形
 
 - [Use the CSS Transform scale Property to Change the Size of an Element](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-css-transform-scale-property-to-change-the-size-of-an-element)
 - [Use the CSS Transform scale Property to Scale an Element on Hover](https://github.com/zilongxuan001/LearnFreecode/wiki/use-the-css-transform-scale-property-to-scale-an-element-on-hover)
@@ -223,6 +224,10 @@
 - [Animate Elements at Variable Rates](https://github.com/zilongxuan001/LearnFreecode/wiki/animate-elements-at-variable-rates)
 - [Animate Multiple Elements at Variable Rates](https://github.com/zilongxuan001/LearnFreecode/wiki/animate-multiple-elements-at-variable-rates)
 - [Change Animation Timing with Keywords](https://github.com/zilongxuan001/LearnFreecode/wiki/change-animation-timing-with-keywords)
+
+
+### 制图
+
 - [Learn How Bezier Curves Work](https://github.com/zilongxuan001/LearnFreecode/wiki/learn-how-bezier-curves-work)
 - [Use a Bezier Curve to Move a Graphic](https://github.com/zilongxuan001/LearnFreecode/wiki/use-a-bezier-curve-to-move-a-graphic)
 - [Make Motion More Natural Using a Bezier Curve](https://github.com/zilongxuan001/LearnFreecode/wiki/make-motion-more-natural-using-a-bezier-curve)
