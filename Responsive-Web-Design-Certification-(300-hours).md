@@ -158,6 +158,8 @@
 * 动画
 
 ***
+### 介绍
+- [Introduction to the Applied Visual Design Challenges](https://github.com/zilongxuan001/LearnFreecode/wiki/Introduction-to-the-Applied-Visual-Design-Challenges)
 ### 文字、透明度、阴影
 
 - [Create Visual Balance Using the text-align Property](https://github.com/zilongxuan001/LearnFreecode/wiki/create-visual-balance-using-the-text-align-property)
