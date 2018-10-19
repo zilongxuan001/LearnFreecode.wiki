@@ -1,6 +1,6 @@
 ## 理解
 为了让文本加粗（bold），你可以使用`strong`标签。这个可以用于让文本有吸引力和瞩目，表示它很重要。
-使用`<strong></strong>`标签，浏览器可以应用CSS的`font-weight:bold`。
+使用`<strong></strong>`标签，浏览器可以给元素应用CSS的`font-weight:bold`。
 
 
 
