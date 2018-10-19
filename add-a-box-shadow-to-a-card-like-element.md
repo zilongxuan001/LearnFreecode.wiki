@@ -26,6 +26,8 @@ box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)
 
 ## 来源
 
+[Applied Visual Design: Add a box-shadow to a Card-like Element | Learn freeCodeCamp](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design/add-a-box-shadow-to-a-card-like-element)
+
 [Box-Shadow常被遗忘的一个参数——“Spread” - 精彩人生 - CSDN博客](https://blog.csdn.net/load_life/article/details/7248392)
 
 [CSS3 box-shadow_box-shadow, css3属性详解 教程_w3cplus](http://www.w3cplus.com/content/css3-box-shadow)
