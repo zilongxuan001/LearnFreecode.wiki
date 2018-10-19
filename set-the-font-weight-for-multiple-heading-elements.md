@@ -3,7 +3,7 @@
 
 ## 理解
 
-你设置`font-size`后，可以使用`font-weight`。
+你设置`font-size`后，可以使用`font-weight`。也就是说，要使用`font-weight`，就必须有`font-size`。
 
 `font-weight`属性可以设置字体的粗细。
 
