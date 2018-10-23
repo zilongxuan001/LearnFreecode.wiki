@@ -5,7 +5,7 @@ CSS偏移提供的另一个布局方法是固定位置（`fixed position`），�
 
 类似绝对定位（`absolute position`），固定位置被用于CSS偏移，同样也是从文档的自然流中移除。其他的条目(`item`)不会认识到它的位置。
 
-`fixed`和`absolute`一个关键的区别就是当用户上下滚动浏览时，`fixed position`不会移动。
+`fixed`和`absolute`一个关键的区别就是当用户上下滚动浏览时，`fixed position`不会移动，也即是说，被固定的元素会始终出现在浏览器窗口里。
 
 
 ## 练习
