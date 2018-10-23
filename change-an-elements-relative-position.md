@@ -18,13 +18,33 @@ p {
    bottom: 10px;
 }
 ```
-改变元素的位置（position）并不会移动
+改变元素的位置（position）为relative并不会把它从自然流中移除，其他围绕它周围的元素仍然表现为那个条目仍在默认的位置。
 
+** 注意 **
+位置给了你很大的灵活性和方式来改变页面的视觉布局。记住无论元素的位置如何，当从上学到下阅读时，HTML标记会被组织和赋予意义。这也是视力有障碍的人如何阅读你的内容。
 
+## 练习
 
+改变`h2`的`position`为`relative`,使用CSS偏移（offset）把它从顶部偏离15px。
+注意不要影响`h1`和`p`元素的位置。
+
+```
+<style>
+  h2 {
+    position: relative;
+    top:15px;    
+  }
+</style>
+<body>
+  <h1>On Being Well-Positioned</h1>
+  <h2>Move me!</h2>
+  <p>I still think the h2 is where it normally sits.</p>
+</body>
+```
 
 ## 来源
 
-
+[Applied Visual Design: Change an Element's Relative Position | Learn freeCodeCamp](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design/change-an-elements-relative-position)
 
 ## CHANGELOG
+2018-10-23 16:16:16
