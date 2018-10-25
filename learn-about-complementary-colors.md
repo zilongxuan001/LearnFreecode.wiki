@@ -39,11 +39,35 @@ blue(#0000FF) and yellow (#FFFF00) 蓝色和黄色
 对于颜色挑战： 使用颜色是很有力的方法来增加页面的视觉兴趣。然而，颜色单独不能作为传递重要信息的唯一方法，因为视觉障碍的用户并不理解其内容。如何应对视觉障碍的用户，这方面的主题放在`the Applied Accessibility`挑战里。
 
 ## 练习
+改变`background-color`属性里的`blue`和`yellow`class为响应的颜色。
 
+注意对比白色背景色，这两个颜色看起来有何不同。
+
+```
+<style>
+  body {
+    background-color: #FFFFFF;
+  }
+  .blue {
+    background-color: blue;
+  }
+  .yellow {
+    background-color: yellow;
+  }
+  div {
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+  }
+</style>
+<div class="blue"></div>
+<div class="yellow"></div>
+```
 
 
 
 ### 来源
-
+[Applied Visual Design: Learn about Complementary Colors | Learn freeCodeCamp](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design/learn-about-complementary-colors)
 
 ### CHANGELOG
+2018-10-25 11:10:21
