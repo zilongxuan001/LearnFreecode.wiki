@@ -11,15 +11,20 @@ Red(R),green(G) 和blue(B)，被称为基色（primary colors）。
 
 三次色是一种基色和基色的二级色组成。比如，红色是基色，黄色是红色的二级色，两者混合制造出橙色（organge）。这增加了六种颜色到简单的颜色轮，这样总共十二种颜色。
 
+```
 十二种颜色
 
 基色 Red Blue Green 
 
 二级色 Cyan(Green+Blue) Megenta(Red+Blue) yellow(Red+Green)
 
-三级色 orange(Red+Yellow)   
+三级色 orange(Red+Yellow)   rose(Red+ Megenta)  spring green(Green+Cyan)  
+      黄绿色chartreuse(Green+Yellow)    天蓝色azure(Blue+Cyan)  蓝紫色violet(Blue+Megenta)
+```
 
+有很多方法可以选择不同的颜色，从而产生在设计上和谐的链接。
 
+有一个使用三次色的例子被称为分散的互补色洗。这
 
 
 
@@ -32,6 +37,7 @@ Red(R),green(G) 和blue(B)，被称为基色（primary colors）。
 
 
 ### 来源
-
+[Tertiary color - Wikipedia](https://en.wikipedia.org/wiki/Tertiary_color)
+[Color scheme - Wikipedia](https://en.wikipedia.org/wiki/Color_scheme)
 
 ### CHANGELOG
