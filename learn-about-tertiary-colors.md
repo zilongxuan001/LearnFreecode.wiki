@@ -13,9 +13,11 @@ Red(R),green(G) 和blue(B)，被称为基色（primary colors）。
 
 十二种颜色
 
-Red Blue Green 
+基色 Red Blue Green 
 
-cyan(G+B) megenta(R+B) yellow(R+G)
+二级色 Cyan(Green+Blue) Megenta(Red+Blue) yellow(Red+Green)
+
+三级色 orange(Red+Yellow)   
 
 
 
