@@ -16,7 +16,7 @@ Red(R),green(G) 和blue(B)，被称为基色（primary colors）。
 
 基色 Red Blue Green 
 
-二级色 Cyan(Green+Blue) Megenta(Red+Blue) yellow(Red+Green)
+二级色 Cyan(Green+Blue) 紫红色Megenta(Red+Blue) yellow(Red+Green)
 
 三级色 orange(Red+Yellow)   rose(Red+ Megenta)  spring green(Green+Cyan)  
       黄绿色chartreuse(Green+Yellow)    天蓝色azure(Blue+Cyan)  蓝紫色violet(Blue+Megenta)
@@ -24,20 +24,34 @@ Red(R),green(G) 和blue(B)，被称为基色（primary colors）。
 
 有很多方法可以选择不同的颜色，从而产生在设计上和谐的链接。
 
-有一个使用三次色的例子被称为分散的互补色洗。这
+有一个使用三次色的例子被称为分散的互补色系（the split-complementary color scheme）。这个色系开始于基色，再配上两种邻近互补的的颜色。这三种颜色在视觉上产生了非常强的视觉反差，而且比两种互补色更巧妙。
 
+举例如下
 
+```
+Color     Hex Code
 
+orange    #FF7D00
 
+cyan      #00FFFF
 
+raspberry #FF007D
+(紫红色)
+```
 
 ## 练习
 
-
+改变`orange` `cyan` `raspberry`的`background-color`属性为它们相应的颜色。确定浏览器能够识别颜色的名字
 
 
 ### 来源
+[Applied Visual Design: Learn about Tertiary Colors | Learn freeCodeCamp](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design/learn-about-tertiary-colors)
+
 [Tertiary color - Wikipedia](https://en.wikipedia.org/wiki/Tertiary_color)
+
 [Color scheme - Wikipedia](https://en.wikipedia.org/wiki/Color_scheme)
 
+
 ### CHANGELOG
+2018-10-26 初稿
+2018-10-29 11:43:33 补充“练习”和“来源”
