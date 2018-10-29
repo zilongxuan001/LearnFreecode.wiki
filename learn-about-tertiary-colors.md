@@ -51,6 +51,7 @@ raspberry #FF007D
 
 [Color scheme - Wikipedia](https://en.wikipedia.org/wiki/Color_scheme)
 
+[Split complementary color scheme - Colorpedia](http://www.paletton.com/wiki/index.php?title=Split_complementary_color_scheme)
 
 ### CHANGELOG
 2018-10-26 初稿
