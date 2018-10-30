@@ -20,6 +20,28 @@ p:hover {
 
 为`div`的`hover`状态增加一条CSS规则，使用`transform`属性。当用户把鼠标放在`div`元素上时，`div`会变成原来的1.1倍。
 
+```
+<style>
+  div { 
+    width: 70%;
+    height: 100px;
+    margin:  50px auto;
+    background: linear-gradient(
+      53deg,
+      #ccfffc,
+      #ffcccf
+    );
+  }
+  
+  div:hover {
+    transform: scale(1.1);
+  }
+  
+  
+</style>
+
+<div></div>
+```
 
 ## 来源
 
