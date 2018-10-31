@@ -21,6 +21,25 @@
 在编辑器操纵方块元素变成月亮形状。首先，改变`background-color`为透明的，设置`border-radius`的属性为50%来创造圆形。最后，改变`box-shadow`属性，设置`offset-x`为25px,`offset-y`为10px，`blur-radius`为0,`spread-raius`为0,color为blue。
 
 ```
+<style>
+.center
+{
+  position: absolute;
+  margin: auto;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100px;
+  height: 100px;
+  
+  background-color: transparent;
+  border-radius: 50%;
+  box-shadow: 25px 10px 0 0 blue; 
+}
+
+</style>
+<div class="center"></div>
 ```
 
 
@@ -29,4 +48,5 @@
 [Editing create a graphic using css · zilongxuan001/LearnFreecode Wiki](https://github.com/zilongxuan001/LearnFreecode/wiki/create-a-graphic-using-css/_edit)
 
 ## CHANGELOG
+2018-10-31 10:18:35
 
