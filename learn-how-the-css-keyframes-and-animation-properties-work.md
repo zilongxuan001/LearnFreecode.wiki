@@ -17,7 +17,24 @@
 
 CSS应用使用magic在整个变形这个元素，下面举例
 
+```
+#anim {
+    animation-name: colorful;
+    animation-duration: 3s;
+}
 
+@keyframe colorful {
+    0%{
+        background-color: blue;
+    }
+    100% {
+        background-color: yellow;
+     }
+}
+```
+对于id为`anim`的元素，这个元素片段设置`animation-name`为`colorful`,设置`animation-duration`为3秒。
+
+`@keyframe`原则链接`colorful`属性，设置开始（0%）为蓝色，结束（100%）时变为黄色。当然，你也可以设置其他进度（百分比）是的元素属性。
 
 
 ## 练习
